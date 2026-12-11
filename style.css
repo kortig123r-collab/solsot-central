@@ -86,6 +86,8 @@
   .view{display:block}
   html.js .view{display:none}
   html.js .view.is-active{display:block}
+  /* a hash arriving from a reload or the back button lands at the top of the view, not under the header */
+  .view{scroll-margin-top:120px}
 
   /* ---------- hero ---------- */
   .hero{

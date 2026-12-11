@@ -316,7 +316,7 @@
   .rev-top .sec-head{margin:0}
   .rev-lead{max-width:46ch; font-size:15px; color:var(--muted); margin:16px 0 0}
   .rev-score{display:flex; flex-direction:column; align-items:flex-end; gap:14px; text-align:right}
-  .rev-score-main{display:flex; align-items:center; gap:14px}
+  .rev-score-main{display:flex; align-items:center; gap:18px}
   .rev-score .score{font-family:var(--serif); font-size:44px; line-height:1; color:var(--ink)}
   .score-side{display:flex; flex-direction:column; align-items:flex-start; gap:4px}
   .stars{position:relative; display:inline-block; font-size:12px; letter-spacing:.16em; line-height:1}
@@ -334,7 +334,7 @@
   .rev-quote{margin:0 0 22px; font-family:var(--serif); font-size:15.5px; line-height:1.75;
     color:var(--ink-soft); flex:1 1 auto; letter-spacing:.005em}
   .rev-foot{display:block; padding-top:14px; border-top:1px solid var(--line-soft)}
-  .rev-who{display:block; font-size:11px; letter-spacing:.14em; text-transform:uppercase;
+  .rev-who{display:block; font-size:11.5px; letter-spacing:.08em;
     color:var(--ink); font-weight:600; margin-bottom:3px}
   .rev-meta{display:block; font-size:11px; letter-spacing:.04em; color:var(--muted)}
   .rev-lang{color:var(--brass)}

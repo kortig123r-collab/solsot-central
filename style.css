@@ -258,13 +258,13 @@
 
   /* ---------- how-to-eat clip (About) ---------- */
   .how-video-sec{padding-top:0}
-  .hv{margin:0 auto; max-width:940px}
+  .hv{margin:0 auto; max-width:900px}
   .hv-video{display:block; width:100%; aspect-ratio:16 / 9; height:auto; background:#14100D; object-fit:cover}
   .hv-foot{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:10px 22px;
     border-top:1px solid var(--line); margin-top:16px; padding-top:12px}
   .hv-cap{font-size:12px; letter-spacing:.02em; color:var(--muted); margin:0}
-  .hv-link{display:inline-flex; align-items:center; gap:7px; font-family:var(--sans); font-size:11px;
-    letter-spacing:.1em; text-transform:uppercase; color:var(--ink); border-bottom:1px solid rgba(28,23,19,.3); padding-bottom:3px}
+  .hv-link{display:inline-flex; align-items:center; gap:7px; font-family:var(--sans); font-size:11.5px;
+    letter-spacing:.04em; color:var(--ink); border-bottom:1px solid rgba(28,23,19,.3); padding-bottom:3px}
   .hv-link:hover{text-decoration:none; border-bottom-color:var(--ink)}
 
   /* ---------- visit ---------- */

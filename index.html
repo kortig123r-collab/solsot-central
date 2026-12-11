@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sol-Sot Central (솔솥) · Korean pot rice, Central, Hong Kong</title>
+<meta name="description" content="Sol-Sot (솔솥) Central: Korean cast-iron pot rice on Pottinger Street, Central, Hong Kong. Open daily 11:00–15:00 and 17:00–22:00. Walk-in only, dine-in only, one menu item per person, HK$78–228.">
+<link rel="canonical" href="https://kortig123r-collab.github.io/solsot-central/">
+<meta property="og:url" content="https://kortig123r-collab.github.io/solsot-central/">
+<meta property="og:title" content="Sol-Sot Central (솔솥) · Korean pot rice, Central, Hong Kong">
+<meta property="og:description" content="Cast-iron pot rice cooked to order, G/F, 10 Pottinger St, Central. Walk-in only, one dish per person. Daily 11:00–15:00 · 17:00–22:00.">
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="en_HK">
+<meta property="og:image" content="https://kortig123r-collab.github.io/solsot-central/img/hero.jpg">
+<meta name="theme-color" content="#F4EEE2">
+<link rel="icon" href="img/logo-pot.png" type="image/png">
+<link rel="apple-touch-icon" href="img/logo-pot.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+KR:wght@300;400;600&family=Noto+Serif+TC:wght@300;400;600&family=Noto+Serif+SC:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --hanji:#F4EEE2;
+    --hanji-deep:#EDE3D1;
+    --paper:#FBF7EE;
+    --ink:#2A1D14;
+    --ink-soft:#4A3829;
+    --wood:#6B4A34;
+    --terra:#B4532A;
+    --gold:#B39657;
+    --seal:#9C3B2A;
+    --line:rgba(90,64,45,.22);
+    --line-soft:rgba(90,64,45,.12);
+    --max:1120px;
+    --serif:"Cormorant Garamond","Noto Serif KR","Noto Serif TC","Noto Serif SC",Georgia,"Apple SD Gothic Neo",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang HK","Microsoft JhengHei","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--hanji); color:var(--ink); font-family:var(--sans);
+    line-height:1.7; font-size:16.5px; -webkit-font-smoothing:antialiased;
+  }
+  /* hanji fibre grain */
+  body::before{
+    content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:.5;
+    background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.16'/%3E%3C/svg%3E");
+    mix-blend-mode:multiply;
+  }
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 24px; position:relative}
+  a{color:var(--terra); text-decoration:none}
+  a:hover{text-decoration:underline}
+  h1,h2,h3,h4,.serif{font-family:var(--serif); font-weight:600; letter-spacing:.01em; line-height:1.22; margin:0}
+
+  /* ---------- language switching (4 languages) ---------- */
+  .lang{display:none}
+  html[data-lang="en"] .lang[data-l="en"],
+  html[data-lang="yue"] .lang[data-l="yue"],
+  html[data-lang="zh"] .lang[data-l="zh"],
+  html[data-lang="ko"] .lang[data-l="ko"]{display:block}
+  html[data-lang="en"] .lang.i[data-l="en"],
+  html[data-lang="yue"] .lang.i[data-l="yue"],
+  html[data-lang="zh"] .lang.i[data-l="zh"],
+  html[data-lang="ko"] .lang.i[data-l="ko"]{display:inline}
+  /* dish subnames: Korean always, Chinese script follows the reader */
+  .zh-s{display:none}
+  html[data-lang="zh"] .zh-t{display:none}
+  html[data-lang="zh"] .zh-s{display:inline}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky; top:0; z-index:30;
+    background:rgba(244,238,226,.94); backdrop-filter:blur(6px) saturate(130%);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex; align-items:center; gap:14px; justify-content:space-between; padding:10px 0}
+  .brand{display:flex; align-items:center; gap:11px; color:var(--ink); text-decoration:none; flex-shrink:0}
+  .brand img{height:38px; width:auto; display:block}
+  .brand .wm{font-family:var(--serif); font-size:22px; letter-spacing:.16em; line-height:1; white-space:nowrap}
+  .brand .sub{display:block; font-size:9px; letter-spacing:.24em; text-transform:uppercase; color:var(--wood); margin-top:5px; font-family:var(--sans)}
+  .langs{display:flex; gap:0; align-items:center; flex-wrap:nowrap}
+  .langs button{
+    border:0; background:transparent; color:var(--wood); font:inherit; font-size:12px;
+    padding:7px 8px; cursor:pointer; letter-spacing:.02em; border-bottom:2px solid transparent;
+    white-space:nowrap;
+  }
+  .langs button[aria-pressed="true"]{color:var(--ink); border-bottom-color:var(--terra)}
+  @media(max-width:420px){
+    .brand img{height:32px}
+    .brand .wm{font-size:19px}
+    .brand .sub{font-size:7.5px; letter-spacing:.16em}
+    .langs button{font-size:11px; padding:6px 5px}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding:52px 0 34px; border-bottom:1px solid var(--line); position:relative; z-index:1; overflow:hidden}
+  .hero-inner{display:grid; grid-template-columns:1fr; gap:34px; align-items:start}
+  @media(min-width:900px){ .hero-inner{grid-template-columns:1.05fr .95fr; gap:52px} }
+  .kicker{
+    font-size:11px; letter-spacing:.34em; text-transform:uppercase; color:var(--terra);
+    margin:0 0 18px; display:flex; align-items:center; gap:12px;
+  }
+  .kicker:before{content:""; width:34px; height:1px; background:var(--gold)}
+  .hero h1{font-size:clamp(60px,11vw,104px); line-height:.95; letter-spacing:.02em; margin:0}
+  .hero h1 .latin{
+    display:block; font-family:var(--serif); font-size:clamp(17px,2.6vw,23px);
+    letter-spacing:.34em; text-transform:uppercase; color:var(--wood);
+    font-weight:500; margin-top:16px;
+  }
+  .tagline{font-size:12px; letter-spacing:.3em; text-transform:uppercase; color:var(--gold); margin:14px 0 0}
+  .lede{font-size:clamp(16px,1.9vw,18px); color:var(--ink-soft); max-width:44ch; margin:22px 0 0}
+  .facts{
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:0 24px; margin:34px 0 0; border-top:1px solid var(--line);
+  }
+  .fact{padding:14px 0 12px; border-bottom:1px solid var(--line-soft)}
+  .fact .k{display:block; font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--wood); margin:0 0 5px}
+  .fact .v{display:block; font-size:15px; line-height:1.5; font-weight:500}
+  .cta{display:flex; flex-wrap:wrap; gap:10px; margin:26px 0 0; align-items:center}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px; padding:12px 22px; font-size:14px;
+    font-weight:500; letter-spacing:.06em; border:1px solid var(--ink); color:var(--ink);
+    background:transparent; text-decoration:none; transition:.2s;
+  }
+  .btn.primary{background:var(--ink); color:var(--paper); border-color:var(--ink)}
+  .btn:hover{text-decoration:none; background:var(--ink); color:var(--paper); border-color:var(--ink)}
+  .btn.primary:hover{background:var(--terra); border-color:var(--terra)}
+
+  /* ---------- framed photo ---------- */
+  .frame{position:relative; padding:10px; background:var(--paper); border:1px solid var(--line)}
+  .frame:before{content:""; position:absolute; inset:4px; border:1px solid var(--line-soft); pointer-events:none}
+  .frame img{display:block; width:100%; height:100%; object-fit:cover}
+  .hero-fig{margin:0; position:relative}
+  .hero-fig .frame{height:min(72vh,600px)}
+  .hero-fig figcaption{
+    font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--wood);
+    margin-top:12px; text-align:right;
+  }
+  .seal{
+    position:absolute; right:-8px; top:-16px; width:74px; height:74px; z-index:2;
+    border:2px solid var(--seal); color:var(--seal); background:rgba(244,238,226,.88);
+    display:grid; place-items:center; text-align:center; transform:rotate(-4deg);
+    font-family:var(--serif); line-height:1.05;
+  }
+  .seal span{border:1px solid rgba(156,59,42,.45); width:58px; height:58px; display:grid; place-items:center}
+  .seal b{display:block; font-size:18px; letter-spacing:.06em}
+  .seal i{display:block; font-style:normal; font-size:11px; letter-spacing:.16em; margin-top:2px}
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0; border-bottom:1px solid var(--line); position:relative; z-index:1}
+  section:last-of-type{border-bottom:0}
+  .sec-head{display:flex; align-items:baseline; gap:16px; margin:0 0 26px; flex-wrap:wrap}
+  .sec-head .num{
+    font-family:var(--serif); font-size:13px; letter-spacing:.22em; color:var(--gold);
+    border:1px solid var(--line); padding:4px 9px; white-space:nowrap;
+  }
+  .sec-head h2{font-size:clamp(26px,3.8vw,38px)}
+  .sec-head .en{display:block; font-size:10.5px; letter-spacing:.3em; text-transform:uppercase; color:var(--wood); margin-top:8px; font-family:var(--sans); font-weight:400}
+  .cols{display:grid; grid-template-columns:1fr; gap:32px}
+  @media(min-width:880px){ .cols.two{grid-template-columns:1.02fr .98fr; gap:44px} }
+  p{margin:0 0 14px}
+  .note{font-size:13px; color:var(--wood)}
+
+  /* ---------- callouts ---------- */
+  .callout{background:var(--paper); border:1px solid var(--line); border-left:3px solid var(--terra); padding:16px 20px; margin:0 0 14px}
+  .callout b{display:block; font-family:var(--serif); font-size:17px; margin-bottom:2px}
+  .callout p{margin:4px 0 0; font-size:14.5px; color:var(--ink-soft)}
+  .callout.green{border-left-color:#4A5A43}
+
+  /* ---------- menu ---------- */
+  .menu-band{background:var(--hanji-deep)}
+  .sig-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; margin:26px 0 30px}
+  .sig{margin:0}
+  .sig .frame{height:200px}
+  .sig figcaption{font-size:11.5px; letter-spacing:.1em; color:var(--wood); margin-top:8px; text-transform:uppercase}
+  .menu-sub{
+    display:flex; align-items:center; gap:14px; margin:38px 0 14px;
+    font-family:var(--serif); font-size:22px; letter-spacing:.06em;
+  }
+  .menu-sub:after{content:""; flex:1; height:1px; background:var(--line)}
+  .menu-sub .cnt{font-family:var(--sans); font-size:11px; letter-spacing:.24em; color:var(--gold)}
+  .menu-list{display:grid; grid-template-columns:1fr; gap:0}
+  @media(min-width:800px){ .menu-list{grid-template-columns:1fr 1fr; column-gap:44px} }
+  .dish{padding:15px 0 14px; border-bottom:1px solid var(--line-soft); break-inside:avoid}
+  .dish .row{display:flex; align-items:baseline; gap:12px}
+  .dish .nm{font-family:var(--serif); font-size:18px; font-weight:600; line-height:1.3}
+  .dish .dots{flex:1; border-bottom:1px dotted rgba(90,64,45,.4); transform:translateY(-4px)}
+  .dish .price{font-family:var(--serif); font-size:17px; font-weight:600; color:var(--terra); white-space:nowrap; font-variant-numeric:tabular-nums}
+  .dish .alt{font-size:13px; color:var(--wood); margin:3px 0 0; letter-spacing:.02em}
+  .dish .desc{font-size:13.5px; color:#5C4B3B; margin:6px 0 0; line-height:1.6}
+  .notice{
+    background:var(--paper); border:1px solid var(--line); border-top:2px solid var(--seal);
+    padding:18px 22px; margin:6px 0 8px;
+  }
+  .notice b{display:block; font-family:var(--serif); font-size:18px; color:var(--seal); letter-spacing:.04em}
+  .notice p{margin:5px 0 0; font-size:14.5px; color:var(--ink-soft)}
+
+  /* ---------- house rules ---------- */
+  .rules{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr; gap:0}
+  @media(min-width:820px){ .rules{grid-template-columns:1fr 1fr; column-gap:40px} }
+  .rule{display:flex; gap:16px; padding:18px 0; border-bottom:1px solid var(--line-soft)}
+  .rule .no{font-family:var(--serif); font-size:15px; letter-spacing:.1em; color:var(--gold); padding-top:3px; min-width:20px}
+  .rule h3{font-size:16.5px; margin:0 0 3px; font-family:var(--serif); font-weight:600}
+  .rule p{margin:0; font-size:14px; color:var(--ink-soft); line-height:1.62}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid; grid-template-columns:1fr; gap:0; margin:0}
+  @media(min-width:820px){ .steps{grid-template-columns:repeat(3,1fr); column-gap:32px} }
+  .step{padding:22px 0; border-top:1px solid var(--line)}
+  .step .han{font-family:var(--serif); font-size:26px; color:var(--gold); display:block; margin-bottom:8px}
+  .step h3{font-size:18px; margin:0 0 8px}
+  .step p{margin:0; font-size:14.5px; color:var(--ink-soft)}
+
+  /* ---------- visit ---------- */
+  .visit{display:grid; grid-template-columns:1fr; gap:32px}
+  @media(min-width:880px){ .visit{grid-template-columns:.96fr 1.04fr; gap:44px} }
+  .hours{width:100%; border-collapse:collapse; margin:0 0 22px; font-variant-numeric:tabular-nums}
+  .hours th,.hours td{text-align:left; padding:11px 0; border-bottom:1px solid var(--line-soft); font-weight:400; font-size:15px}
+  .hours th{color:var(--wood); font-size:10.5px; letter-spacing:.18em; text-transform:uppercase; font-weight:600; padding-bottom:6px}
+
+  /* ---------- faq ---------- */
+  details{border-bottom:1px solid var(--line-soft); padding:17px 0}
+  details summary{cursor:pointer; font-family:var(--serif); font-weight:600; font-size:17.5px; list-style:none; display:flex; gap:12px; align-items:baseline}
+  details summary::-webkit-details-marker{display:none}
+  details summary:before{content:"問"; font-size:12px; color:var(--gold); font-family:var(--serif)}
+  details[open] summary:before{content:"答"}
+  details p{margin:10px 0 0 26px; color:var(--ink-soft); font-size:15px}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--ink); color:#D9CCB6; padding:52px 0 34px; font-size:14px; position:relative; z-index:1}
+  footer a{color:#F0E6D2}
+  .foot-logo{height:66px; width:auto; filter:brightness(0) invert(.93); margin-bottom:16px; display:block}
+  .foot-grid{display:grid; grid-template-columns:1fr; gap:28px}
+  @media(min-width:780px){ .foot-grid{grid-template-columns:1.1fr .9fr .9fr} }
+  footer h4{font-size:11px; letter-spacing:.24em; text-transform:uppercase; color:#A2917A; margin:0 0 12px; font-family:var(--sans); font-weight:600}
+  footer ul{list-style:none; margin:0; padding:0}
+  footer li{margin:0 0 7px}
+  .fine{color:#A2917A; font-size:12px; margin-top:28px; border-top:1px solid #3B2C20; padding-top:18px; letter-spacing:.02em}
+  .pay{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px}
+  .pay span{font-size:11px; border:1px solid #574434; padding:3px 8px; color:#D9CCB6; letter-spacing:.04em}
+
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <img src="img/logo-pot.png" alt="Sol-Sot (솔솥) pot mark">
+      <span class="wm">솔솥<span class="sub">Sol-Sot Central</span></span>
+    </a>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-set="en" aria-pressed="true">EN</button>
+      <button type="button" data-set="yue" aria-pressed="false">廣東話</button>
+      <button type="button" data-set="zh" aria-pressed="false">简体</button>
+      <button type="button" data-set="ko" aria-pressed="false">한국어</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="kicker">Central · 中環 · 중완</p>
+        <h1>솔솥<span class="latin">Sol-Sot Central</span></h1>
+        <p class="tagline"><span class="lang i" data-l="en">Pot rice house · 釜飯 · 솥밥</span><span class="lang i" data-l="yue">釜飯專門店 · 솥밥</span><span class="lang i" data-l="zh">釜饭专门店 · 솥밥</span><span class="lang i" data-l="ko">솥밥 전문점 · 釜飯</span></p>
+
+        <p class="lede lang" data-l="en">Korean cast-iron pot rice, cooked to order on Pottinger Street — the first overseas branch of Seoul’s Solsot.</p>
+        <p class="lede lang" data-l="yue">韓國釜飯，中環砵典乍街即叫即煮。首爾솔솥嘅海外第一間分店。</p>
+        <p class="lede lang" data-l="zh">韩国釜饭，中环砵典乍街现点现煮。首尔솔솥的海外第一家分店。</p>
+        <p class="lede lang" data-l="ko">서울 솔솥의 첫 해외 지점. 중완 포팅어 스트리트에서 주문 후 한 솥씩 지어 내는 한국 솥밥.</p>
+
+        <div class="facts">
+          <div class="fact">
+            <span class="k"><span class="lang i" data-l="en">Address</span><span class="lang i" data-l="yue">地址</span><span class="lang i" data-l="zh">地址</span><span class="lang i" data-l="ko">주소</span></span>
+            <span class="v">G/F, 10 Pottinger St<br><span class="note"><span class="lang i" data-l="en">中環砵典乍街10號地舖 · 致生大廈</span><span class="lang i" data-l="yue">中環砵典乍街10號地舖 · 致生大廈</span><span class="lang i" data-l="zh">中环砵典乍街10号地铺 · 致生大厦</span><span class="lang i" data-l="ko">중완 포팅어 스트리트 10번지 지층</span></span></span>
+          </div>
+          <div class="fact">
+            <span class="k"><span class="lang i" data-l="en">Hours · daily</span><span class="lang i" data-l="yue">營業時間</span><span class="lang i" data-l="zh">营业时间</span><span class="lang i" data-l="ko">영업시간 · 매일</span></span>
+            <span class="v">11:00–15:00<br>17:00–22:00</span>
+          </div>
+          <div class="fact">
+            <span class="k"><span class="lang i" data-l="en">Last order</span><span class="lang i" data-l="yue">最後落單</span><span class="lang i" data-l="zh">最后点单</span><span class="lang i" data-l="ko">라스트오더</span></span>
+            <span class="v">14:20 · 21:20</span>
+          </div>
+          <div class="fact">
+            <span class="k"><span class="lang i" data-l="en">Price</span><span class="lang i" data-l="yue">價錢</span><span class="lang i" data-l="zh">价钱</span><span class="lang i" data-l="ko">가격</span></span>
+            <span class="v">HK$128–228<br><span class="note"><span class="lang i" data-l="en">one dish per person</span><span class="lang i" data-l="yue">每位一道菜</span><span class="lang i" data-l="zh">每位一道菜</span><span class="lang i" data-l="ko">1인 1메뉴</span></span></span>
+          </div>
+        </div>
+
+        <div class="cta">
+          <a class="btn primary" href="https://www.google.com/maps/place/?q=place_id:ChIJJYoNQyMBBDQR7Ej3PWn66mg" target="_blank" rel="noopener"><span class="lang i" data-l="en">Get directions</span><span class="lang i" data-l="yue">開地圖</span><span class="lang i" data-l="zh">查看地图</span><span class="lang i" data-l="ko">길찾기</span></a>
+          <a class="btn" href="tel:+85294361184">+852 9436 1184</a>
+        </div>
+      </div>
+
+      <figure class="hero-fig">
+        <div class="seal"><span><b>솔솥</b><i>釜</i></span></div>
+        <div class="frame"><img src="img/hero.jpg" alt="Steak pot rice served in a cast-iron pot at Sol-Sot Central"></div>
+        <figcaption>스테이크 솥밥 · 牛扒煲仔飯 · Steak hot pot rice</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="num">壹</span>
+        <h2><span class="lang i" data-l="en">One pot, cooked when you order it</span><span class="lang i" data-l="yue">一鍋即叫即煮</span><span class="lang i" data-l="zh">一锅现点现煮</span><span class="lang i" data-l="ko">주문한 뒤에 한 솥씩</span><span class="en">About · 關於 · 소개</span></h2>
+      </div>
+
+      <div class="cols two">
+        <div>
+          <p class="lang" data-l="en">Sol-Sot serves Korean <em>sotbap</em> — rice steamed in a cast-iron pot with the topping laid on top, brought to the table still hot. There is no warming drawer and no pre-cooked batch: the pot starts when your order goes to the kitchen, which is why it takes a little longer and why the rice at the bottom is still crackling when it reaches you.</p>
+        <p class="lang" data-l="yue">솔솥做嘅係韓國釜飯（솥밥）：米同配料放落鐵鍋，即叫即煮，連鍋熱辣辣上枱。冇保溫箱，亦都冇預先煮好嘅一份——你落單之後，嗰一鍋先開始燒，所以要等一陣，亦都因此上枱時鍋底仲會作響。</p>
+        <p class="lang" data-l="zh">솔솥做的是韩国釜饭（솥밥）：把米和配料放进铁锅，现点现煮，连锅热腾腾上桌。没有保温箱，也没有预先煮好的一份——你的订单下到厨房，那一锅才开始烧，所以需要一点时间，也因此上桌时锅底还在作响。</p>
+        <p class="lang" data-l="ko">솔솥은 한국의 솥밥을 합니다. 쇠솥에 쌀과 재료를 담아 주문이 들어온 뒤에 짓고, 뜨거운 채로 테이블에 냅니다. 미리 지어 두거나 데워 두는 방식이 아니라서 조금 기다리셔야 하고, 그만큼 바닥의 누룽지가 아직 소리를 냅니다.</p>
+          <p class="lang" data-l="en">The room is small and the pots are wide, so we seat guests as they arrive rather than taking bookings. Each pot comes with banchan and a clear broth; the broth is not a starter — it is for the end of the meal.</p>
+        <p class="lang" data-l="yue">舖面唔大、鍋就好闊，所以我哋只按到店次序安排座位，唔設訂位。每鍋跟韓式小菜同清湯；碗清湯唔係餐前湯，係留到最後倒落鍋做鍋巴湯。</p>
+        <p class="lang" data-l="zh">店面不大、锅子很宽，所以我们只按到店顺序安排座位，不设预订。每锅附韩式小菜和清汤；那碗清汤不是餐前汤，是留到最后倒进锅里做锅巴汤的。</p>
+        <p class="lang" data-l="ko">홀이 넓지 않고 솥이 크기 때문에 예약을 받지 않고 오신 순서대로 안내합니다. 솥밥에는 반찬과 맑은 국물이 함께 나가고, 그 국물은 먼저 먹는 것이 아니라 마지막에 부어 누룽지로 먹는 것입니다.</p>
+
+          <div class="callout">
+            <b><span class="lang i" data-l="en">Walk-in only</span><span class="lang i" data-l="yue">只接受現場候位</span><span class="lang i" data-l="zh">只接受现场候位</span><span class="lang i" data-l="ko">워크인 전용</span></b>
+            <p class="lang" data-l="en">We do not take reservations by phone, Instagram or any app. Please come to the door and we will seat you in order of arrival. Lunch peaks between 12:00 and 13:30; after 13:30 there is usually no queue.</p>
+        <p class="lang" data-l="yue">我哋唔經電話、Instagram 或者任何 app 接受訂位。請直接嚟到舖頭，我哋按到店次序安排。午市 12:00–13:30 最旺，13:30 之後通常唔使排隊。</p>
+        <p class="lang" data-l="zh">我们不通过电话、Instagram 或任何应用接受预订。请直接到店，我们按到店顺序安排。午市 12:00–13:30 最忙，13:30 之后通常不用排队。</p>
+        <p class="lang" data-l="ko">전화, 인스타그램, 어떤 앱으로도 예약을 받지 않습니다. 매장에 오시면 도착 순서대로 안내합니다. 점심은 12:00–13:30이 가장 붐비고, 13:30 이후에는 대개 줄이 없습니다.</p>
+          </div>
+          <div class="callout green">
+            <b><span class="lang i" data-l="en">Dine-in only</span><span class="lang i" data-l="yue">只限堂食</span><span class="lang i" data-l="zh">只限堂食</span><span class="lang i" data-l="ko">매장 식사만</span></b>
+            <p class="lang" data-l="en">Every pot is served at the table, in the pot it was cooked in. We do not offer takeaway or delivery — the rice would lose exactly the part that matters on the way.</p>
+        <p class="lang" data-l="yue">每鍋都係喺煮佢嗰個鍋度送到枱上。我哋唔做外賣、唔做外送——喺路上嘅時間，啱啱會將最緊要嘅鍋巴整走。</p>
+        <p class="lang" data-l="zh">每锅都用煮它的那个锅端上桌。我们不设外卖、不做外送——路上的时间，刚好会把最要紧的锅巴弄没。</p>
+        <p class="lang" data-l="ko">모든 솥밥은 지은 그 솥 그대로 테이블에 나갑니다. 포장과 배달은 하지 않습니다. 옮기는 사이에 가장 중요한 누룽지가 상하기 때문입니다.</p>
+          </div>
+        </div>
+
+        <figure style="margin:0">
+          <div class="frame" style="height:100%; min-height:320px"><img src="img/interior.jpg" alt="Sol-Sot Central dining room with wood-panelled walls" loading="lazy"></div>
+          <figcaption class="note" style="margin-top:10px; letter-spacing:.06em">솔솥 센트럴 홀 · 店內 · The room</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="menu-band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="num">貳</span>
+        <h2><span class="lang i" data-l="en">The menu</span><span class="lang i" data-l="yue">餐牌</span><span class="lang i" data-l="zh">菜单</span><span class="lang i" data-l="ko">메뉴</span><span class="en">Menu · 餐牌 · 메뉴</span></h2>
+      </div>
+
+      <p class="lang" data-l="en">Every pot is cooked to order in cast iron and comes with banchan and a clear broth. Prices run from HK$78 for a side dish to HK$228 for the freshwater eel pot. The kitchen changes smaller items with the season, so ask the staff what is on that day.</p>
+        <p class="lang" data-l="yue">每鍋即叫即煮，跟韓式小菜同清湯。配菜由 HK$78 起，主菜最貴係 HK$228 嘅淡水鰻魚。小菜會隨季節轉，當日款式請問同事。</p>
+        <p class="lang" data-l="zh">每锅现点现煮，附韩式小菜和清汤。配菜由 HK$78 起，主菜最贵是 HK$228 的淡水鳗鱼。小菜随季节更换，当天款式请询问店员。</p>
+        <p class="lang" data-l="ko">모든 솥밥은 주문 후 쇠솥에 지어 내고 반찬과 맑은 국물이 함께 나갑니다. 사이드 HK$78부터, 가장 비싼 민물 장어 솥밥이 HK$228입니다. 계절에 따라 작은 품목이 바뀌니 그날의 구성은 직원에게 물어보세요.</p>
+
+      <div class="sig-grid">
+        <figure class="sig"><div class="frame"><img src="img/hero.jpg" alt="Steak hot pot rice" loading="lazy"></div><figcaption>스테이크 솥밥 · HK$158</figcaption></figure>
+        <figure class="sig"><div class="frame"><img src="img/table.jpg" alt="Sea bream and scallop hot pot rice" loading="lazy"></div><figcaption>도미 관자 솥밥 · HK$158</figcaption></figure>
+        <figure class="sig"><div class="frame"><img src="img/dish-abalone.jpg" alt="Abalone hot pot rice" loading="lazy"></div><figcaption>전복 솥밥 · HK$158</figcaption></figure>
+      </div>
+
+      <div class="notice">
+        <b><span class="lang i" data-l="en">One menu item per person</span><span class="lang i" data-l="yue">敬請每位客人惠顧一道菜</span><span class="lang i" data-l="zh">敬请每位客人惠顾一道菜</span><span class="lang i" data-l="ko">1인 1메뉴 주문 필수</span></b>
+        <p class="lang" data-l="en">Please note that we require one menu item per person, per visit. Thank you.</p>
+        <p class="lang" data-l="yue">每位客人惠顧一道菜，多謝合作。</p>
+        <p class="lang" data-l="zh">敬请每位客人惠顾一道菜，谢谢合作。</p>
+        <p class="lang" data-l="ko">저희 매장은 1인 1메뉴 주문이 필수입니다.</p>
+      </div>
+
+      <h3 class="menu-sub"><span class="lang i" data-l="en">Main</span><span class="lang i" data-l="yue">主菜</span><span class="lang i" data-l="zh">主菜</span><span class="lang i" data-l="ko">메인</span><span class="cnt">12</span></h3>
+      <div class="menu-list">
+        <div class="dish">
+          <div class="row"><span class="nm">Steak Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
+          <p class="alt"><span class="ko-t">스테이크 솥밥</span> · <span class="zh-t">牛扒煲仔飯</span><span class="zh-s">牛扒煲仔饭</span></p>
+          <p class="desc"><span class="lang" data-l="en">Our signature: premium beef cutlet cooked to order, finished with a seasoned egg yolk.</span>
+        <span class="lang" data-l="yue">招牌菜。靚牛扒即叫即煎，面頭加一隻醬油蛋黃。</span>
+        <span class="lang" data-l="zh">招牌菜。精选牛扒现点现煎，上面加一颗酱油蛋黄。</span>
+        <span class="lang" data-l="ko">시그니처. 좋은 소고기 등심을 주문 후 구워, 간장에 절인 노른자를 올립니다.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Sea Bream &amp; Scallop Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
+          <p class="alt"><span class="ko-t">도미 관자 솥밥</span> · <span class="zh-t">鯛魚帶子煲仔飯</span><span class="zh-s">鲷鱼带子煲仔饭</span></p>
+          <p class="desc"><span class="lang" data-l="en">Fresh sea bream and plump scallops — savoury, light, a little of the sea.</span>
+        <span class="lang" data-l="yue">鮮鯛魚同厚身帶子，鮮甜清爽，帶少少海水味。</span>
+        <span class="lang" data-l="zh">鲜鲷鱼和厚身带子，鲜甜清爽，带一点海水味。</span>
+        <span class="lang" data-l="ko">도미와 통통한 관자를 올려 담백하고 감칠맛이 나는 솥밥.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Abalone Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
+          <p class="alt"><span class="ko-t">전복 솥밥</span> · <span class="zh-t">鮑魚煲仔飯</span><span class="zh-s">鲍鱼煲仔饭</span></p>
+          <p class="desc"><span class="lang" data-l="en">Tender abalone with a sauce made from abalone viscera.</span>
+        <span class="lang" data-l="yue">腍滑鮑魚，配用鮑魚內臟熬成嘅醬汁。</span>
+        <span class="lang" data-l="zh">软嫩鲍鱼，配用鲍鱼内脏熬成的酱汁。</span>
+        <span class="lang" data-l="ko">부드러운 전복에 전복 내장으로 만든 소스를 곁들입니다.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Freshwater Eel Hot Pot Rice</span><span class="dots"></span><span class="price">HK$228</span></div>
+          <p class="alt"><span class="ko-t">민물 장어 솥밥</span> · <span class="zh-t">淡水鰻魚煲仔飯</span><span class="zh-s">淡水鳗鱼煲仔饭</span></p>
+          <p class="desc"><span class="lang" data-l="en">Eel glazed in our signature sauce and grilled until caramelised.</span>
+        <span class="lang" data-l="yue">鰻魚搽上自家醬汁燒到焦香。</span>
+        <span class="lang" data-l="zh">鳗鱼刷上自家酱汁烤至焦香。</span>
+        <span class="lang" data-l="ko">장어에 매장 소스를 발라 노릇하게 구워 올립니다.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Salmon Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
+          <p class="alt"><span class="ko-t">연어 솥밥</span> · <span class="zh-t">三文魚煲仔飯</span><span class="zh-s">三文鱼煲仔饭</span></p>
+          <p class="desc"><span class="lang" data-l="en">Norwegian salmon and ikura with a special sauce.</span>
+        <span class="lang" data-l="yue">挪威三文魚加三文魚子，配特製醬汁。</span>
+        <span class="lang" data-l="zh">挪威三文鱼加三文鱼籽，配特制酱汁。</span>
+        <span class="lang" data-l="ko">노르웨이 연어와 연어알을 특제 소스와 함께.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Cheese Dak-Galbi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
+          <p class="alt"><span class="ko-t">치즈 닭갈비 솥밥</span> · <span class="zh-t">芝士辣雞煲仔飯</span><span class="zh-s">芝士辣鸡煲仔饭</span></p>
+          <p class="desc"><span class="lang" data-l="en">Chicken thigh in a spicy, savoury sauce under melted cheese.</span>
+        <span class="lang" data-l="yue">雞髀肉用辣醬炒香，面頭鋪溶芝士。</span>
+        <span class="lang" data-l="zh">鸡腿肉用辣酱炒香，上面铺融化芝士。</span>
+        <span class="lang" data-l="ko">닭다리살을 매콤한 양념에 볶아 치즈를 듬뿍 올립니다.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Beef Plate &amp; Kimchi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
+          <p class="alt"><span class="ko-t">우삼겹 김치 솥밥</span> · <span class="zh-t">牛五花泡菜煲仔飯</span><span class="zh-s">牛五花泡菜煲仔饭</span></p>
+          <p class="desc"><span class="lang" data-l="en">Thin-sliced beef plate with fermented kimchi and bean sprouts.</span>
+        <span class="lang" data-l="yue">薄切牛五花配發酵泡菜同芽菜。</span>
+        <span class="lang" data-l="zh">薄切牛五花配发酵泡菜和豆芽。</span>
+        <span class="lang" data-l="ko">얇게 썬 우삼겹에 익은 김치와 콩나물을 곁들입니다.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Spicy Baby Octopus Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
+          <p class="alt"><span class="ko-t">쭈꾸미 볶음 솥밥</span> · <span class="zh-t">辣炒小章魚煲仔飯</span><span class="zh-s">辣炒小章鱼煲仔饭</span></p>
+          <p class="desc"><span class="lang" data-l="en">Chewy baby octopus in a rich, spicy sauce.</span>
+        <span class="lang" data-l="yue">小章魚爽口，用濃辣醬炒香。</span>
+        <span class="lang" data-l="zh">小章鱼爽口，用浓辣酱炒香。</span>
+        <span class="lang" data-l="ko">쫄깃한 쭈꾸미를 진한 매운 양념에 볶아 올립니다.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Spinach Steak Hot Pot Rice</span><span class="dots"></span><span class="price">HK$168</span></div>
+          <p class="alt"><span class="ko-t">시금치 스테이크 솥밥</span> · <span class="zh-t">菠菜牛扒煲仔飯</span><span class="zh-s">菠菜牛扒煲仔饭</span></p>
+          <p class="desc"><span class="lang" data-l="en">Steak cooked with fresh spinach and soybean paste.</span>
+        <span class="lang" data-l="yue">牛扒配新鮮菠菜同大醬，味道清爽。</span>
+        <span class="lang" data-l="zh">牛扒配新鲜菠菜和大酱，味道清爽。</span>
+        <span class="lang" data-l="ko">스테이크를 신선한 시금치, 된장과 함께 볶아 담백합니다.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Beef Plate Hot Pot Rice</span><span class="dots"></span><span class="price">HK$128</span></div>
+          <p class="alt"><span class="ko-t">우삼겹 솥밥</span> · <span class="zh-t">牛五花煲仔飯</span><span class="zh-s">牛五花煲仔饭</span></p>
+          <p class="desc"><span class="lang" data-l="en">Beef plate grilled with a rich soy-based sauce.</span>
+        <span class="lang" data-l="yue">牛五花用濃醬油汁燒香。</span>
+        <span class="lang" data-l="zh">牛五花用浓酱油汁烤香。</span>
+        <span class="lang" data-l="ko">우삼겹을 진한 간장 양념에 구워 향을 냅니다.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Yuringi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$128</span></div>
+          <p class="alt"><span class="ko-t">유린기 솥밥</span> · <span class="zh-t">油淋雞煲仔飯</span><span class="zh-s">油淋鸡煲仔饭</span></p>
+          <p class="desc"><span class="lang" data-l="en">Crisp fried chicken, sliced leek and soy-lemon sauce.</span>
+        <span class="lang" data-l="yue">炸雞件配蔥絲同檸檬豉油汁。</span>
+        <span class="lang" data-l="zh">炸鸡块配葱丝和柠檬酱油汁。</span>
+        <span class="lang" data-l="ko">바삭한 닭튀김에 파채와 레몬간장 소스를 곁들입니다.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Cockle Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
+          <p class="alt"><span class="ko-t">꼬막 솥밥</span> · <span class="zh-t">血蛤煲仔飯</span><span class="zh-s">血蛤煲仔饭</span></p>
+          <p class="desc"><span class="lang" data-l="en">Fresh cockles cooked in our house-made sauce.</span>
+        <span class="lang" data-l="yue">新鮮血蛤用自家醬汁煮，鮮甜。</span>
+        <span class="lang" data-l="zh">新鲜血蛤用自家酱汁煮，鲜甜。</span>
+        <span class="lang" data-l="ko">싱싱한 꼬막을 매장 소스에 조려 냅니다.</span></p>
+        </div>
+      </div>
+
+      <h3 class="menu-sub"><span class="lang i" data-l="en">Feast set</span><span class="lang i" data-l="yue">套餐</span><span class="lang i" data-l="zh">套餐</span><span class="lang i" data-l="ko">한상</span><span class="cnt">2</span></h3>
+      <div class="menu-list">
+        <div class="dish">
+          <div class="row"><span class="nm">Pollock Roe Scallop Hot Pot Rice &amp; Beef Set</span><span class="dots"></span><span class="price">HK$168</span></div>
+          <p class="alt"><span class="ko-t">명란 관자 솥밥 우삼겹 한상</span> · <span class="zh-t">明太子帶子煲仔飯配牛五花套餐</span><span class="zh-s">明太子带子煲仔饭配牛五花套餐</span></p>
+          <p class="desc"><span class="lang" data-l="en">The pollock roe and scallop pot, served with grilled beef plate.</span>
+        <span class="lang" data-l="yue">明太子帶子釜飯，跟燒牛五花一齊上。</span>
+        <span class="lang" data-l="zh">明太子带子釜饭，配烤牛五花一起上。</span>
+        <span class="lang" data-l="ko">명란 관자 솥밥에 구운 우삼겹을 곁들인 한상.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Spicy Baby Octopus Hot Pot Rice &amp; Beef Set</span><span class="dots"></span><span class="price">HK$188</span></div>
+          <p class="alt"><span class="ko-t">쭈꾸미 솥밥 우삼겹 한상</span> · <span class="zh-t">辣炒小章魚煲仔飯配牛五花套餐</span><span class="zh-s">辣炒小章鱼煲仔饭配牛五花套餐</span></p>
+          <p class="desc"><span class="lang" data-l="en">The spicy baby octopus pot, served with grilled beef plate.</span>
+        <span class="lang" data-l="yue">辣炒小章魚釜飯，跟燒牛五花一齊上。</span>
+        <span class="lang" data-l="zh">辣炒小章鱼釜饭，配烤牛五花一起上。</span>
+        <span class="lang" data-l="ko">쭈꾸미 솥밥에 구운 우삼겹을 곁들인 한상.</span></p>
+        </div>
+      </div>
+
+      <h3 class="menu-sub"><span class="lang i" data-l="en">Side dish</span><span class="lang i" data-l="yue">配菜</span><span class="lang i" data-l="zh">配菜</span><span class="lang i" data-l="ko">사이드</span><span class="cnt">4</span></h3>
+      <div class="menu-list">
+        <div class="dish">
+          <div class="row"><span class="nm">Crispy Deep-fried Tteokgalbi</span><span class="dots"></span><span class="price">HK$98</span></div>
+          <p class="alt"><span class="ko-t">떡갈비 튀김</span> · <span class="zh-t">酥炸韓式手打肉餅</span><span class="zh-s">酥炸韩式手打肉饼</span></p>
+          <p class="desc"><span class="lang" data-l="en">Hand-made Korean meat patty, crisp outside and juicy inside.</span>
+        <span class="lang" data-l="yue">手打韓式肉餅，外脆內嫩。</span>
+        <span class="lang" data-l="zh">手打韩式肉饼，外脆内嫩。</span>
+        <span class="lang" data-l="ko">손으로 빚은 떡갈비를 튀겨 겉은 바삭하고 속은 촉촉합니다.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Cheese Pork Cutlet</span><span class="dots"></span><span class="price">HK$108</span></div>
+          <p class="alt"><span class="ko-t">치즈 돈까스</span> · <span class="zh-t">芝士豬扒</span><span class="zh-s">芝士猪扒</span></p>
+          <p class="desc"><span class="lang" data-l="en">Pork cutlet under mozzarella, with a sweet fruit sauce.</span>
+        <span class="lang" data-l="yue">豬扒上面鋪莫扎瑞拉芝士，跟水果甜醬。</span>
+        <span class="lang" data-l="zh">猪扒上面铺马苏里拉芝士，配水果甜酱。</span>
+        <span class="lang" data-l="ko">돈까스에 모차렐라 치즈를 올리고 과일 소스를 곁들입니다.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Homemade Fried Shrimp</span><span class="dots"></span><span class="price">HK$78</span></div>
+          <p class="alt"><span class="ko-t">직접 만든 새우튀김</span> · <span class="zh-t">自家製炸蝦</span><span class="zh-s">自家制炸虾</span></p>
+          <p class="desc"><span class="lang" data-l="en">Shrimp fried in sweet chilli sauce.</span>
+        <span class="lang" data-l="yue">自家製炸蝦，配甜辣醬。</span>
+        <span class="lang" data-l="zh">自家制炸虾，配甜辣酱。</span>
+        <span class="lang" data-l="ko">직접 튀긴 새우에 달콤매콤한 소스를 입혔습니다.</span></p>
+        </div>
+        <div class="dish">
+          <div class="row"><span class="nm">Yuringi</span><span class="dots"></span><span class="price">HK$78</span></div>
+          <p class="alt"><span class="ko-t">유린기</span> · <span class="zh-t">油淋雞</span><span class="zh-s">油淋鸡</span></p>
+          <p class="desc"><span class="lang" data-l="en">Crisp chicken with leek and house yuringi sauce.</span>
+        <span class="lang" data-l="yue">炸雞配蔥絲同自家油淋汁。</span>
+        <span class="lang" data-l="zh">炸鸡配葱丝和自家油淋汁。</span>
+        <span class="lang" data-l="ko">닭튀김에 파채와 매장 유린기 소스를 곁들입니다.</span></p>
+        </div>
+      </div>
+
+      <p class="note" style="margin-top:24px"><span class="lang i" data-l="en">Prices in Hong Kong dollars, as of December 2026.</span><span class="lang i" data-l="yue">價錢以港幣計，2026 年 12 月生效。</span><span class="lang i" data-l="zh">价格以港币计，2026 年 12 月生效。</span><span class="lang i" data-l="ko">가격은 홍콩달러 기준, 2026년 12월 시점입니다.</span></p>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="num">參</span>
+        <h2><span class="lang i" data-l="en">Before you come</span><span class="lang i" data-l="yue">嚟之前要知</span><span class="lang i" data-l="zh">来之前请注意</span><span class="lang i" data-l="ko">이용 안내</span><span class="en">House rules · 店內須知 · 이용 안내</span></h2>
+      </div>
+      <ol class="rules">
+        <li class="rule">
+          <span class="no">一</span>
+          <div>
+            <h3><span class="lang i" data-l="en">Walk-in only</span><span class="lang i" data-l="yue">只接受現場候位</span><span class="lang i" data-l="zh">只接受现场候位</span><span class="lang i" data-l="ko">워크인 전용</span></h3>
+            <p class="lang" data-l="en">We seat every party in order of arrival and do not take reservations by phone, Instagram DM or any booking platform.</p>
+        <p class="lang" data-l="yue">我哋按到店次序安排座位，唔經電話、Instagram DM 或者任何訂位平台留座。</p>
+        <p class="lang" data-l="zh">我们按到店顺序安排座位，不通过电话、Instagram 私信或任何预订平台留座。</p>
+        <p class="lang" data-l="ko">오신 순서대로 안내하며, 전화·인스타그램 DM·어떤 예약 플랫폼으로도 자리를 잡아 두지 않습니다.</p>
+          </div>
+        </li>
+        <li class="rule">
+          <span class="no">二</span>
+          <div>
+            <h3><span class="lang i" data-l="en">Dine-in only</span><span class="lang i" data-l="yue">只限堂食</span><span class="lang i" data-l="zh">只限堂食</span><span class="lang i" data-l="ko">매장 식사만</span></h3>
+            <p class="lang" data-l="en">No takeaway and no delivery: the pot comes to the table in the iron it was cooked in, and the scorched rice at the bottom does not survive a journey.</p>
+        <p class="lang" data-l="yue">唔設外賣、唔做外送：釜飯連煮佢嗰個鐵鍋一齊上枱，鍋底嘅鍋巴經唔起運送。</p>
+        <p class="lang" data-l="zh">不设外卖、不做外送：釜饭连同煮它的铁锅一起上桌，锅底的锅巴经不起运送。</p>
+        <p class="lang" data-l="ko">포장과 배달은 하지 않습니다. 솥밥은 지은 솥째로 나가고, 바닥의 누룽지는 옮기면 남지 않습니다.</p>
+          </div>
+        </li>
+        <li class="rule">
+          <span class="no">三</span>
+          <div>
+            <h3><span class="lang i" data-l="en">One menu item per person</span><span class="lang i" data-l="yue">每位客人惠顧一道菜</span><span class="lang i" data-l="zh">每位客人惠顾一道菜</span><span class="lang i" data-l="ko">1인 1메뉴 주문 필수</span></h3>
+            <p class="lang" data-l="en">Please note that we require one menu item per person, per visit. Thank you.</p>
+        <p class="lang" data-l="yue">敬請每位客人惠顧一道菜，多謝合作。</p>
+        <p class="lang" data-l="zh">敬请每位客人惠顾一道菜，谢谢合作。</p>
+        <p class="lang" data-l="ko">저희 매장은 1인 1메뉴 주문이 필수입니다.</p>
+          </div>
+        </li>
+        <li class="rule">
+          <span class="no">四</span>
+          <div>
+            <h3><span class="lang i" data-l="en">At lunch, come together</span><span class="lang i" data-l="yue">午市齊人入座</span><span class="lang i" data-l="zh">午市请齐人入座</span><span class="lang i" data-l="ko">점심시간 일행 동반·선주문</span></h3>
+            <p class="lang" data-l="en">During lunch hours, to keep seating moving for the next guests, please arrive together as a full party or have the first guest place the order in advance.</p>
+        <p class="lang" data-l="yue">午市時段為免阻住下一輪客人，請同枱客人齊人先入座，或者由已到場嘅客人先落單。</p>
+        <p class="lang" data-l="zh">午市时段为避免影响下一轮客人，请同桌客人到齐后入座，或由已到场的客人先点单。</p>
+        <p class="lang" data-l="ko">점심시간에는 다음 손님을 위해 일행분이 함께 오시거나, 먼저 오신 분이 주문을 먼저 해 주셔야 합니다.</p>
+          </div>
+        </li>
+        <li class="rule">
+          <span class="no">五</span>
+          <div>
+            <h3><span class="lang i" data-l="en">Parties of three</span><span class="lang i" data-l="yue">三位同行</span><span class="lang i" data-l="zh">三位同行</span><span class="lang i" data-l="ko">3명 방문 시</span></h3>
+            <p class="lang" data-l="en">During busy hours, parties of 3 may be seated together at a single table.</p>
+        <p class="lang" data-l="yue">繁忙時段如果 3 位一齊嚟，有機會安排坐埋同一張枱，敬請見諒。</p>
+        <p class="lang" data-l="zh">繁忙时段如 3 位同行，有机会安排同坐一张餐桌，敬请见谅。</p>
+        <p class="lang" data-l="ko">바쁜 시간대에는 3명 방문 시 한 테이블에 함께 앉으실 수 있습니다.</p>
+          </div>
+        </li>
+        <li class="rule">
+          <span class="no">六</span>
+          <div>
+            <h3><span class="lang i" data-l="en">70 minutes at the table</span><span class="lang i" data-l="yue">用餐限時 70 分鐘</span><span class="lang i" data-l="zh">用餐限时 70 分钟</span><span class="lang i" data-l="ko">식사 시간 70분</span></h3>
+            <p class="lang" data-l="en">Dining time is limited to 1 hour 10 minutes (70 minutes) to accommodate waiting guests.</p>
+        <p class="lang" data-l="yue">為咗下一輪客人可以順利入座，用餐時間限時 1 小時 10 分鐘（70 分鐘）。</p>
+        <p class="lang" data-l="zh">为了让下一轮客人顺利入座，用餐时间限时为 1 小时 10 分钟（70 分钟）。</p>
+        <p class="lang" data-l="ko">원활한 좌석 회전과 다음 손님을 위해 식사 시간은 1시간 10분(70분)으로 제한됩니다.</p>
+          </div>
+        </li>
+        <li class="rule">
+          <span class="no">七</span>
+          <div>
+            <h3><span class="lang i" data-l="en">Payment</span><span class="lang i" data-l="yue">付款方式</span><span class="lang i" data-l="zh">付款方式</span><span class="lang i" data-l="ko">결제수단</span></h3>
+            <p class="lang" data-l="en">Visa, Mastercard, Apple Pay, AlipayHK, WeChat Pay and cash. Octopus is not accepted.</p>
+        <p class="lang" data-l="yue">Visa、Mastercard、Apple Pay、支付寶香港、微信支付同現金。唔收八達通。</p>
+        <p class="lang" data-l="zh">Visa、Mastercard、Apple Pay、支付宝香港、微信支付和现金。不收八达通。</p>
+        <p class="lang" data-l="ko">Visa, Mastercard, Apple Pay, AlipayHK, WeChat Pay, 현금을 받습니다. 옥토퍼스는 받지 않습니다.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="num">肆</span>
+        <h2><span class="lang i" data-l="en">Three steps, in this order</span><span class="lang i" data-l="yue">三個步驟，次序唔好反</span><span class="lang i" data-l="zh">三个步骤，顺序不要反</span><span class="lang i" data-l="ko">세 단계, 순서대로</span><span class="en">How to eat · 食法 · 먹는 법</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="han">一</span>
+          <h3><span class="lang i" data-l="en">Mix</span><span class="lang i" data-l="yue">拌飯</span><span class="lang i" data-l="zh">拌饭</span><span class="lang i" data-l="ko">비비기</span></h3>
+          <p class="lang" data-l="en">Spoon the topping to one side, add the sauce, and mix the rice through so every grain is coated. Do it now, while the pot is hottest.</p>
+        <p class="lang" data-l="yue">將配料撥去一邊，落醬汁，將飯拌勻，等每粒米都沾到。趁鍋最熱嘅時候做。</p>
+        <p class="lang" data-l="zh">把配料拨到一边，加酱汁，把饭拌匀，让每粒米都沾上。趁锅最热的时候拌。</p>
+        <p class="lang" data-l="ko">고명을 한쪽으로 밀고 양념을 넣어 밥을 골고루 비빕니다. 솥이 가장 뜨거울 때 하세요.</p>
+        </div>
+        <div class="step">
+          <span class="han">二</span>
+          <h3><span class="lang i" data-l="en">Empty the bowl</span><span class="lang i" data-l="yue">盛出</span><span class="lang i" data-l="zh">盛出</span><span class="lang i" data-l="ko">덜기</span></h3>
+          <p class="lang" data-l="en">Spoon the rice out into the bowl and leave the thin layer stuck to the bottom of the pot. Do not scrape it — it is the next course.</p>
+        <p class="lang" data-l="yue">將飯盛落碗，鍋底留一層薄薄嘅飯。唔好刮清——嗰層就係下一道。</p>
+        <p class="lang" data-l="zh">把饭盛到碗里，锅底留一层薄薄的饭。不要刮干净——那是下一道。</p>
+        <p class="lang" data-l="ko">밥을 그릇에 덜어 내고, 솥 바닥에 얇게 붙은 층은 남겨 둡니다. 긁어내지 마세요. 그게 다음 코스입니다.</p>
+        </div>
+        <div class="step">
+          <span class="han">三</span>
+          <h3><span class="lang i" data-l="en">Broth, lid on</span><span class="lang i" data-l="yue">加湯焗鍋巴</span><span class="lang i" data-l="zh">加汤焗锅巴</span><span class="lang i" data-l="ko">숭늉</span></h3>
+          <p class="lang" data-l="en">Pour the clear broth into the pot, put the lid back on and wait two or three minutes. The scorched rice loosens into a soup — <em>nurungji</em> — and that is how the meal ends.</p>
+        <p class="lang" data-l="yue">將清湯倒入鍋，蓋返個蓋，等兩三分鐘。鍋巴會鬆開變成湯——鍋巴湯，咁先算食完一餐。</p>
+        <p class="lang" data-l="zh">把清汤倒进锅里，盖回锅盖，等两三分钟。锅巴会松开变成汤——锅巴汤，这样才算吃完一餐。</p>
+        <p class="lang" data-l="ko">맑은 국물을 솥에 붓고 뚜껑을 덮어 2~3분 기다립니다. 누룽지가 풀어져 숭늉이 되고, 그걸로 식사가 끝납니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="num">伍</span>
+        <h2><span class="lang i" data-l="en">Pottinger Street, ground floor</span><span class="lang i" data-l="yue">砵典乍街，地舖</span><span class="lang i" data-l="zh">砵典乍街，地铺</span><span class="lang i" data-l="ko">포팅어 스트리트, 지층</span><span class="en">Visit · 到店 · 오시는 길</span></h2>
+      </div>
+
+      <div class="visit">
+        <div>
+          <table class="hours">
+            <tr><th><span class="lang i" data-l="en">Address · 地址 · 주소</span><span class="lang i" data-l="yue">地址 · Address</span><span class="lang i" data-l="zh">地址 · Address</span><span class="lang i" data-l="ko">주소 · Address</span></th></tr>
+            <tr><td><span class="lang i" data-l="en">G/F, 10 Pottinger Street, Central, Hong Kong<br><span class="note">中環砵典乍街10號地舖（致生大廈）</span></span><span class="lang i" data-l="yue">中環砵典乍街 10 號地舖（致生大廈）<br><span class="note">G/F, 10 Pottinger Street, Central</span></span><span class="lang i" data-l="zh">中环砵典乍街 10 号地铺（致生大厦）<br><span class="note">G/F, 10 Pottinger Street, Central</span></span><span class="lang i" data-l="ko">G/F, 10 Pottinger Street, Central, Hong Kong<br><span class="note">중완 포팅어 스트리트 10번지 지층（致生大廈）</span></span></td></tr>
+          </table>
+          <table class="hours">
+            <tr><th><span class="lang i" data-l="en">Hours · 營業時間 · 영업시간</span><span class="lang i" data-l="yue">營業時間 · Hours</span><span class="lang i" data-l="zh">营业时间 · Hours</span><span class="lang i" data-l="ko">영업시간 · Hours</span></th></tr>
+            <tr><td><span class="lang i" data-l="en">Lunch</span><span class="lang i" data-l="yue">午市</span><span class="lang i" data-l="zh">午市</span><span class="lang i" data-l="ko">점심</span> 11:00–15:00 <span class="note">· <span class="lang i" data-l="en">last order</span><span class="lang i" data-l="yue">最後落單</span><span class="lang i" data-l="zh">最后点单</span><span class="lang i" data-l="ko">라스트오더</span> 14:20</span></td></tr>
+            <tr><td><span class="lang i" data-l="en">Dinner</span><span class="lang i" data-l="yue">晚市</span><span class="lang i" data-l="zh">晚市</span><span class="lang i" data-l="ko">저녁</span> 17:00–22:00 <span class="note">· <span class="lang i" data-l="en">last order</span><span class="lang i" data-l="yue">最後落單</span><span class="lang i" data-l="zh">最后点单</span><span class="lang i" data-l="ko">라스트오더</span> 21:20</span></td></tr>
+            <tr><td class="note"><span class="lang i" data-l="en">Open every day</span><span class="lang i" data-l="yue">每日營業</span><span class="lang i" data-l="zh">每天营业</span><span class="lang i" data-l="ko">매일 영업</span></td></tr>
+          </table>
+          <table class="hours">
+            <tr><th><span class="lang i" data-l="en">Getting here · 交通 · 오는 길</span><span class="lang i" data-l="yue">點樣嚟 · Getting here</span><span class="lang i" data-l="zh">怎么来 · Getting here</span><span class="lang i" data-l="ko">오는 길 · Getting here</span></th></tr>
+            <tr><td><span class="lang i" data-l="en">MTR Central Station, Exit C — about a five-minute walk. We are a short walk from the Central–Mid-Levels Escalator, on the stone-slab section of Pottinger Street.</span><span class="lang i" data-l="yue">港鐵中環站 C 出口，行大約 5 分鐘。由中環至半山自動扶手電梯行幾分鐘就到，喺砵典乍街石板段。</span><span class="lang i" data-l="zh">港铁中环站 C 出口，步行约 5 分钟。从中环至半山自动扶梯步行几分钟即到，位于砵典乍街石板段。</span><span class="lang i" data-l="ko">지하철 센트럴역 C출구에서 도보 약 5분. 센트럴–미드레벨스 에스컬레이터에서 걸어서 몇 분, 포팅어 스트리트 돌계단 구간에 있습니다.</span></td></tr>
+          </table>
+          <div class="cta">
+            <a class="btn primary" href="https://www.google.com/maps/place/?q=place_id:ChIJJYoNQyMBBDQR7Ej3PWn66mg" target="_blank" rel="noopener">Google Maps</a>
+            <a class="btn" href="https://maps.apple.com/place?place-id=I8899F18D16F43A7" target="_blank" rel="noopener">Apple Maps</a>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <div class="frame" style="height:100%; min-height:320px"><img src="img/storefront.jpg" alt="Sol-Sot Central on Pottinger Street, Central" loading="lazy"></div>
+          <figcaption class="note" style="margin-top:10px; letter-spacing:.06em">砵典乍街10號 · 10 Pottinger Street</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="num">陸</span>
+        <h2><span class="lang i" data-l="en">Questions we are asked at the door</span><span class="lang i" data-l="yue">門口最常被問嘅問題</span><span class="lang i" data-l="zh">门口最常被问的问题</span><span class="lang i" data-l="ko">입구에서 가장 많이 받는 질문</span><span class="en">FAQ · 常見問題 · 자주 묻는 질문</span></h2>
+      </div>
+      <details open>
+        <summary><span class="lang i" data-l="en">Do you take reservations?</span><span class="lang i" data-l="yue">可以訂位嗎？</span><span class="lang i" data-l="zh">可以预订吗？</span><span class="lang i" data-l="ko">예약을 받나요?</span></summary>
+        <p class="lang" data-l="en">No. Sol-Sot Central is walk-in only, for every party size and every day. We do not hold tables by phone, Instagram DM or any booking platform.</p>
+        <p class="lang" data-l="yue">唔得。Sol-Sot 中環店任何日子、幾多人都只接受現場候位，唔會經電話、Instagram 或者任何訂位平台留座。</p>
+        <p class="lang" data-l="zh">不可以。Sol-Sot 中环店任何日子、任何人数都只接受现场候位，不会通过电话、Instagram 或任何预订平台留座。</p>
+        <p class="lang" data-l="ko">아니요. 솔솥 센트럴은 날짜와 인원에 관계없이 워크인 전용입니다. 전화, 인스타그램 DM, 어떤 예약 플랫폼으로도 자리를 잡아 두지 않습니다.</p>
+      </details>
+      <details>
+        <summary><span class="lang i" data-l="en">Can I order takeaway or delivery?</span><span class="lang i" data-l="yue">可以外賣或者外送嗎？</span><span class="lang i" data-l="zh">可以外卖或外送吗？</span><span class="lang i" data-l="ko">포장이나 배달이 되나요?</span></summary>
+        <p class="lang" data-l="en">No. We are dine-in only. The pot rice is served in the cast-iron pot it was cooked in, and the scorched rice at the bottom is part of the meal — it does not survive a journey.</p>
+        <p class="lang" data-l="yue">唔可以。只限堂食。釜飯連煮佢嗰個鐵鍋一齊上枱，鍋底嘅鍋巴係呢一餐嘅一部分，經唔起運送。</p>
+        <p class="lang" data-l="zh">不可以。只限堂食。釜饭连同煮它的铁锅一起上桌，锅底的锅巴是这一餐的一部分，经不起运送。</p>
+        <p class="lang" data-l="ko">포장과 배달은 하지 않습니다. 매장 식사만 가능합니다. 솥밥은 지은 솥째로 나가고 바닥의 누룽지가 식사의 일부라서 옮기면 남지 않습니다.</p>
+      </details>
+      <details>
+        <summary><span class="lang i" data-l="en">What are your opening hours and last orders?</span><span class="lang i" data-l="yue">營業時間同最後落單係幾點？</span><span class="lang i" data-l="zh">营业时间和最后点单是几点？</span><span class="lang i" data-l="ko">영업시간과 라스트오더는 몇 시인가요?</span></summary>
+        <p class="lang" data-l="en">Every day: lunch 11:00–15:00 with the last order at 14:20, dinner 17:00–22:00 with the last order at 21:20. The kitchen stops at the last-order time, so arriving after 14:20 or 21:20 means we cannot cook for you that session.</p>
+        <p class="lang" data-l="yue">每日午市 11:00–15:00（最後落單 14:20）、晚市 17:00–22:00（最後落單 21:20）。廚房到最後落單時間就會停，14:20 或 21:20 之後先到，嗰一輪就煮唔到。</p>
+        <p class="lang" data-l="zh">每天午市 11:00–15:00（最后点单 14:20）、晚市 17:00–22:00（最后点单 21:20）。厨房到最后点单时间就停止，14:20 或 21:20 之后到店，该时段就无法供应。</p>
+        <p class="lang" data-l="ko">매일 점심 11:00–15:00(라스트오더 14:20), 저녁 17:00–22:00(라스트오더 21:20)입니다. 라스트오더 시각에 주방이 마감하므로 14:20이나 21:20 이후에 오시면 그 타임에는 조리가 어렵습니다.</p>
+      </details>
+      <details>
+        <summary><span class="lang i" data-l="en">How much does it cost?</span><span class="lang i" data-l="yue">價錢大約幾多？</span><span class="lang i" data-l="zh">人均消费多少？</span><span class="lang i" data-l="ko">1인 얼마 정도인가요?</span></summary>
+        <p class="lang" data-l="en">Pot rice runs from HK$128 to HK$228 — most pots are HK$138–158, the freshwater eel is HK$228. Side dishes are HK$78–108 and the two feast sets are HK$168 and HK$188. Every pot comes with banchan and clear broth.</p>
+        <p class="lang" data-l="yue">釜飯由 HK$128 至 HK$228，大部分 HK$138–158，淡水鰻魚 HK$228。配菜 HK$78–108，兩款套餐 HK$168 同 HK$188。每鍋跟韓式小菜同清湯。</p>
+        <p class="lang" data-l="zh">釜饭由 HK$128 至 HK$228，大部分 HK$138–158，淡水鳗鱼 HK$228。配菜 HK$78–108，两款套餐 HK$168 和 HK$188。每锅附韩式小菜和清汤。</p>
+        <p class="lang" data-l="ko">솥밥은 HK$128~228입니다. 대부분 HK$138~158이고 민물 장어가 HK$228입니다. 사이드는 HK$78~108, 한상은 HK$168과 HK$188입니다. 반찬과 맑은 국물은 함께 나갑니다.</p>
+      </details>
+      <details>
+        <summary><span class="lang i" data-l="en">Is there a minimum order?</span><span class="lang i" data-l="yue">有冇最低消費？</span><span class="lang i" data-l="zh">有最低消费吗？</span><span class="lang i" data-l="ko">최소 주문이 있나요?</span></summary>
+        <p class="lang" data-l="en">Yes — one menu item per person, per visit. Please note that we require one menu item per person. Thank you.</p>
+        <p class="lang" data-l="yue">有。敬請每位客人惠顧一道菜，多謝合作。</p>
+        <p class="lang" data-l="zh">有。敬请每位客人惠顾一道菜，谢谢合作。</p>
+        <p class="lang" data-l="ko">네, 1인 1메뉴 주문이 필수입니다.</p>
+      </details>
+      <details>
+        <summary><span class="lang i" data-l="en">We are three — can we sit together?</span><span class="lang i" data-l="yue">我哋三個人，可以坐埋一張枱嗎？</span><span class="lang i" data-l="zh">我们三个人，可以坐一张桌吗？</span><span class="lang i" data-l="ko">3명인데 한 테이블에 앉을 수 있나요?</span></summary>
+        <p class="lang" data-l="en">During busy hours, parties of 3 may be seated together at a single table. At lunch, to keep seating moving for the next guests, please arrive together as a full party or have the first guest place the order in advance.</p>
+        <p class="lang" data-l="yue">繁忙時段如果 3 位一齊嚟，有機會安排坐埋同一張枱。午市為免阻住下一輪客人，請齊人先入座，或者由已到場嘅客人先落單。</p>
+        <p class="lang" data-l="zh">繁忙时段如 3 位同行，有机会安排同坐一张餐桌。午市为避免影响下一轮客人，请到齐后入座，或由已到场的客人先点单。</p>
+        <p class="lang" data-l="ko">바쁜 시간대에는 3명 방문 시 한 테이블에 함께 앉으실 수 있습니다. 점심시간에는 다음 손님을 위해 일행분이 함께 오시거나, 먼저 오신 분이 주문을 먼저 해 주셔야 합니다.</p>
+      </details>
+      <details>
+        <summary><span class="lang i" data-l="en">How long can we stay?</span><span class="lang i" data-l="yue">可以食幾耐？</span><span class="lang i" data-l="zh">可以用餐多久？</span><span class="lang i" data-l="ko">식사 시간은 얼마나 되나요?</span></summary>
+        <p class="lang" data-l="en">Dining time is limited to 1 hour 10 minutes (70 minutes) to accommodate waiting guests.</p>
+        <p class="lang" data-l="yue">為咗下一輪客人可以順利入座，用餐時間限時 1 小時 10 分鐘（70 分鐘）。</p>
+        <p class="lang" data-l="zh">为了让下一轮客人顺利入座，用餐时间限时为 1 小时 10 分钟（70 分钟）。</p>
+        <p class="lang" data-l="ko">원활한 좌석 회전과 다음 손님을 위해 식사 시간은 1시간 10분(70분)으로 제한됩니다.</p>
+      </details>
+      <details>
+        <summary><span class="lang i" data-l="en">How do I eat it?</span><span class="lang i" data-l="yue">點食先啱？</span><span class="lang i" data-l="zh">怎么吃？</span><span class="lang i" data-l="ko">어떻게 먹나요?</span></summary>
+        <p class="lang" data-l="en">Mix the rice with the sauce while the pot is hot, spoon the rice out and leave the layer at the bottom, then pour the clear broth into the pot, cover it and wait two or three minutes for the scorched rice to loosen into a soup.</p>
+        <p class="lang" data-l="yue">趁鍋熱將飯同醬拌勻，將飯盛出、鍋底留一層，再將清湯倒入鍋蓋好，等兩三分鐘，鍋巴就會鬆開變成湯。</p>
+        <p class="lang" data-l="zh">趁锅热把饭和酱拌匀，把饭盛出、锅底留一层，再把清汤倒入锅中盖好，等两三分钟，锅巴就会松开变成汤。</p>
+        <p class="lang" data-l="ko">솥이 뜨거울 때 밥과 양념을 비비고, 밥을 덜어 내 바닥에 한 층을 남긴 뒤, 맑은 국물을 부어 뚜껑을 덮고 2~3분 기다리면 누룽지가 풀어져 숭늉이 됩니다.</p>
+      </details>
+      <details>
+        <summary><span class="lang i" data-l="en">Which payment methods do you accept?</span><span class="lang i" data-l="yue">收咩付款方式？</span><span class="lang i" data-l="zh">接受哪些付款方式？</span><span class="lang i" data-l="ko">어떤 결제수단을 받나요?</span></summary>
+        <p class="lang" data-l="en">Visa, Mastercard, Apple Pay, AlipayHK, WeChat Pay and cash. We do not accept Octopus.</p>
+        <p class="lang" data-l="yue">Visa、Mastercard、Apple Pay、支付寶香港、微信支付同現金。唔收八達通。</p>
+        <p class="lang" data-l="zh">Visa、Mastercard、Apple Pay、支付宝香港、微信支付和现金。不收八达通。</p>
+        <p class="lang" data-l="ko">Visa, Mastercard, Apple Pay, AlipayHK, WeChat Pay, 현금을 받습니다. 옥토퍼스는 받지 않습니다.</p>
+      </details>
+      <details>
+        <summary><span class="lang i" data-l="en">Where exactly are you, and is it easy to find?</span><span class="lang i" data-l="yue">舖頭確實喺邊？易唔易搵？</span><span class="lang i" data-l="zh">具体位置在哪里？容易找吗？</span><span class="lang i" data-l="ko">정확히 어디에 있나요?</span></summary>
+        <p class="lang" data-l="en">G/F, 10 Pottinger Street, Central — the Che San Building (致生大廈), on the stone-slab stretch of Pottinger Street, a short walk from the Central–Mid-Levels Escalator and about five minutes on foot from MTR Central Station Exit C.</p>
+        <p class="lang" data-l="yue">中環砵典乍街 10 號地舖（致生大廈），喺砵典乍街石板段，由中環至半山自動扶手電梯行幾分鐘，港鐵中環站 C 出口行約 5 分鐘。</p>
+        <p class="lang" data-l="zh">中环砵典乍街 10 号地铺（致生大厦），位于砵典乍街石板段，从中环至半山自动扶梯步行几分钟，港铁中环站 C 出口步行约 5 分钟。</p>
+        <p class="lang" data-l="ko">중완 포팅어 스트리트 10번지 지층, 청산대하(致生大廈) 건물입니다. 포팅어 스트리트 돌계단 구간에 있고 센트럴–미드레벨스 에스컬레이터에서 걸어서 몇 분, 센트럴역 C출구에서 도보 5분입니다.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo" src="img/logo-full.png" alt="Sol-Sot — Pot Rice House">
+        <p style="margin:0 0 6px">G/F, 10 Pottinger Street<br>Central, Hong Kong</p>
+        <p style="margin:0 0 6px"><a href="tel:+85294361184">+852 9436 1184</a></p>
+        <p style="margin:0; color:#A2917A">Run by BMJ SOLSOT LIMITED</p>
+      </div>
+      <div>
+        <h4><span class="lang i" data-l="en">Find us</span><span class="lang i" data-l="yue">搵我哋</span><span class="lang i" data-l="zh">找到我们</span><span class="lang i" data-l="ko">찾아오시는 길</span></h4>
+        <ul>
+          <li><a href="https://www.instagram.com/solsot.hk/" target="_blank" rel="noopener">Instagram @solsot.hk</a></li>
+          <li><a href="https://www.google.com/maps/place/?q=place_id:ChIJJYoNQyMBBDQR7Ej3PWn66mg" target="_blank" rel="noopener">Google Maps</a></li>
+          <li><a href="https://www.openrice.com/en/hongkong/r-sol-sot-central-korean-r1030905" target="_blank" rel="noopener">OpenRice</a></li>
+          <li><a href="https://www.tripadvisor.com/Restaurant_Review-g294217-d34031898-Reviews-Sol_Sot-Hong_Kong.html" target="_blank" rel="noopener">Tripadvisor</a></li>
+          <li><a href="https://maps.apple.com/place?place-id=I8899F18D16F43A7" target="_blank" rel="noopener">Apple Maps</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span class="lang i" data-l="en">Hours & payment</span><span class="lang i" data-l="yue">營業時間同付款</span><span class="lang i" data-l="zh">营业时间和付款</span><span class="lang i" data-l="ko">영업시간 · 결제</span></h4>
+        <p style="margin:0 0 4px">Daily 11:00–15:00 · 17:00–22:00</p>
+        <p style="margin:0 0 4px; color:#A2917A">Last order 14:20 · 21:20</p>
+        <p style="margin:0 0 10px; color:#A2917A"><span class="lang i" data-l="en">Dining time 70 min</span><span class="lang i" data-l="yue">用餐限時 70 分鐘</span><span class="lang i" data-l="zh">用餐限时 70 分钟</span><span class="lang i" data-l="ko">식사 시간 70분</span></p>
+        <div class="pay">
+          <span>Visa</span><span>Mastercard</span><span>Apple Pay</span><span>AlipayHK</span><span>WeChat Pay</span><span>Cash</span>
+        </div>
+      </div>
+    </div>
+    <p class="fine"><span class="lang i" data-l="en">Walk-in only · Dine-in only · No reservations · No takeaway · No Octopus</span><span class="lang i" data-l="yue">只接受現場候位 · 只限堂食 · 唔設訂位 · 唔設外賣 · 唔收八達通</span><span class="lang i" data-l="zh">只接受现场候位 · 只限堂食 · 不设预订 · 不设外卖 · 不收八达通</span><span class="lang i" data-l="ko">워크인 전용 · 매장 식사만 · 예약 불가 · 포장 불가 · 옥토퍼스 불가</span></p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var html = document.documentElement;
+    var buttons = document.querySelectorAll('.langs button');
+    var attr = { yue: 'zh-Hant-HK', zh: 'zh-Hans', ko: 'ko', en: 'en' };
+    function set(lang) {
+      if (!/^(en|yue|zh|ko)$/.test(lang)) lang = 'en';
+      html.setAttribute('data-lang', lang);
+      html.setAttribute('lang', attr[lang]);
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].setAttribute('aria-pressed', buttons[i].dataset.set === lang ? 'true' : 'false');
+      }
+      try { localStorage.setItem('solsot_lang', lang); } catch (e) {}
+    }
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].addEventListener('click', function () { set(this.dataset.set); });
+    }
+    var saved = null;
+    try { saved = localStorage.getItem('solsot_lang'); } catch (e) {}
+    set(saved || 'en');
+  })();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://kortig123r-collab.github.io/solsot-central/#restaurant",
+  "name": "Sol-Sot Central",
+  "alternateName": [
+    "솔솥 센트럴",
+    "Sol-Sot (솔솥)",
+    "SOL SOT 中環",
+    "솔솥 中環店",
+    "Sol-Sot",
+    "솔솥 中环店"
+  ],
+  "description": "Korean cast-iron pot rice (sotbap) cooked to order on Pottinger Street in Central, Hong Kong. The first overseas branch of Seoul's Solsot. Walk-in only, dine-in only, one menu item per person.",
+  "url": "https://kortig123r-collab.github.io/solsot-central/",
+  "image": [
+    "https://kortig123r-collab.github.io/solsot-central/img/hero.jpg",
+    "https://kortig123r-collab.github.io/solsot-central/img/interior.jpg",
+    "https://kortig123r-collab.github.io/solsot-central/img/table.jpg"
+  ],
+  "servesCuisine": [
+    "Korean",
+    "Korean pot rice",
+    "Sotbap"
+  ],
+  "priceRange": "HK$78-228",
+  "currenciesAccepted": "HKD",
+  "paymentAccepted": "Visa, Mastercard, Apple Pay, AlipayHK, WeChat Pay, Cash",
+  "telephone": "+852-9436-1184",
+  "availableLanguage": [
+    "en",
+    "yue",
+    "zh-Hans",
+    "ko"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "G/F, 10 Pottinger Street, Che San Building",
+    "addressLocality": "Central",
+    "addressRegion": "Hong Kong Island",
+    "addressCountry": "HK"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 22.283216,
+    "longitude": 114.156174
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "15:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "17:00",
+      "closes": "22:00"
+    }
+  ],
+  "acceptsReservations": "False",
+  "menu": "https://kortig123r-collab.github.io/solsot-central/#menu",
+  "hasMenu": {
+    "@type": "Menu",
+    "name": "Sol-Sot Central menu",
+    "inLanguage": [
+      "en",
+      "zh-Hant",
+      "zh-Hans",
+      "ko"
+    ],
+    "hasMenuSection": [
+      {
+        "@type": "MenuSection",
+        "name": "Main menu (메인 · 主菜)",
+        "description": "Hot pot rice cooked to order in cast iron, served with banchan and a clear broth.",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Steak Hot Pot Rice",
+            "alternateName": [
+              "스테이크 솥밥",
+              "牛扒煲仔飯"
+            ],
+            "description": "Our signature: premium beef cutlet cooked to order, finished with a seasoned egg yolk.",
+            "offers": {
+              "@type": "Offer",
+              "price": "158",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Sea Bream & Scallop Hot Pot Rice",
+            "alternateName": [
+              "도미 관자 솥밥",
+              "鯛魚帶子煲仔飯"
+            ],
+            "description": "Fresh sea bream and plump scallops — savoury, light, a little of the sea.",
+            "offers": {
+              "@type": "Offer",
+              "price": "158",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Abalone Hot Pot Rice",
+            "alternateName": [
+              "전복 솥밥",
+              "鮑魚煲仔飯"
+            ],
+            "description": "Tender abalone with a sauce made from abalone viscera.",
+            "offers": {
+              "@type": "Offer",
+              "price": "158",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Freshwater Eel Hot Pot Rice",
+            "alternateName": [
+              "민물 장어 솥밥",
+              "淡水鰻魚煲仔飯"
+            ],
+            "description": "Eel glazed in our signature sauce and grilled until caramelised.",
+            "offers": {
+              "@type": "Offer",
+              "price": "228",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Salmon Hot Pot Rice",
+            "alternateName": [
+              "연어 솥밥",
+              "三文魚煲仔飯"
+            ],
+            "description": "Norwegian salmon and ikura with a special sauce.",
+            "offers": {
+              "@type": "Offer",
+              "price": "158",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cheese Dak-Galbi Hot Pot Rice",
+            "alternateName": [
+              "치즈 닭갈비 솥밥",
+              "芝士辣雞煲仔飯"
+            ],
+            "description": "Chicken thigh in a spicy, savoury sauce under melted cheese.",
+            "offers": {
+              "@type": "Offer",
+              "price": "138",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Beef Plate & Kimchi Hot Pot Rice",
+            "alternateName": [
+              "우삼겹 김치 솥밥",
+              "牛五花泡菜煲仔飯"
+            ],
+            "description": "Thin-sliced beef plate with fermented kimchi and bean sprouts.",
+            "offers": {
+              "@type": "Offer",
+              "price": "138",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Spicy Baby Octopus Hot Pot Rice",
+            "alternateName": [
+              "쭈꾸미 볶음 솥밥",
+              "辣炒小章魚煲仔飯"
+            ],
+            "description": "Chewy baby octopus in a rich, spicy sauce.",
+            "offers": {
+              "@type": "Offer",
+              "price": "158",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Spinach Steak Hot Pot Rice",
+            "alternateName": [
+              "시금치 스테이크 솥밥",
+              "菠菜牛扒煲仔飯"
+            ],
+            "description": "Steak cooked with fresh spinach and soybean paste.",
+            "offers": {
+              "@type": "Offer",
+              "price": "168",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Beef Plate Hot Pot Rice",
+            "alternateName": [
+              "우삼겹 솥밥",
+              "牛五花煲仔飯"
+            ],
+            "description": "Beef plate grilled with a rich soy-based sauce.",
+            "offers": {
+              "@type": "Offer",
+              "price": "128",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Yuringi Hot Pot Rice",
+            "alternateName": [
+              "유린기 솥밥",
+              "油淋雞煲仔飯"
+            ],
+            "description": "Crisp fried chicken, sliced leek and soy-lemon sauce.",
+            "offers": {
+              "@type": "Offer",
+              "price": "128",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cockle Hot Pot Rice",
+            "alternateName": [
+              "꼬막 솥밥",
+              "血蛤煲仔飯"
+            ],
+            "description": "Fresh cockles cooked in our house-made sauce.",
+            "offers": {
+              "@type": "Offer",
+              "price": "138",
+              "priceCurrency": "HKD"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Feast set (한상 · 套餐)",
+        "description": "Pot rice served with grilled beef plate.",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Pollock Roe Scallop Hot Pot Rice & Beef Set",
+            "alternateName": [
+              "명란 관자 솥밥 우삼겹 한상",
+              "明太子帶子煲仔飯配牛五花套餐"
+            ],
+            "description": "The pollock roe and scallop pot, served with grilled beef plate.",
+            "offers": {
+              "@type": "Offer",
+              "price": "168",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Spicy Baby Octopus Hot Pot Rice & Beef Set",
+            "alternateName": [
+              "쭈꾸미 솥밥 우삼겹 한상",
+              "辣炒小章魚煲仔飯配牛五花套餐"
+            ],
+            "description": "The spicy baby octopus pot, served with grilled beef plate.",
+            "offers": {
+              "@type": "Offer",
+              "price": "188",
+              "priceCurrency": "HKD"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Side dish (사이드 · 配菜)",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Crispy Deep-fried Tteokgalbi",
+            "alternateName": [
+              "떡갈비 튀김",
+              "酥炸韓式手打肉餅"
+            ],
+            "description": "Hand-made Korean meat patty, crisp outside and juicy inside.",
+            "offers": {
+              "@type": "Offer",
+              "price": "98",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cheese Pork Cutlet",
+            "alternateName": [
+              "치즈 돈까스",
+              "芝士豬扒"
+            ],
+            "description": "Pork cutlet under mozzarella, with a sweet fruit sauce.",
+            "offers": {
+              "@type": "Offer",
+              "price": "108",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Homemade Fried Shrimp",
+            "alternateName": [
+              "직접 만든 새우튀김",
+              "自家製炸蝦"
+            ],
+            "description": "Shrimp fried in sweet chilli sauce.",
+            "offers": {
+              "@type": "Offer",
+              "price": "78",
+              "priceCurrency": "HKD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Yuringi",
+            "alternateName": [
+              "유린기",
+              "油淋雞"
+            ],
+            "description": "Crisp chicken with leek and house yuringi sauce.",
+            "offers": {
+              "@type": "Offer",
+              "price": "78",
+              "priceCurrency": "HKD"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "sameAs": [
+    "https://www.instagram.com/solsot.hk/",
+    "https://www.google.com/maps/place/?q=place_id:ChIJJYoNQyMBBDQR7Ej3PWn66mg",
+    "https://www.openrice.com/en/hongkong/r-sol-sot-central-korean-r1030905",
+    "https://www.tripadvisor.com/Restaurant_Review-g294217-d34031898-Reviews-Sol_Sot-Hong_Kong.html",
+    "https://maps.apple.com/place?place-id=I8899F18D16F43A7"
+  ],
+  "branchOf": {
+    "@type": "Organization",
+    "name": "SOLSOT Co., Ltd.",
+    "url": "https://solsot.co.kr/"
+  },
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "BMJ SOLSOT LIMITED"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you take reservations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Sol-Sot Central is walk-in only, for every party size and every day. We do not hold tables by phone, Instagram DM or any booking platform."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I order takeaway or delivery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We are dine-in only. The pot rice is served in the cast-iron pot it was cooked in, and the scorched rice at the bottom is part of the meal — it does not survive a journey."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are your opening hours and last orders?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every day: lunch 11:00–15:00 with the last order at 14:20, dinner 17:00–22:00 with the last order at 21:20. The kitchen stops at the last-order time, so arriving after 14:20 or 21:20 means we cannot cook for you that session."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does it cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pot rice runs from HK$128 to HK$228 — most pots are HK$138–158, the freshwater eel is HK$228. Side dishes are HK$78–108 and the two feast sets are HK$168 and HK$188. Every pot comes with banchan and clear broth."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a minimum order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — one menu item per person, per visit. Please note that we require one menu item per person. Thank you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "We are three — can we sit together?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "During busy hours, parties of 3 may be seated together at a single table. At lunch, to keep seating moving for the next guests, please arrive together as a full party or have the first guest place the order in advance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long can we stay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dining time is limited to 1 hour 10 minutes (70 minutes) to accommodate waiting guests."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I eat it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mix the rice with the sauce while the pot is hot, spoon the rice out and leave the layer at the bottom, then pour the clear broth into the pot, cover it and wait two or three minutes for the scorched rice to loosen into a soup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which payment methods do you accept?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Visa, Mastercard, Apple Pay, AlipayHK, WeChat Pay and cash. We do not accept Octopus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where exactly are you, and is it easy to find?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "G/F, 10 Pottinger Street, Central — the Che San Building (致生大廈), on the stone-slab stretch of Pottinger Street, a short walk from the Central–Mid-Levels Escalator and about five minutes on foot from MTR Central Station Exit C."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a party of three sit together at one table?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "During busy hours, parties of 3 may be seated together at a single table. At lunch, please arrive together as a full party or have the first guest place the order in advance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long can we stay at the table?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dining time is limited to 1 hour 10 minutes (70 minutes) to accommodate waiting guests."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>

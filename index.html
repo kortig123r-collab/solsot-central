@@ -209,7 +209,11 @@
     color:var(--seal); border:1px solid rgba(156,59,42,.4); padding:3px 8px; background:rgba(251,247,238,.7); white-space:nowrap}
   .menu-list{display:grid; grid-template-columns:1fr; gap:0}
   @media(min-width:800px){ .menu-list{grid-template-columns:1fr 1fr; column-gap:44px} }
-  .dish{padding:15px 0 14px; border-bottom:1px solid var(--line-soft); break-inside:avoid}
+  .dish{padding:15px 0 14px; border-bottom:1px solid var(--line-soft); break-inside:avoid;
+    display:flex; gap:14px; align-items:flex-start}
+  .dish .thumb{width:76px; height:76px; object-fit:cover; flex:0 0 76px;
+    border:1px solid var(--line); background:var(--paper)}
+  .dish .dish-body{flex:1; min-width:0}
   .dish .row{display:flex; align-items:baseline; gap:12px}
   .dish .nm{font-family:var(--serif); font-size:18px; font-weight:600; line-height:1.3}
   .dish .dots{flex:1; border-bottom:1px dotted rgba(90,64,45,.4); transform:translateY(-4px)}
@@ -393,12 +397,6 @@
         <p class="lang" data-l="zh">每锅现点现煮，附韩式小菜和清汤。</p>
         <p class="lang" data-l="ko">모든 솥밥은 주문 후 쇠솥에 지어 내고 반찬과 맑은 국물이 함께 나갑니다.</p>
 
-      <div class="sig-grid">
-        <figure class="sig"><div class="frame"><img src="img/steak.jpg" alt="Steak hot pot rice" loading="lazy"></div><figcaption>스테이크 솥밥 · HK$158</figcaption></figure>
-        <figure class="sig"><div class="frame"><img src="img/table.jpg" alt="Sea bream and scallop hot pot rice" loading="lazy"></div><figcaption>도미 관자 솥밥 · HK$158</figcaption></figure>
-        <figure class="sig"><div class="frame"><img src="img/dish-abalone.jpg" alt="Abalone hot pot rice" loading="lazy"></div><figcaption>전복 솥밥 · HK$158</figcaption></figure>
-      </div>
-
       <div class="notice">
         <b><span class="lang i" data-l="en">One menu item per guest</span><span class="lang i" data-l="yue">誠請每位客人惠顧一道菜</span><span class="lang i" data-l="zh">诚请每位客人惠顾一道菜</span><span class="lang i" data-l="ko">한 분당 한 가지 메뉴 부탁드립니다</span></b>
         <p class="lang" data-l="en">We kindly ask for one menu item per guest — thank you for your understanding.</p>
@@ -410,156 +408,210 @@
       <h3 class="menu-sub"><span class="lang i" data-l="en">Main</span><span class="lang i" data-l="yue">主菜</span><span class="lang i" data-l="zh">主菜</span><span class="lang i" data-l="ko">메인</span><span class="cnt">12</span></h3>
       <div class="menu-list">
         <div class="dish">
-          <div class="row"><span class="nm">Steak Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
-          <p class="alt"><span class="ko-t">스테이크 솥밥</span> · <span class="zh-t">牛扒煲仔飯</span><span class="zh-s">牛扒煲仔饭</span></p>
-          <p class="desc"><span class="lang" data-l="en">Our signature: premium beef cutlet cooked to order, finished with a seasoned egg yolk.</span>
+          <img class="thumb" src="images/menu-01.jpg" alt="Steak Hot Pot Rice" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Steak Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
+            <p class="alt"><span class="ko-t">스테이크 솥밥</span> · <span class="zh-t">牛扒煲仔飯</span><span class="zh-s">牛扒煲仔饭</span></p>
+            <p class="desc"><span class="lang" data-l="en">Our signature: premium beef cutlet cooked to order, finished with a seasoned egg yolk.</span>
         <span class="lang" data-l="yue">招牌菜。靚牛扒即叫即煎，面頭加一隻醬油蛋黃。</span>
         <span class="lang" data-l="zh">招牌菜。精选牛扒现点现煎，上面加一颗酱油蛋黄。</span>
         <span class="lang" data-l="ko">시그니처. 좋은 소고기 등심을 주문 후 구워, 간장에 절인 노른자를 올립니다.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Sea Bream &amp; Scallop Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
-          <p class="alt"><span class="ko-t">도미 관자 솥밥</span> · <span class="zh-t">鯛魚帶子煲仔飯</span><span class="zh-s">鲷鱼带子煲仔饭</span></p>
-          <p class="desc"><span class="lang" data-l="en">Fresh sea bream and plump scallops — savoury, light, a little of the sea.</span>
+          <img class="thumb" src="images/menu-02.jpg" alt="Sea Bream & Scallop Hot Pot Rice" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Sea Bream &amp; Scallop Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
+            <p class="alt"><span class="ko-t">도미 관자 솥밥</span> · <span class="zh-t">鯛魚帶子煲仔飯</span><span class="zh-s">鲷鱼带子煲仔饭</span></p>
+            <p class="desc"><span class="lang" data-l="en">Fresh sea bream and plump scallops — savoury, light, a little of the sea.</span>
         <span class="lang" data-l="yue">鮮鯛魚同厚身帶子，鮮甜清爽，帶少少海水味。</span>
         <span class="lang" data-l="zh">鲜鲷鱼和厚身带子，鲜甜清爽，带一点海水味。</span>
         <span class="lang" data-l="ko">도미와 통통한 관자를 올려 담백하고 감칠맛이 나는 솥밥.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Abalone Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
-          <p class="alt"><span class="ko-t">전복 솥밥</span> · <span class="zh-t">鮑魚煲仔飯</span><span class="zh-s">鲍鱼煲仔饭</span></p>
-          <p class="desc"><span class="lang" data-l="en">Tender abalone with a sauce made from abalone viscera.</span>
+          <img class="thumb" src="images/menu-03.jpg" alt="Abalone Hot Pot Rice" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Abalone Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
+            <p class="alt"><span class="ko-t">전복 솥밥</span> · <span class="zh-t">鮑魚煲仔飯</span><span class="zh-s">鲍鱼煲仔饭</span></p>
+            <p class="desc"><span class="lang" data-l="en">Tender abalone with a sauce made from abalone viscera.</span>
         <span class="lang" data-l="yue">腍滑鮑魚，配用鮑魚內臟熬成嘅醬汁。</span>
         <span class="lang" data-l="zh">软嫩鲍鱼，配用鲍鱼内脏熬成的酱汁。</span>
         <span class="lang" data-l="ko">부드러운 전복에 전복 내장으로 만든 소스를 곁들입니다.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Freshwater Eel Hot Pot Rice</span><span class="dots"></span><span class="price">HK$228</span></div>
-          <p class="alt"><span class="ko-t">민물 장어 솥밥</span> · <span class="zh-t">淡水鰻魚煲仔飯</span><span class="zh-s">淡水鳗鱼煲仔饭</span></p>
-          <p class="desc"><span class="lang" data-l="en">Eel glazed in our signature sauce and grilled until caramelised.</span>
+          <img class="thumb" src="images/menu-04.jpg" alt="Freshwater Eel Hot Pot Rice" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Freshwater Eel Hot Pot Rice</span><span class="dots"></span><span class="price">HK$228</span></div>
+            <p class="alt"><span class="ko-t">민물 장어 솥밥</span> · <span class="zh-t">淡水鰻魚煲仔飯</span><span class="zh-s">淡水鳗鱼煲仔饭</span></p>
+            <p class="desc"><span class="lang" data-l="en">Eel glazed in our signature sauce and grilled until caramelised.</span>
         <span class="lang" data-l="yue">鰻魚搽上自家醬汁燒到焦香。</span>
         <span class="lang" data-l="zh">鳗鱼刷上自家酱汁烤至焦香。</span>
         <span class="lang" data-l="ko">장어에 매장 소스를 발라 노릇하게 구워 올립니다.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Salmon Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
-          <p class="alt"><span class="ko-t">연어 솥밥</span> · <span class="zh-t">三文魚煲仔飯</span><span class="zh-s">三文鱼煲仔饭</span></p>
-          <p class="desc"><span class="lang" data-l="en">Norwegian salmon and ikura with a special sauce.</span>
+          <img class="thumb" src="images/menu-05.jpg" alt="Salmon Hot Pot Rice" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Salmon Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
+            <p class="alt"><span class="ko-t">연어 솥밥</span> · <span class="zh-t">三文魚煲仔飯</span><span class="zh-s">三文鱼煲仔饭</span></p>
+            <p class="desc"><span class="lang" data-l="en">Norwegian salmon and ikura with a special sauce.</span>
         <span class="lang" data-l="yue">挪威三文魚加三文魚子，配特製醬汁。</span>
         <span class="lang" data-l="zh">挪威三文鱼加三文鱼籽，配特制酱汁。</span>
         <span class="lang" data-l="ko">노르웨이 연어와 연어알을 특제 소스와 함께.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Cheese Dak-Galbi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
-          <p class="alt"><span class="ko-t">치즈 닭갈비 솥밥</span> · <span class="zh-t">芝士辣雞煲仔飯</span><span class="zh-s">芝士辣鸡煲仔饭</span></p>
-          <p class="desc"><span class="lang" data-l="en">Chicken thigh in a spicy, savoury sauce under melted cheese.</span>
+          <img class="thumb" src="images/menu-06.jpg" alt="Cheese Dak-Galbi Hot Pot Rice" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Cheese Dak-Galbi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
+            <p class="alt"><span class="ko-t">치즈 닭갈비 솥밥</span> · <span class="zh-t">芝士辣雞煲仔飯</span><span class="zh-s">芝士辣鸡煲仔饭</span></p>
+            <p class="desc"><span class="lang" data-l="en">Chicken thigh in a spicy, savoury sauce under melted cheese.</span>
         <span class="lang" data-l="yue">雞髀肉用辣醬炒香，面頭鋪溶芝士。</span>
         <span class="lang" data-l="zh">鸡腿肉用辣酱炒香，上面铺融化芝士。</span>
         <span class="lang" data-l="ko">닭다리살을 매콤한 양념에 볶아 치즈를 듬뿍 올립니다.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Beef Plate &amp; Kimchi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
-          <p class="alt"><span class="ko-t">우삼겹 김치 솥밥</span> · <span class="zh-t">牛五花泡菜煲仔飯</span><span class="zh-s">牛五花泡菜煲仔饭</span></p>
-          <p class="desc"><span class="lang" data-l="en">Thin-sliced beef plate with fermented kimchi and bean sprouts.</span>
+          <img class="thumb" src="images/menu-07.jpg" alt="Beef Plate & Kimchi Hot Pot Rice" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Beef Plate &amp; Kimchi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
+            <p class="alt"><span class="ko-t">우삼겹 김치 솥밥</span> · <span class="zh-t">牛五花泡菜煲仔飯</span><span class="zh-s">牛五花泡菜煲仔饭</span></p>
+            <p class="desc"><span class="lang" data-l="en">Thin-sliced beef plate with fermented kimchi and bean sprouts.</span>
         <span class="lang" data-l="yue">薄切牛五花配發酵泡菜同芽菜。</span>
         <span class="lang" data-l="zh">薄切牛五花配发酵泡菜和豆芽。</span>
         <span class="lang" data-l="ko">얇게 썬 우삼겹에 익은 김치와 콩나물을 곁들입니다.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Spicy Baby Octopus Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
-          <p class="alt"><span class="ko-t">쭈꾸미 볶음 솥밥</span> · <span class="zh-t">辣炒小章魚煲仔飯</span><span class="zh-s">辣炒小章鱼煲仔饭</span></p>
-          <p class="desc"><span class="lang" data-l="en">Chewy baby octopus in a rich, spicy sauce.</span>
+          <img class="thumb" src="images/menu-08.jpg" alt="Spicy Baby Octopus Hot Pot Rice" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Spicy Baby Octopus Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
+            <p class="alt"><span class="ko-t">쭈꾸미 볶음 솥밥</span> · <span class="zh-t">辣炒小章魚煲仔飯</span><span class="zh-s">辣炒小章鱼煲仔饭</span></p>
+            <p class="desc"><span class="lang" data-l="en">Chewy baby octopus in a rich, spicy sauce.</span>
         <span class="lang" data-l="yue">小章魚爽口，用濃辣醬炒香。</span>
         <span class="lang" data-l="zh">小章鱼爽口，用浓辣酱炒香。</span>
         <span class="lang" data-l="ko">쫄깃한 쭈꾸미를 진한 매운 양념에 볶아 올립니다.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Spinach Steak Hot Pot Rice</span><span class="dots"></span><span class="price">HK$168</span></div>
-          <p class="alt"><span class="ko-t">시금치 스테이크 솥밥</span> · <span class="zh-t">菠菜牛扒煲仔飯</span><span class="zh-s">菠菜牛扒煲仔饭</span></p>
-          <p class="desc"><span class="lang" data-l="en">Steak cooked with fresh spinach and soybean paste.</span>
+          <img class="thumb" src="images/menu-09.jpg" alt="Spinach Steak Hot Pot Rice" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Spinach Steak Hot Pot Rice</span><span class="dots"></span><span class="price">HK$168</span></div>
+            <p class="alt"><span class="ko-t">시금치 스테이크 솥밥</span> · <span class="zh-t">菠菜牛扒煲仔飯</span><span class="zh-s">菠菜牛扒煲仔饭</span></p>
+            <p class="desc"><span class="lang" data-l="en">Steak cooked with fresh spinach and soybean paste.</span>
         <span class="lang" data-l="yue">牛扒配新鮮菠菜同大醬，味道清爽。</span>
         <span class="lang" data-l="zh">牛扒配新鲜菠菜和大酱，味道清爽。</span>
         <span class="lang" data-l="ko">스테이크를 신선한 시금치, 된장과 함께 볶아 담백합니다.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Beef Plate Hot Pot Rice</span><span class="dots"></span><span class="price">HK$128</span></div>
-          <p class="alt"><span class="ko-t">우삼겹 솥밥</span> · <span class="zh-t">牛五花煲仔飯</span><span class="zh-s">牛五花煲仔饭</span></p>
-          <p class="desc"><span class="lang" data-l="en">Beef plate grilled with a rich soy-based sauce.</span>
+          <img class="thumb" src="images/menu-10.jpg" alt="Beef Plate Hot Pot Rice" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Beef Plate Hot Pot Rice</span><span class="dots"></span><span class="price">HK$128</span></div>
+            <p class="alt"><span class="ko-t">우삼겹 솥밥</span> · <span class="zh-t">牛五花煲仔飯</span><span class="zh-s">牛五花煲仔饭</span></p>
+            <p class="desc"><span class="lang" data-l="en">Beef plate grilled with a rich soy-based sauce.</span>
         <span class="lang" data-l="yue">牛五花用濃醬油汁燒香。</span>
         <span class="lang" data-l="zh">牛五花用浓酱油汁烤香。</span>
         <span class="lang" data-l="ko">우삼겹을 진한 간장 양념에 구워 향을 냅니다.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Yuringi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$128</span></div>
-          <p class="alt"><span class="ko-t">유린기 솥밥</span> · <span class="zh-t">油淋雞煲仔飯</span><span class="zh-s">油淋鸡煲仔饭</span></p>
-          <p class="desc"><span class="lang" data-l="en">Crisp fried chicken, sliced leek and soy-lemon sauce.</span>
+          <img class="thumb" src="images/menu-11.jpg" alt="Yuringi Hot Pot Rice" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Yuringi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$128</span></div>
+            <p class="alt"><span class="ko-t">유린기 솥밥</span> · <span class="zh-t">油淋雞煲仔飯</span><span class="zh-s">油淋鸡煲仔饭</span></p>
+            <p class="desc"><span class="lang" data-l="en">Crisp fried chicken, sliced leek and soy-lemon sauce.</span>
         <span class="lang" data-l="yue">炸雞件配蔥絲同檸檬豉油汁。</span>
         <span class="lang" data-l="zh">炸鸡块配葱丝和柠檬酱油汁。</span>
         <span class="lang" data-l="ko">바삭한 닭튀김에 파채와 레몬간장 소스를 곁들입니다.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Cockle Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
-          <p class="alt"><span class="ko-t">꼬막 솥밥</span> · <span class="zh-t">血蛤煲仔飯</span><span class="zh-s">血蛤煲仔饭</span></p>
-          <p class="desc"><span class="lang" data-l="en">Fresh cockles cooked in our house-made sauce.</span>
+          <img class="thumb" src="images/menu-12.jpg" alt="Cockle Hot Pot Rice" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Cockle Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
+            <p class="alt"><span class="ko-t">꼬막 솥밥</span> · <span class="zh-t">血蛤煲仔飯</span><span class="zh-s">血蛤煲仔饭</span></p>
+            <p class="desc"><span class="lang" data-l="en">Fresh cockles cooked in our house-made sauce.</span>
         <span class="lang" data-l="yue">新鮮血蛤用自家醬汁煮，鮮甜。</span>
         <span class="lang" data-l="zh">新鲜血蛤用自家酱汁煮，鲜甜。</span>
         <span class="lang" data-l="ko">싱싱한 꼬막을 매장 소스에 조려 냅니다.</span></p>
+          </div>
         </div>
       </div>
 
       <h3 class="menu-sub"><span class="lang i" data-l="en">Feast set</span><span class="lang i" data-l="yue">套餐</span><span class="lang i" data-l="zh">套餐</span><span class="lang i" data-l="ko">한상</span><span class="badge"><span class="lang i" data-l="en">Dinner only · 17:00–22:00</span><span class="lang i" data-l="yue">晚市限定 · 17:00–22:00</span><span class="lang i" data-l="zh">晚市限定 · 17:00–22:00</span><span class="lang i" data-l="ko">저녁 한정 · 17:00–22:00</span></span><span class="cnt">2</span></h3>
       <div class="menu-list">
         <div class="dish">
-          <div class="row"><span class="nm">Pollock Roe Scallop Hot Pot Rice &amp; Beef Set</span><span class="dots"></span><span class="price">HK$168</span></div>
-          <p class="alt"><span class="ko-t">명란 관자 솥밥 우삼겹 한상</span> · <span class="zh-t">明太子帶子煲仔飯配牛五花套餐</span><span class="zh-s">明太子带子煲仔饭配牛五花套餐</span></p>
-          <p class="desc"><span class="lang" data-l="en">The pollock roe and scallop pot, served with grilled beef plate.</span>
+          <img class="thumb" src="images/menu-13.jpg" alt="Pollock Roe Scallop Hot Pot Rice & Beef Set" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Pollock Roe Scallop Hot Pot Rice &amp; Beef Set</span><span class="dots"></span><span class="price">HK$168</span></div>
+            <p class="alt"><span class="ko-t">명란 관자 솥밥 우삼겹 한상</span> · <span class="zh-t">明太子帶子煲仔飯配牛五花套餐</span><span class="zh-s">明太子带子煲仔饭配牛五花套餐</span></p>
+            <p class="desc"><span class="lang" data-l="en">The pollock roe and scallop pot, served with grilled beef plate.</span>
         <span class="lang" data-l="yue">明太子帶子釜飯，跟燒牛五花一齊上。</span>
         <span class="lang" data-l="zh">明太子带子釜饭，配烤牛五花一起上。</span>
         <span class="lang" data-l="ko">명란 관자 솥밥에 구운 우삼겹을 곁들인 한상.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Spicy Baby Octopus Hot Pot Rice &amp; Beef Set</span><span class="dots"></span><span class="price">HK$188</span></div>
-          <p class="alt"><span class="ko-t">쭈꾸미 솥밥 우삼겹 한상</span> · <span class="zh-t">辣炒小章魚煲仔飯配牛五花套餐</span><span class="zh-s">辣炒小章鱼煲仔饭配牛五花套餐</span></p>
-          <p class="desc"><span class="lang" data-l="en">The spicy baby octopus pot, served with grilled beef plate.</span>
+          <img class="thumb" src="images/menu-14.jpg" alt="Spicy Baby Octopus Hot Pot Rice & Beef Set" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Spicy Baby Octopus Hot Pot Rice &amp; Beef Set</span><span class="dots"></span><span class="price">HK$188</span></div>
+            <p class="alt"><span class="ko-t">쭈꾸미 솥밥 우삼겹 한상</span> · <span class="zh-t">辣炒小章魚煲仔飯配牛五花套餐</span><span class="zh-s">辣炒小章鱼煲仔饭配牛五花套餐</span></p>
+            <p class="desc"><span class="lang" data-l="en">The spicy baby octopus pot, served with grilled beef plate.</span>
         <span class="lang" data-l="yue">辣炒小章魚釜飯，跟燒牛五花一齊上。</span>
         <span class="lang" data-l="zh">辣炒小章鱼釜饭，配烤牛五花一起上。</span>
         <span class="lang" data-l="ko">쭈꾸미 솥밥에 구운 우삼겹을 곁들인 한상.</span></p>
+          </div>
         </div>
       </div>
 
       <h3 class="menu-sub"><span class="lang i" data-l="en">Side dish</span><span class="lang i" data-l="yue">配菜</span><span class="lang i" data-l="zh">配菜</span><span class="lang i" data-l="ko">사이드</span><span class="cnt">4</span></h3>
       <div class="menu-list">
         <div class="dish">
-          <div class="row"><span class="nm">Crispy Deep-fried Tteokgalbi</span><span class="dots"></span><span class="price">HK$98</span></div>
-          <p class="alt"><span class="ko-t">떡갈비 튀김</span> · <span class="zh-t">酥炸韓式手打肉餅</span><span class="zh-s">酥炸韩式手打肉饼</span></p>
-          <p class="desc"><span class="lang" data-l="en">Hand-made Korean meat patty, crisp outside and juicy inside.</span>
+          <img class="thumb" src="images/menu-15.jpg" alt="Crispy Deep-fried Tteokgalbi" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Crispy Deep-fried Tteokgalbi</span><span class="dots"></span><span class="price">HK$98</span></div>
+            <p class="alt"><span class="ko-t">떡갈비 튀김</span> · <span class="zh-t">酥炸韓式手打肉餅</span><span class="zh-s">酥炸韩式手打肉饼</span></p>
+            <p class="desc"><span class="lang" data-l="en">Hand-made Korean meat patty, crisp outside and juicy inside.</span>
         <span class="lang" data-l="yue">手打韓式肉餅，外脆內嫩。</span>
         <span class="lang" data-l="zh">手打韩式肉饼，外脆内嫩。</span>
         <span class="lang" data-l="ko">손으로 빚은 떡갈비를 튀겨 겉은 바삭하고 속은 촉촉합니다.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Cheese Pork Cutlet</span><span class="dots"></span><span class="price">HK$108</span></div>
-          <p class="alt"><span class="ko-t">치즈 돈까스</span> · <span class="zh-t">芝士豬扒</span><span class="zh-s">芝士猪扒</span></p>
-          <p class="desc"><span class="lang" data-l="en">Pork cutlet under mozzarella, with a sweet fruit sauce.</span>
+          <img class="thumb" src="images/menu-16.jpg" alt="Cheese Pork Cutlet" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Cheese Pork Cutlet</span><span class="dots"></span><span class="price">HK$108</span></div>
+            <p class="alt"><span class="ko-t">치즈 돈까스</span> · <span class="zh-t">芝士豬扒</span><span class="zh-s">芝士猪扒</span></p>
+            <p class="desc"><span class="lang" data-l="en">Pork cutlet under mozzarella, with a sweet fruit sauce.</span>
         <span class="lang" data-l="yue">豬扒上面鋪莫扎瑞拉芝士，跟水果甜醬。</span>
         <span class="lang" data-l="zh">猪扒上面铺马苏里拉芝士，配水果甜酱。</span>
         <span class="lang" data-l="ko">돈까스에 모차렐라 치즈를 올리고 과일 소스를 곁들입니다.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Homemade Fried Shrimp</span><span class="dots"></span><span class="price">HK$78</span></div>
-          <p class="alt"><span class="ko-t">직접 만든 새우튀김</span> · <span class="zh-t">自家製炸蝦</span><span class="zh-s">自家制炸虾</span></p>
-          <p class="desc"><span class="lang" data-l="en">Shrimp fried in sweet chilli sauce.</span>
+          <img class="thumb" src="images/menu-17.jpg" alt="Homemade Fried Shrimp" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Homemade Fried Shrimp</span><span class="dots"></span><span class="price">HK$78</span></div>
+            <p class="alt"><span class="ko-t">직접 만든 새우튀김</span> · <span class="zh-t">自家製炸蝦</span><span class="zh-s">自家制炸虾</span></p>
+            <p class="desc"><span class="lang" data-l="en">Shrimp fried in sweet chilli sauce.</span>
         <span class="lang" data-l="yue">自家製炸蝦，配甜辣醬。</span>
         <span class="lang" data-l="zh">自家制炸虾，配甜辣酱。</span>
         <span class="lang" data-l="ko">직접 튀긴 새우에 달콤매콤한 소스를 입혔습니다.</span></p>
+          </div>
         </div>
         <div class="dish">
-          <div class="row"><span class="nm">Yuringi</span><span class="dots"></span><span class="price">HK$78</span></div>
-          <p class="alt"><span class="ko-t">유린기</span> · <span class="zh-t">油淋雞</span><span class="zh-s">油淋鸡</span></p>
-          <p class="desc"><span class="lang" data-l="en">Crisp chicken with leek and house yuringi sauce.</span>
+          <img class="thumb" src="images/menu-18.jpg" alt="Yuringi" loading="lazy" width="76" height="76">
+          <div class="dish-body">
+            <div class="row"><span class="nm">Yuringi</span><span class="dots"></span><span class="price">HK$78</span></div>
+            <p class="alt"><span class="ko-t">유린기</span> · <span class="zh-t">油淋雞</span><span class="zh-s">油淋鸡</span></p>
+            <p class="desc"><span class="lang" data-l="en">Crisp chicken with leek and house yuringi sauce.</span>
         <span class="lang" data-l="yue">炸雞配蔥絲同自家油淋汁。</span>
         <span class="lang" data-l="zh">炸鸡配葱丝和自家油淋汁。</span>
         <span class="lang" data-l="ko">닭튀김에 파채와 매장 유린기 소스를 곁들입니다.</span></p>
+          </div>
         </div>
       </div>
 

@@ -300,9 +300,103 @@
     .sec{padding:56px 0}
   }
 
+  /* ---------- sticky header: section navigation ---------- */
+  .nav{display:flex; align-items:center; gap:24px; flex:1; justify-content:center; margin:0 8px; min-width:0}
+  .nav a{
+    font-size:11.5px; letter-spacing:.13em; text-transform:uppercase; color:var(--muted);
+    padding:5px 0; border-bottom:1px solid transparent; white-space:nowrap;
+  }
+  .nav a:hover{color:var(--ink); text-decoration:none; border-bottom-color:var(--ink)}
+
+  section[id], main[id]{scroll-margin-top:78px}
+
+  /* ---------- hanok doorway intro ---------- */
+  .intro{position:fixed; inset:0; z-index:200; pointer-events:none; overflow:hidden; background:transparent}
+  .intro .door{
+    position:absolute; top:0; bottom:0; width:50.2%; will-change:transform;
+    background:linear-gradient(180deg,#5c3d24 0%,#4a3120 42%,#3b2818 100%);
+    box-shadow:inset 0 0 150px rgba(12,7,3,.55);
+  }
+  .intro .door.left{left:0; box-shadow:inset -22px 0 40px -22px rgba(0,0,0,.65), inset 0 0 150px rgba(12,7,3,.5);
+    animation:doorLeft 1.35s cubic-bezier(.72,.02,.24,1) .22s forwards}
+  .intro .door.right{right:0; box-shadow:inset 22px 0 40px -22px rgba(0,0,0,.65), inset 0 0 150px rgba(12,7,3,.5);
+    animation:doorRight 1.35s cubic-bezier(.72,.02,.24,1) .22s forwards}
+  .intro .door .paper{
+    position:absolute; inset:7% 8%;
+    background:radial-gradient(120% 85% at 50% 46%, rgba(244,214,158,.34), rgba(244,214,158,.10) 58%, rgba(244,214,158,0) 78%);
+  }
+  .intro .door .bars{
+    position:absolute; inset:7% 8%; border:2px solid rgba(16,10,5,.6);
+    background-image:
+      repeating-linear-gradient(90deg, rgba(16,10,5,.55) 0 2px, transparent 2px 30px),
+      repeating-linear-gradient(0deg, rgba(16,10,5,.55) 0 2px, transparent 2px 104px);
+  }
+  .intro .door::after{content:""; position:absolute; inset:0; border:9px solid rgba(16,10,5,.4)}
+  @keyframes doorLeft{to{transform:translate3d(-101%,0,0)}}
+  @keyframes doorRight{to{transform:translate3d(101%,0,0)}}
+  @media (prefers-reduced-motion: reduce){
+    .intro{display:none !important}
+  }
+
+  /* ---------- reviews ---------- */
+  .rev-sec{background:var(--paper-2)}
+  .rev-top{display:grid; grid-template-columns:1fr auto; gap:clamp(24px,4vw,56px); align-items:end; margin:0 0 clamp(30px,4vw,44px)}
+  .rev-top .sec-head{margin:0}
+  .rev-lead{max-width:46ch; font-size:15px; color:var(--muted); margin:16px 0 0}
+  .rev-score{display:flex; flex-direction:column; align-items:flex-end; gap:14px; text-align:right}
+  .rev-score-main{display:flex; align-items:center; gap:14px}
+  .rev-score .score{font-family:var(--serif); font-size:44px; line-height:1; color:var(--ink)}
+  .score-side{display:flex; flex-direction:column; align-items:flex-start; gap:4px}
+  .stars{position:relative; display:inline-block; font-size:12px; letter-spacing:.16em; line-height:1}
+  .stars-base{color:rgba(28,23,19,.17)}
+  .stars-fill{position:absolute; left:0; top:0; overflow:hidden; white-space:nowrap; color:var(--brass)}
+  .rev-count{font-size:11.5px; letter-spacing:.07em; color:var(--muted)}
+  .rev-count b{color:var(--ink); font-weight:600}
+  .rev-btn{display:inline-flex; align-items:center; gap:6px; font-size:11px; letter-spacing:.11em;
+    text-transform:uppercase; color:var(--ink); border-bottom:1px solid rgba(28,23,19,.32); padding-bottom:3px}
+  .rev-btn:hover{text-decoration:none; border-bottom-color:var(--ink)}
+  .rev-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px}
+  .rev{margin:0; display:flex; flex-direction:column; padding:26px 24px 20px;
+    background:linear-gradient(180deg,#FFFDF7 0%,#FBF6EC 100%); border:1px solid rgba(28,23,19,.10)}
+  .rev-stars{font-size:11px; letter-spacing:.22em; color:var(--brass); margin:0 0 14px; line-height:1}
+  .rev-quote{margin:0 0 22px; font-family:var(--serif); font-size:15.5px; line-height:1.75;
+    color:var(--ink-soft); flex:1 1 auto; letter-spacing:.005em}
+  .rev-foot{display:block; padding-top:14px; border-top:1px solid var(--line-soft)}
+  .rev-who{display:block; font-size:11px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--ink); font-weight:600; margin-bottom:3px}
+  .rev-meta{display:block; font-size:11px; letter-spacing:.04em; color:var(--muted)}
+  .rev-lang{color:var(--brass)}
+  .rev-note{margin:26px 0 0; max-width:66ch}
+
+  @media(max-width:1120px){ .nav{gap:18px} }
+  @media(max-width:980px){
+    .bar{flex-wrap:wrap; height:auto; padding:12px 0 0}
+    .brand{order:1}
+    .langs{order:2; margin-left:auto}
+    .nav{order:3; flex:0 0 100%; justify-content:flex-start; gap:20px; margin:4px 0 0;
+      padding:10px 0 11px; border-top:1px solid var(--line-soft); overflow-x:auto; scrollbar-width:none}
+    .nav::-webkit-scrollbar{display:none}
+    .nav a{font-size:11px; letter-spacing:.08em}
+    section[id], main[id]{scroll-margin-top:120px}
+    .rev-top{grid-template-columns:1fr}
+    .rev-score{align-items:flex-start; text-align:left}
+    .rev-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:640px){
+    .rev-grid{grid-template-columns:1fr; gap:14px}
+    .rev{padding:22px 20px 18px}
+    .rev-score .score{font-size:38px}
+    section[id], main[id]{scroll-margin-top:112px}
+  }
+
 </style>
 </head>
 <body>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="door left"><span class="paper"></span><span class="bars"></span></div>
+  <div class="door right"><span class="paper"></span><span class="bars"></span></div>
+</div>
 
 <header>
   <div class="wrap bar">
@@ -310,6 +404,12 @@
       <img class="mark" src="img/solsot-wordmark-ko.svg" alt="솔솥 Sol-Sot">
       <span class="sub">Sol-Sot Central<br>Central · Hong Kong</span>
     </a>
+    <nav class="nav" aria-label="Sections">
+        <a href="#about"><span class="lang i" data-l="en">About</span><span class="lang i" data-l="yue">品牌</span><span class="lang i" data-l="zh">品牌</span><span class="lang i" data-l="ko">소개</span></a>
+        <a href="#menu"><span class="lang i" data-l="en">Menu</span><span class="lang i" data-l="yue">菜單</span><span class="lang i" data-l="zh">菜单</span><span class="lang i" data-l="ko">메뉴</span></a>
+        <a href="#reviews"><span class="lang i" data-l="en">Reviews</span><span class="lang i" data-l="yue">食評</span><span class="lang i" data-l="zh">食评</span><span class="lang i" data-l="ko">후기</span></a>
+        <a href="#visit"><span class="lang i" data-l="en">Visit</span><span class="lang i" data-l="yue">前往</span><span class="lang i" data-l="zh">前往</span><span class="lang i" data-l="ko">오시는 길</span></a>
+    </nav>
     <div class="langs" role="group" aria-label="Language">
       <button type="button" data-set="en" aria-pressed="true">EN</button>
       <button type="button" data-set="yue" aria-pressed="false">廣東話</button>
@@ -770,13 +870,93 @@
     </div>
   </section>
 
+  <section id="reviews" class="sec rev-sec">
+    <div class="wrap">
+      <div class="rev-top">
+        <div class="sec-head">
+          <span class="num">05</span>
+          <h2><span class="lang i" data-l="en">What guests say</span><span class="lang i" data-l="yue">客人點講</span><span class="lang i" data-l="zh">客人怎么说</span><span class="lang i" data-l="ko">손님이 남긴 후기</span><span class="en">Reviews</span></h2>
+          <p class="lang rev-lead" data-l="en">A few of the five-star reviews left on our Google Maps page, exactly as our guests wrote them.</p>
+        <p class="lang rev-lead" data-l="yue">我哋 Google 地圖頁面入面，幾篇五星評價，原文照登。</p>
+        <p class="lang rev-lead" data-l="zh">我们 Google 地图页面上的几则五星评价，原文照登。</p>
+        <p class="lang rev-lead" data-l="ko">구글 지도에 남겨 주신 별점 5점 후기 가운데 몇 편을 원문 그대로 옮겼습니다.</p>
+        </div>
+        <div class="rev-score">
+          <div class="rev-score-main">
+            <span class="score">4.5</span>
+            <span class="score-side">
+              <span class="stars" role="img" aria-label="4.5 / 5">
+                <span class="stars-base">★★★★★</span><span class="stars-fill" style="width:90%">★★★★★</span>
+              </span>
+              <span class="rev-count"><b>262</b> <span class="lang i" data-l="en">Google reviews</span><span class="lang i" data-l="yue">Google 評價</span><span class="lang i" data-l="zh">Google 评价</span><span class="lang i" data-l="ko">구글 리뷰</span></span>
+            </span>
+          </div>
+          <a class="rev-btn" href="https://www.google.com/maps/search/?api=1&query=Sol-Sot+Central+Hong+Kong&query_place_id=ChIJJYoNQyMBBDQR7Ej3PWn66mg" target="_blank" rel="noopener"><span class="lang i" data-l="en">See all reviews on Google</span><span class="lang i" data-l="yue">喺 Google 睇全部評價</span><span class="lang i" data-l="zh">在 Google 查看全部评价</span><span class="lang i" data-l="ko">구글에서 전체 후기 보기</span> <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="rev-grid">
+        <figure class="rev">
+          <div class="rev-stars" role="img" aria-label="5 / 5">★★★★★</div>
+          <blockquote class="rev-quote">We came earlier to avoid the queue (open at 11 AM; arrived around 10:50 AM). Food was great, clean, well-cooked, and plated. The staff was friendly. I will come back for different pot rice dishes next time!</blockquote>
+          <figcaption class="rev-foot">
+            <span class="rev-who">HYE SEUNG LEE</span>
+            <span class="rev-meta"><span class="lang i" data-l="en">6 months ago</span><span class="lang i" data-l="yue">6 個月前</span><span class="lang i" data-l="zh">6 个月前</span><span class="lang i" data-l="ko">6개월 전</span> · <span class="rev-lang">EN</span></span>
+          </figcaption>
+        </figure>
+        <figure class="rev">
+          <div class="rev-stars" role="img" aria-label="5 / 5">★★★★★</div>
+          <blockquote class="rev-quote">Great place to head to after a busy day of sightseeing. What a refuel! We were told the steak bowl is a must have and we were not disappointed. You get a whole lot more than just your bowl, and it was absolutely fab. Shame they’re not in London ☺️</blockquote>
+          <figcaption class="rev-foot">
+            <span class="rev-who">Kate</span>
+            <span class="rev-meta"><span class="lang i" data-l="en">a week ago</span><span class="lang i" data-l="yue">一星期前</span><span class="lang i" data-l="zh">一周前</span><span class="lang i" data-l="ko">1주 전</span> · <span class="rev-lang">EN</span></span>
+          </figcaption>
+        </figure>
+        <figure class="rev">
+          <div class="rev-stars" role="img" aria-label="5 / 5">★★★★★</div>
+          <blockquote class="rev-quote">한국에 솔솥 퀄리티 그대로에요. 인테리어도 이쁘고 깔끔하고, 오랜만에 너무 맛있었고 외국인들도 좋아할꺼같아서 담에 대려올 여정이에요.</blockquote>
+          <figcaption class="rev-foot">
+            <span class="rev-who">Tina Kang</span>
+            <span class="rev-meta"><span class="lang i" data-l="en">a year ago</span><span class="lang i" data-l="yue">一年前</span><span class="lang i" data-l="zh">一年前</span><span class="lang i" data-l="ko">1년 전</span> · <span class="rev-lang">한국어</span></span>
+          </figcaption>
+        </figure>
+        <figure class="rev">
+          <div class="rev-stars" role="img" aria-label="5 / 5">★★★★★</div>
+          <blockquote class="rev-quote">정말 맛있고 깔끔하네요. 맛부터 분위기까지 한국에 온 것 같아요. 한국 가고싶을 때마다 들려야겠어요.</blockquote>
+          <figcaption class="rev-foot">
+            <span class="rev-who">Leo Lee</span>
+            <span class="rev-meta"><span class="lang i" data-l="en">a year ago</span><span class="lang i" data-l="yue">一年前</span><span class="lang i" data-l="zh">一年前</span><span class="lang i" data-l="ko">1년 전</span> · <span class="rev-lang">한국어</span></span>
+          </figcaption>
+        </figure>
+        <figure class="rev">
+          <div class="rev-stars" role="img" aria-label="5 / 5">★★★★★</div>
+          <blockquote class="rev-quote">牛扒釜飯的牛扒非常軟腍肉味濃，是高級牛的味道。雖然是釜飯形式，但牛並沒有overcook！生熟程度剛剛好，牛扒愛好者表示：完美！最後配上高湯鍋巴湯，一粒飯都不浪費，感覺很好！韓式的配菜也很好吃，一點也不隨便。</blockquote>
+          <figcaption class="rev-foot">
+            <span class="rev-who">Vivian Cheung</span>
+            <span class="rev-meta"><span class="lang i" data-l="en">a year ago</span><span class="lang i" data-l="yue">一年前</span><span class="lang i" data-l="zh">一年前</span><span class="lang i" data-l="ko">1년 전</span> · <span class="rev-lang">中文</span></span>
+          </figcaption>
+        </figure>
+        <figure class="rev">
+          <div class="rev-stars" role="img" aria-label="5 / 5">★★★★★</div>
+          <blockquote class="rev-quote">叫咗鮑魚同血蛤煲仔飯，各有特色，後者味道好特別，重口味好好食！之後加埋湯汁整既和白飯中和返哂！極推薦油淋雞，味道酸酸甜甜，好開胃！</blockquote>
+          <figcaption class="rev-foot">
+            <span class="rev-who">abby chan</span>
+            <span class="rev-meta"><span class="lang i" data-l="en">6 months ago</span><span class="lang i" data-l="yue">6 個月前</span><span class="lang i" data-l="zh">6 个月前</span><span class="lang i" data-l="ko">6개월 전</span> · <span class="rev-lang">粵語</span></span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <p class="note rev-note"><span class="lang i" data-l="en">Selected from five-star Google reviews and shown as written, in the guests' own languages. No review has been edited.</span><span class="lang i" data-l="yue">喺 Google 五星評價入面揀出嚟，原文照登，保留客人原本嘅語言，一個字都無改。</span><span class="lang i" data-l="zh">选自 Google 五星评价，原文照登，保留客人原本的语言，未作改动。</span><span class="lang i" data-l="ko">구글 별점 5점 후기 중에서 골라 원문 그대로 실었습니다. 손님이 쓴 언어 그대로이며, 문구는 고치지 않았습니다.</span></p>
+    </div>
+  </section>
+
   <section id="visit">
     <div class="band">
       <img src="assets/hanok-gate-wall.jpg" alt="돌담과 기와 대문, 은은한 등불" loading="lazy">
       <span class="scrim" aria-hidden="true"></span>
       <div class="wrap inner">
         <div class="sec-head">
-          <span class="num">05</span>
+          <span class="num">06</span>
           <h2><span class="lang i" data-l="en">Pottinger Street, ground floor</span><span class="lang i" data-l="yue">砵典乍街，地舖</span><span class="lang i" data-l="zh">砵典乍街，地铺</span><span class="lang i" data-l="ko">포팅어 스트리트, 지층</span><span class="en">Visit</span></h2>
         </div>
       </div>
@@ -815,7 +995,7 @@
   <section id="faq" class="sec">
     <div class="wrap">
       <div class="sec-head">
-        <span class="num">06</span>
+        <span class="num">07</span>
         <h2><span class="lang i" data-l="en">Before you visit</span><span class="lang i" data-l="yue">嚟之前想問嘅事</span><span class="lang i" data-l="zh">来店前常问的问题</span><span class="lang i" data-l="ko">오시기 전에 많이 묻는 것들</span><span class="en">FAQ</span></h2>
       </div>
       <details open>
@@ -943,6 +1123,33 @@
     var saved = null;
     try { saved = localStorage.getItem('solsot_lang'); } catch (e) {}
     set(saved || 'en');
+
+    /* hanok doorway: open once, then step out of the way */
+    var intro = document.getElementById('intro');
+    if (intro) {
+      var reduce = false;
+      try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+      var drop = function () {
+        if (intro && intro.parentNode) intro.parentNode.removeChild(intro);
+        intro = null;
+      };
+      if (reduce) {
+        drop();
+      } else {
+        window.setTimeout(drop, 1900);
+        intro.addEventListener('animationend', function (e) {
+          if (e.target === intro.lastElementChild) drop();
+        });
+        var skip = function () {
+          window.removeEventListener('wheel', skip);
+          window.removeEventListener('touchstart', skip);
+          window.removeEventListener('keydown', skip);
+        };
+        window.addEventListener('wheel', skip, { passive: true });
+        window.addEventListener('touchstart', skip, { passive: true });
+        window.addEventListener('keydown', skip);
+      }
+    }
   })();
 </script>
 

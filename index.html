@@ -97,7 +97,7 @@
     gap:clamp(16px,2.1vw,36px); min-width:0; align-self:stretch}
   .nav a{
     display:inline-flex; align-items:center; position:relative;
-    font-family:var(--serif); font-size:clamp(15px,1.45vw,17.5px); letter-spacing:.06em; font-weight:500;
+    font-family:var(--sans); font-size:clamp(15px,1.32vw,17px); letter-spacing:.09em; font-weight:500;
     color:var(--ink-soft); padding:0 2px; white-space:nowrap; transition:color .2s;
   }
   .nav a:hover{color:var(--ink); text-decoration:none}
@@ -106,7 +106,7 @@
   .nav a:hover::after{background:rgba(162,131,79,.45)}
   .nav a[aria-current="page"]{color:var(--ink); font-weight:600}
   .nav a[aria-current="page"]::after{background:var(--brass)}
-  html[data-lang="en"] .nav a{text-transform:uppercase; letter-spacing:.13em; font-size:clamp(13.5px,1.3vw,16px)}
+  html[data-lang="en"] .nav a{text-transform:uppercase; letter-spacing:.13em; font-size:clamp(14px,1.22vw,16px)}
 
   /* ---------- category views: only the chosen one is shown ---------- */
   .view{display:block}
@@ -380,8 +380,8 @@
     .langs{order:2; margin-left:auto}
     .nav{order:3; flex:0 0 100%; justify-content:space-between; gap:14px;
       margin:10px 0 0; padding:0; border-top:1px solid var(--line-soft)}
-    .nav a{font-size:15.5px; letter-spacing:.05em; padding:13px 0 12px}
-    html[data-lang="en"] .nav a{font-size:13.5px; letter-spacing:.1em}
+    .nav a{font-size:15.5px; letter-spacing:.07em; padding:13px 0 12px}
+    html[data-lang="en"] .nav a{font-size:13.5px; letter-spacing:.11em}
     .rev-top{grid-template-columns:1fr}
     .rev-score{align-items:flex-start; text-align:left}
     .rev-grid{grid-template-columns:1fr 1fr}
@@ -392,8 +392,8 @@
     .langs{gap:14px}
     .langs button{font-size:12px}
     .nav{display:grid; grid-template-columns:repeat(5,1fr); gap:0; margin-top:8px; justify-content:stretch}
-    .nav a{justify-content:center; font-size:14px; letter-spacing:.01em; padding:14px 0 13px}
-    html[data-lang="en"] .nav a{font-size:11.5px; letter-spacing:.07em}
+    .nav a{justify-content:center; font-size:14.5px; letter-spacing:.01em; padding:14px 0 13px}
+    html[data-lang="en"] .nav a{font-size:11.5px; letter-spacing:.08em}
     .nav a::after{left:2px; right:2px}
     .hero{min-height:clamp(500px, calc(100svh - 110px), 800px)}
     .rev-grid{grid-template-columns:1fr; gap:14px}

@@ -282,34 +282,6 @@
 
   section[id], main[id]{scroll-margin-top:78px}
 
-  /* ---------- hanok doorway intro ---------- */
-  .doorway{position:fixed; inset:0; z-index:200; pointer-events:none; overflow:hidden; background:transparent}
-  .doorway .door{
-    position:absolute; top:0; bottom:0; width:50.2%; will-change:transform;
-    background:linear-gradient(180deg,#5c3d24 0%,#4a3120 42%,#3b2818 100%);
-    box-shadow:inset 0 0 150px rgba(12,7,3,.55);
-  }
-  .doorway .door.left{left:0; box-shadow:inset -22px 0 40px -22px rgba(0,0,0,.65), inset 0 0 150px rgba(12,7,3,.5);
-    animation:doorLeft 2.3s cubic-bezier(.66,.01,.22,1) .15s forwards}
-  .doorway .door.right{right:0; box-shadow:inset 22px 0 40px -22px rgba(0,0,0,.65), inset 0 0 150px rgba(12,7,3,.5);
-    animation:doorRight 2.3s cubic-bezier(.66,.01,.22,1) .15s forwards}
-  .doorway .door .paper{
-    position:absolute; inset:7% 8%;
-    background:radial-gradient(120% 85% at 50% 46%, rgba(244,214,158,.34), rgba(244,214,158,.10) 58%, rgba(244,214,158,0) 78%);
-  }
-  .doorway .door .bars{
-    position:absolute; inset:7% 8%; border:2px solid rgba(16,10,5,.6);
-    background-image:
-      repeating-linear-gradient(90deg, rgba(16,10,5,.55) 0 2px, transparent 2px 34px),
-      repeating-linear-gradient(0deg, rgba(16,10,5,.55) 0 2px, transparent 2px 190px);
-  }
-  .doorway .door::after{content:""; position:absolute; inset:0; border:9px solid rgba(16,10,5,.4)}
-  @keyframes doorLeft{to{transform:translate3d(-101%,0,0)}}
-  @keyframes doorRight{to{transform:translate3d(101%,0,0)}}
-  @media (prefers-reduced-motion: reduce){
-    .doorway{display:none !important}
-  }
-
   /* ---------- reviews ---------- */
   .rev-sec{background:var(--paper-2)}
   .rev-top{display:grid; grid-template-columns:1fr auto; gap:clamp(24px,4vw,56px); align-items:end; margin:0 0 clamp(30px,4vw,44px)}

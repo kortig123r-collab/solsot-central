@@ -121,7 +121,7 @@
   /* ---------- about: text beside the room ---------- */
   .cols{display:grid; grid-template-columns:1fr; gap:clamp(32px,5vw,64px)}
   @media(min-width:900px){ .cols.two{grid-template-columns:1fr 1fr; gap:clamp(40px,6vw,80px); align-items:center} }
-  .cols.two p{font-size:15.5px; color:var(--ink-soft); max-width:46ch}
+  .cols.two > div > p{font-size:15.5px; color:var(--ink-soft); max-width:46ch}
   .ph{margin:0}
   .ph img{display:block; width:100%; height:auto; object-fit:cover; background:var(--paper-2)}
   .ph figcaption{display:block; margin-top:14px; font-size:10.5px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted)}
@@ -147,7 +147,7 @@
 
   /* ---------- menu ---------- */
   .menu-band{background:var(--paper)}
-  .menu-top{display:grid; grid-template-columns:1fr; gap:clamp(28px,4vw,48px); align-items:start}
+  .menu-top{display:grid; grid-template-columns:1fr; gap:clamp(28px,4vw,48px); align-items:center}
   @media(min-width:900px){ .menu-top{grid-template-columns:.9fr 1.1fr; gap:clamp(40px,5vw,76px)} }
   .menu-photo img{aspect-ratio:1 / 1; object-fit:cover}
   .menu-head .sec-head{margin:0 0 24px}
@@ -189,9 +189,9 @@
   .rules{list-style:none; margin:0; padding:0}
   .rule{display:grid; grid-template-columns:32px 1fr; gap:8px; padding:20px 0; border-top:1px solid var(--line-dark)}
   .rule:first-child{padding-top:0; border-top:0}
-  .rule .no{font-family:var(--serif); font-size:13px; color:var(--brass); padding-top:1px}
+  .rule .no{font-family:var(--serif); font-size:14px; color:#B08D57; padding-top:1px}
   .rule h3{font-family:var(--serif); font-size:17px; font-weight:600; color:#F7F0E4; margin:0 0 5px}
-  .rule p{margin:0; font-size:14px; line-height:1.72; color:rgba(240,231,216,.72)}
+  #rules .rule p{margin:0; font-size:14px; line-height:1.72; color:rgba(240,231,216,.74); max-width:none}
 
   /* ---------- how to eat ---------- */
   .steps{display:grid; grid-template-columns:1fr; gap:0}

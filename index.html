@@ -44,7 +44,7 @@
     --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang HK","Microsoft JhengHei","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
     --grain:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='160'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.008 0.44' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='160' filter='url(%23w)' opacity='0.30'/%3E%3C/svg%3E");
     --noise:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.16'/%3E%3C/svg%3E");
-    --lattice:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cpath d='M1 0V100M0 1H100' fill='none' stroke='%232C1E16' stroke-width='2' opacity='0.88'/%3E%3C/svg%3E");
+    --lattice:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cpath d='M1.4 0V100M0 1.4H100' fill='none' stroke='%232C1E16' stroke-width='2.8' opacity='0.9'/%3E%3C/svg%3E");
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
@@ -133,12 +133,12 @@
       linear-gradient(180deg, rgba(0,0,0,.5) 0%, rgba(0,0,0,.02) 45%, rgba(0,0,0,.30) 100%),
       var(--grain),
       repeating-linear-gradient(90deg,
-        rgba(22,14,9,.55) 0 6px,
-        #2E1F16 6px 8px,
-        #553B27 8px 13px,
-        #4A3324 13px 26px,
-        #3A281C 26px 33px,
-        rgba(22,14,9,.5) 33px 39px);
+        rgba(18,11,7,.42) 0 7px,
+        #2A1B12 7px 9px,
+        #5A4029 9px 16px,
+        #4E3625 16px 30px,
+        #3A281C 30px 38px,
+        rgba(18,11,7,.40) 38px 45px);
     background-size:auto, 300px 160px, auto;
     background-blend-mode:normal, overlay, normal;
     box-shadow:inset 0 -1px 0 rgba(185,154,98,.28), inset 0 -9px 12px -8px rgba(0,0,0,.65), 0 6px 16px -12px rgba(0,0,0,.6);
@@ -167,7 +167,7 @@
     background-image:
       repeating-linear-gradient(90deg, rgba(122,90,54,.16) 0 2px, transparent 2px 44px),
       repeating-linear-gradient(0deg, rgba(122,90,54,.14) 0 2px, transparent 2px 44px);
-    transform:rotate(-6deg); opacity:.55;
+    transform:rotate(-6deg); opacity:.75;
     -webkit-mask-image:radial-gradient(60% 55% at 50% 45%, #000 0%, rgba(0,0,0,.35) 55%, transparent 78%);
     mask-image:radial-gradient(60% 55% at 50% 45%, #000 0%, rgba(0,0,0,.35) 55%, transparent 78%);
   }
@@ -217,11 +217,12 @@
     position:absolute; inset:15px; z-index:1; display:block; border-radius:1px;
     background-image:
       var(--lattice),
-      repeating-linear-gradient(90deg, rgba(44,30,22,.22) 0 1px, transparent 1px 42px),
-      repeating-linear-gradient(0deg, rgba(44,30,22,.22) 0 1px, transparent 1px 42px),
-      radial-gradient(72% 58% at 50% 32%, rgba(255,247,224,.96) 0%, rgba(252,236,201,.60) 46%, rgba(244,222,182,.26) 70%, rgba(240,216,175,0) 100%),
+      repeating-linear-gradient(90deg, rgba(44,30,22,.26) 0 1px, transparent 1px 56px),
+      repeating-linear-gradient(0deg, rgba(44,30,22,.24) 0 1px, transparent 1px 56px),
+      radial-gradient(58% 46% at 50% 30%, rgba(255,243,208,.98) 0%, rgba(253,231,186,.72) 42%, rgba(246,220,172,.34) 68%, rgba(240,216,175,0) 100%),
+      radial-gradient(120% 90% at 50% 100%, rgba(226,196,150,.45), rgba(238,216,180,0) 60%),
       linear-gradient(166deg,#FCF3E0 0%,#F3E5C9 55%,#E9D6B3 100%);
-    background-size:33.3333% 33.3333%, auto, auto, auto, auto;
+    background-size:33.3333% 33.3333%, auto, auto, auto, auto, auto;
     box-shadow:inset 0 0 30px rgba(122,90,54,.38), inset 0 0 0 1px rgba(44,30,22,.55);
   }
   .changho::after{
@@ -231,9 +232,9 @@
   .plaque{
     position:relative; z-index:2; width:min(90%,368px);
     padding:46px 24px 34px; text-align:center;
-    background:linear-gradient(180deg,#FEFBF3 0%,#FAF3E4 62%,#F5ECDA 100%);
-    border:1px solid rgba(90,64,45,.34);
-    box-shadow:0 16px 30px -20px rgba(44,30,22,.75), inset 0 0 0 1px rgba(255,255,255,.65);
+    background:linear-gradient(180deg,#FEFAF1 0%,#FBF3E2 62%,#F6EBD8 100%);
+    border:1px solid rgba(90,64,45,.38);
+    box-shadow:0 18px 34px -22px rgba(44,30,22,.8), 0 0 0 1px rgba(185,154,98,.22), inset 0 0 0 1px rgba(255,255,255,.7);
   }
   .plaque:before{content:""; position:absolute; inset:6px; border:1px solid rgba(90,64,45,.16); pointer-events:none}
   .plaque .wordmark{width:min(84%,300px); height:auto; display:block; margin:0 auto; position:relative}
@@ -256,7 +257,7 @@
   @media(max-width:899px){
     .hero{padding:40px 0 44px}
     .changho{padding:11px; min-height:390px}
-    .changho .lattice{inset:11px; background-size:33.3333% 33.3333%, auto, auto, auto, auto}
+    .changho .lattice{inset:11px; background-size:33.3333% 33.3333%, auto, auto, auto, auto, auto}
     .changho::after{inset:11px}
     .plaque{width:min(92%,330px); padding:40px 18px 28px}
     .seal{width:64px; height:64px; right:-6px; top:-12px}

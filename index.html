@@ -168,7 +168,11 @@
 
   /* ---------- menu ---------- */
   .menu-band{background:var(--paper)}
-  .menu-band .intro{max-width:60ch}
+  .menu-top{display:grid; grid-template-columns:1fr; gap:clamp(28px,4vw,48px); align-items:start}
+  @media(min-width:900px){ .menu-top{grid-template-columns:.9fr 1.1fr; gap:clamp(40px,5vw,76px)} }
+  .menu-photo img{aspect-ratio:1 / 1; object-fit:cover}
+  .menu-head .sec-head{margin:0 0 24px}
+  .menu-band .intro{max-width:52ch}
   .menu-band .intro p{font-size:15.5px; color:var(--ink-soft)}
   .notice{border-top:1px solid var(--line); border-bottom:1px solid var(--line);
     padding:20px 0; margin:30px 0 8px; max-width:72ch}
@@ -393,29 +397,31 @@
   </section>
 
   <section id="menu" class="menu-band">
-    <div class="band">
-      <img src="assets/sotbap-soban.jpg" alt="흑쇠솥 솥밥과 놋그릇 반찬 — 소반 위 한 상" loading="lazy">
-      <span class="scrim" aria-hidden="true"></span>
-      <div class="wrap inner">
-        <div class="sec-head">
-          <span class="num">貳</span>
-          <h2><span class="lang i" data-l="en">The menu</span><span class="lang i" data-l="yue">餐牌</span><span class="lang i" data-l="zh">菜单</span><span class="lang i" data-l="ko">메뉴</span><span class="en">Menu</span></h2>
-        </div>
-      </div>
-    </div>
-
     <div class="wrap sec-body">
-      <div class="intro"><p class="lang" data-l="en">Every pot is cooked to order in cast iron and comes with banchan and a warm broth.</p>
+      <div class="menu-top">
+        <figure class="ph menu-photo">
+          <img src="assets/steak-sotbap.jpg" alt="솔솥 센트럴 스테이크 솥밥 — 실제 매장 사진" loading="lazy">
+          <figcaption>스테이크 솥밥 · 牛扒煲仔飯 · Steak hot pot rice</figcaption>
+        </figure>
+        <div class="menu-head">
+          <div class="sec-head">
+            <span class="num">貳</span>
+            <h2><span class="lang i" data-l="en">The menu</span><span class="lang i" data-l="yue">餐牌</span><span class="lang i" data-l="zh">菜单</span><span class="lang i" data-l="ko">메뉴</span><span class="en">Menu</span></h2>
+          </div>
+
+          <div class="intro"><p class="lang" data-l="en">Every pot is cooked to order in cast iron and comes with banchan and a warm broth.</p>
         <p class="lang" data-l="yue">每鍋即叫即煮，跟韓式小菜同暖高湯。</p>
         <p class="lang" data-l="zh">每锅现点现煮，附韩式小菜和温热高汤。</p>
         <p class="lang" data-l="ko">모든 솥밥은 주문 후 쇠솥에 지어 내고 반찬과 따뜻한 육수가 함께 나갑니다.</p></div>
 
-      <div class="notice">
-        <b><span class="lang i" data-l="en">One menu item per guest</span><span class="lang i" data-l="yue">誠請每位客人惠顧一道菜</span><span class="lang i" data-l="zh">诚请每位客人惠顾一道菜</span><span class="lang i" data-l="ko">한 분당 한 가지 메뉴 부탁드립니다</span></b>
-        <p class="lang" data-l="en">We kindly ask for one menu item per guest — thank you for your understanding.</p>
+          <div class="notice">
+            <b><span class="lang i" data-l="en">One menu item per guest</span><span class="lang i" data-l="yue">誠請每位客人惠顧一道菜</span><span class="lang i" data-l="zh">诚请每位客人惠顾一道菜</span><span class="lang i" data-l="ko">한 분당 한 가지 메뉴 부탁드립니다</span></b>
+            <p class="lang" data-l="en">We kindly ask for one menu item per guest — thank you for your understanding.</p>
         <p class="lang" data-l="yue">誠意請每位客人惠顧一道菜，多謝你哋嘅體諒。</p>
         <p class="lang" data-l="zh">诚请每位客人惠顾一道菜，谢谢您的体谅。</p>
         <p class="lang" data-l="ko">한 분당 한 가지 메뉴를 주문해 주시면 감사하겠습니다.</p>
+          </div>
+        </div>
       </div>
 
       <h3 class="menu-sub"><span class="lang i" data-l="en">Main</span><span class="lang i" data-l="yue">主菜</span><span class="lang i" data-l="zh">主菜</span><span class="lang i" data-l="ko">메인</span><span class="cnt">12</span></h3>

@@ -50,10 +50,10 @@
     border-bottom:1px solid var(--line);
   }
   .bar{display:grid; grid-template-columns:auto 1fr auto; align-items:center;
-    gap:clamp(16px,2.2vw,38px); height:82px}
+    gap:clamp(16px,2.2vw,38px); height:88px}
   .brand{display:flex; align-items:center; gap:16px; flex-shrink:0; text-decoration:none}
   .brand:hover{text-decoration:none}
-  .brand img.mark{height:28px; width:auto; display:block}
+  .brand img.mark{height:30px; width:auto; display:block}
   .brand .sub{display:block; font-size:8.5px; letter-spacing:.26em; text-transform:uppercase; color:var(--muted);
     line-height:1.8; border-left:1px solid var(--line); padding-left:16px; white-space:nowrap; font-family:var(--sans)}
   .langs{display:flex; gap:19px; align-items:center; justify-self:end}
@@ -69,16 +69,16 @@
     gap:clamp(16px,2.1vw,36px); min-width:0; align-self:stretch}
   .nav a{
     display:inline-flex; align-items:center; position:relative;
-    font-family:var(--serif); font-size:clamp(14px,1.3vw,16px); letter-spacing:.07em; font-weight:500;
-    color:var(--muted); padding:0 2px; white-space:nowrap; transition:color .2s;
+    font-family:var(--serif); font-size:clamp(15px,1.45vw,17.5px); letter-spacing:.06em; font-weight:500;
+    color:var(--ink-soft); padding:0 2px; white-space:nowrap; transition:color .2s;
   }
   .nav a:hover{color:var(--ink); text-decoration:none}
   .nav a::after{content:""; position:absolute; left:0; right:0; bottom:0; height:2px;
     background:transparent; transition:background .2s}
   .nav a:hover::after{background:rgba(162,131,79,.45)}
-  .nav a[aria-current="page"]{color:var(--ink)}
+  .nav a[aria-current="page"]{color:var(--ink); font-weight:600}
   .nav a[aria-current="page"]::after{background:var(--brass)}
-  html[data-lang="en"] .nav a{text-transform:uppercase; letter-spacing:.15em; font-size:clamp(13px,1.15vw,14.5px)}
+  html[data-lang="en"] .nav a{text-transform:uppercase; letter-spacing:.13em; font-size:clamp(13.5px,1.3vw,16px)}
 
   /* ---------- category views: only the chosen one is shown ---------- */
   .view{display:block}
@@ -88,7 +88,7 @@
   /* ---------- hero ---------- */
   .hero{
     position:relative; overflow:hidden; background:#14100D;
-    min-height:clamp(540px, calc(100svh - 82px), 900px); display:flex; align-items:flex-end;
+    min-height:clamp(540px, calc(100svh - 88px), 900px); display:flex; align-items:flex-end;
   }
   .hero-bg{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:56% 58%}
   .hero-scrim{
@@ -352,8 +352,8 @@
     .langs{order:2; margin-left:auto}
     .nav{order:3; flex:0 0 100%; justify-content:space-between; gap:14px;
       margin:10px 0 0; padding:0; border-top:1px solid var(--line-soft)}
-    .nav a{font-size:14.5px; letter-spacing:.06em; padding:13px 0 12px}
-    html[data-lang="en"] .nav a{font-size:13px; letter-spacing:.12em}
+    .nav a{font-size:15.5px; letter-spacing:.05em; padding:13px 0 12px}
+    html[data-lang="en"] .nav a{font-size:13.5px; letter-spacing:.1em}
     .rev-top{grid-template-columns:1fr}
     .rev-score{align-items:flex-start; text-align:left}
     .rev-grid{grid-template-columns:1fr 1fr}
@@ -364,11 +364,15 @@
     .langs{gap:14px}
     .langs button{font-size:12px}
     .nav{display:grid; grid-template-columns:repeat(5,1fr); gap:0; margin-top:8px; justify-content:stretch}
-    .nav a{justify-content:center; font-size:13.5px; letter-spacing:.02em; padding:13px 0 12px}
-    html[data-lang="en"] .nav a{font-size:11.5px; letter-spacing:.08em}
+    .nav a{justify-content:center; font-size:14px; letter-spacing:.01em; padding:14px 0 13px}
+    html[data-lang="en"] .nav a{font-size:11.5px; letter-spacing:.07em}
     .nav a::after{left:2px; right:2px}
     .hero{min-height:clamp(500px, calc(100svh - 110px), 800px)}
     .rev-grid{grid-template-columns:1fr; gap:14px}
     .rev{padding:22px 20px 18px}
     .rev-score .score{font-size:38px}
+  }
+  @media(max-width:380px){
+    .nav a{font-size:12.5px; padding:12px 0 11px}
+    html[data-lang="en"] .nav a{font-size:10.5px; letter-spacing:.05em}
   }

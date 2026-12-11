@@ -75,12 +75,14 @@ JS가 없으면 모든 뷰가 그대로 보이는 폴백을 둔다(`html.js .vie
 - 소개 탭 세 단계 아래에 상시 노출된다. `build_site.py`가 기본으로 만든다(`SOLSOT_HOWTO_VIDEO=0`으로 끌 수 있다). `<video autoplay muted loop playsinline>` + 포스터 + 캡션 + `@solsot.hk` 원본 릴스 링크. 시안 페이지 `howto-video.html`은 라이브 반영과 함께 삭제했다.
 - 라이브 검증(2026-12-11 23:05 KST/HKT, 커밋 `1a64117`, Pages `built`): `#about`에서 `readyState 4`, `videoWidth 1280×720`, 27.7초, 음소거 재생 중, `played` 끝이 27.7478(끝까지 재생 후 루프). 데스크톱 1920px·390px(iframe 390×844) 모두 가로 넘침 없음(390에서 영상 335×188, 캡션 12px). 증거: `evidence/2026-12-11-live-howto-video-desktop-ko.png`, `evidence/2026-12-11-live-howto-video-390-ko.png`
 
-## 손님 후기 섹션 (2026-12-11)
+## 손님 후기 섹션 (2026-12-11 갱신)
 
-- `build_site.py`의 `REVIEWS` 목록이 원본이다. 구글 지도 `Sol-Sot Central (솔솥)`(place_id `ChIJJYoNQyMBBDQR7Ej3PWn66mg`)의 **별점 5점 후기만** 골라 작성자명·별점·작성 시점·본문을 그대로 싣는다.
+- `build_site.py`의 `REVIEWS` 목록이 원본이다. 구글 지도 `Sol-Sot Central (솔솥)`(place_id `ChIJJYoNQyMBBDQR7Ej3PWn66mg`)의 실제 후기 **4점 2편 + 5점 4편**을 골라 작성자명·별점·작성 시점·본문을 그대로 싣는다. 별점은 `★★★★☆`처럼 빈 별까지 표시한다.
+- 현재 실린 후기(2026-12-11 직접 확인): 5★ HYE SEUNG LEE(6개월 전) · 4★ Logan S. Y(3개월 전) · 5★ Tina Kang(1년 전) · 4★ m h(1개월 전) · 5★ Vivian Cheung(1년 전) · 5★ abby chan(6개월 전). 목록에 걸린 긴 후기는 `More`를 눌러 전문을 확인했다(이전에 `…`로 잘려 있던 Vivian·Tina·abby 후기도 전문으로 교체).
+- 소개 문구에서 "5점 후기만 골랐다"는 표현은 사용자 지시(2026-12-11)로 4개 국어 모두 뺐다. 소개는 "손님이 구글 지도에 남긴 후기" 한 줄, 아래 노트는 "원문 그대로, 손님이 쓴 언어 그대로, 문구 수정 없음"만 밝힌다.
 - 번역하지 않고 손님이 쓴 언어 그대로 표시하며, 카드마다 EN/한국어/中文/粵語 표기를 붙인다.
 - 평점 요약(4.5 · 262)은 2026-12-11 Google Maps에서 확인한 값이다. 후기가 늘면 숫자를 함께 갱신한다.
-- 후기 문구를 고치거나 새로 지어내지 말 것. 새 후기를 넣을 때는 구글 지도에서 원문을 다시 확인한다.
+- 후기 문구를 고치거나 새로 지어내지 말 것. 새 후기를 넣을 때는 구글 지도에서 원문을 다시 확인하고 `More`로 전문을 연다.
 
 ## 폴더 구조 (소스)
 

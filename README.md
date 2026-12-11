@@ -8,6 +8,7 @@ Live: https://kortig123r-collab.github.io/solsot-central/
 - `index.html` — the site (menu of 18 dishes, four languages)
 - `img/` — photos and the official Sol-Sot wordmark
 - `images/` — one photo per dish
+- `assets/og-solsot-central.jpg` — 1200×630 link-preview image (Kakao/WhatsApp/SNS, `og:image`)
 - `robots.txt`, `sitemap.xml`
 
 Languages: English / 廣東話 / 简体中文 / 한국어 (switched in the page, remembered on the device).

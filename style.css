@@ -184,6 +184,8 @@
   }
   .menu-sub:after{content:""; flex:1; height:1px; background:var(--line)}
   .menu-sub .cnt{font-family:var(--sans); font-size:11px; letter-spacing:.24em; color:var(--gold)}
+  .menu-sub .badge{font-family:var(--sans); font-size:10px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--seal); border:1px solid rgba(156,59,42,.4); padding:3px 8px; background:rgba(251,247,238,.7); white-space:nowrap}
   .menu-list{display:grid; grid-template-columns:1fr; gap:0}
   @media(min-width:800px){ .menu-list{grid-template-columns:1fr 1fr; column-gap:44px} }
   .dish{padding:15px 0 14px; border-bottom:1px solid var(--line-soft); break-inside:avoid}

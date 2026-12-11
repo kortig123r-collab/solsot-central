@@ -231,37 +231,8 @@
     color:var(--brass); border:1px solid rgba(162,131,79,.45); padding:3px 8px; font-weight:500; white-space:nowrap}
   .menu-list{display:grid; grid-template-columns:1fr; gap:0}
   @media(min-width:860px){ .menu-list{grid-template-columns:1fr 1fr; column-gap:56px} }
-  .dish{display:flex; gap:16px; align-items:flex-start; padding:18px 0; border-bottom:1px solid var(--line-soft);
-    cursor:pointer}
-  .dish .thumb{width:60px; height:60px; flex:0 0 60px; object-fit:cover; background:var(--paper-2);
-    transition:transform .35s ease, filter .35s ease}
-  .dish:hover .thumb{transform:scale(1.05); filter:brightness(1.04)}
-  .dish:hover .nm{color:#000}
-  .dish:focus-visible{outline:2px solid var(--brass); outline-offset:3px}
-
-  /* ---------- menu photo lightbox ---------- */
-  .lb{position:fixed; inset:0; z-index:90; display:flex; align-items:center; justify-content:center;
-    padding:clamp(14px,3.5vw,52px)}
-  .lb[hidden]{display:none}
-  .lb-backdrop{position:absolute; inset:0; background:rgba(13,9,7,.88);
-    -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px)}
-  .lb-inner{position:relative; margin:0; background:var(--paper); max-width:min(880px,100%); max-height:100%;
-    overflow:auto; display:flex; flex-direction:column; box-shadow:0 30px 80px rgba(0,0,0,.45)}
-  .lb-img{display:block; width:100%; max-height:min(64vh,600px); object-fit:contain; background:#100C09}
-  .lb-cap{padding:clamp(16px,2.2vw,24px) clamp(20px,2.6vw,30px) clamp(18px,2.4vw,26px)}
-  .lb-row{display:flex; align-items:baseline; gap:16px}
-  .lb-name{margin:0; font-family:var(--serif); font-size:clamp(19px,2vw,24px); font-weight:500; color:var(--ink)}
-  .lb-price{margin-left:auto; font-family:var(--sans); font-size:15px; font-weight:500; color:var(--ink);
-    white-space:nowrap; font-variant-numeric:tabular-nums}
-  .lb-alt{margin:6px 0 0; font-size:12.5px; letter-spacing:.01em; color:var(--muted)}
-  .lb-desc{margin:12px 0 0; font-size:14.5px; line-height:1.7; color:#5A5045}
-  .lb-close{position:absolute; top:clamp(10px,1.6vw,18px); right:clamp(10px,1.6vw,18px); z-index:2;
-    width:42px; height:42px; border:0; border-radius:50%; cursor:pointer;
-    background:rgba(20,16,13,.55); color:#FCF7ED; font-size:24px; line-height:1;
-    display:flex; align-items:center; justify-content:center; font-family:var(--sans)}
-  .lb-close:hover{background:rgba(20,16,13,.82)}
-  .lb-close:focus-visible{outline:2px solid var(--brass); outline-offset:2px}
-  body.lb-open{overflow:hidden}
+  .dish{display:flex; gap:16px; align-items:flex-start; padding:18px 0; border-bottom:1px solid var(--line-soft)}
+  .dish .thumb{width:60px; height:60px; flex:0 0 60px; object-fit:cover; background:var(--paper-2)}
   .dish .dish-body{flex:1; min-width:0}
   .dish .row{display:flex; align-items:baseline; gap:10px}
   .dish .nm{font-family:var(--serif); font-size:17.5px; font-weight:500; line-height:1.35; color:var(--ink)}
@@ -371,9 +342,6 @@
     .dish{gap:13px; padding:16px 0}
     .dish .thumb{width:52px; height:52px; flex:0 0 52px}
     .dish .nm{font-size:16px}
-    .lb-img{max-height:52vh}
-    .lb{padding:10px}
-    .lb-close{width:38px; height:38px; font-size:21px}
     .sec{padding:56px 0}
   }
 
@@ -706,7 +674,7 @@
 
         <h3 class="menu-sub"><span class="lang i" data-l="en">Main</span><span class="lang i" data-l="yue">主菜</span><span class="lang i" data-l="zh">主菜</span><span class="lang i" data-l="ko">메인</span><span class="cnt">12</span></h3>
         <div class="menu-list">
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-01.jpg" alt="Steak Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Steak Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
@@ -717,7 +685,7 @@
         <span class="lang" data-l="ko">부드러운 소고기를 주문 즉시 구워 간장 노른자와 함께 올린 시그니처 솥밥</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-02.jpg" alt="Sea Bream & Scallop Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Sea Bream &amp; Scallop Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
@@ -728,7 +696,7 @@
         <span class="lang" data-l="ko">도미와 통통한 관자를 올려 담백하고 감칠맛이 나는 솥밥.</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-03.jpg" alt="Abalone Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Abalone Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
@@ -739,7 +707,7 @@
         <span class="lang" data-l="ko">부드러운 전복에 전복 내장으로 만든 소스를 곁들입니다.</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-04.jpg" alt="Freshwater Eel Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Freshwater Eel Hot Pot Rice</span><span class="dots"></span><span class="price">HK$228</span></div>
@@ -750,7 +718,7 @@
         <span class="lang" data-l="ko">장어에 매장 소스를 발라 노릇하게 구워 올립니다.</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-05.jpg" alt="Salmon Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Salmon Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
@@ -761,7 +729,7 @@
         <span class="lang" data-l="ko">노르웨이산 연어와 연어알에 특제 소스를 더한 솥밥</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-06.jpg" alt="Cheese Dak-Galbi Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Cheese Dak-Galbi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
@@ -772,7 +740,7 @@
         <span class="lang" data-l="ko">닭다리살을 매콤한 양념에 볶아 치즈를 듬뿍 올립니다.</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-07.jpg" alt="Beef Plate & Kimchi Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Beef Plate &amp; Kimchi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
@@ -783,7 +751,7 @@
         <span class="lang" data-l="ko">얇게 썬 우삼겹에 잘 익은 김치와 콩나물을 어우른 솥밥</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-08.jpg" alt="Spicy Baby Octopus Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Spicy Baby Octopus Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
@@ -794,7 +762,7 @@
         <span class="lang" data-l="ko">쫄깃한 쭈꾸미를 진한 매운 양념에 볶아 올립니다.</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-09.jpg" alt="Spinach Steak Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Spinach Steak Hot Pot Rice</span><span class="dots"></span><span class="price">HK$168</span></div>
@@ -805,7 +773,7 @@
         <span class="lang" data-l="ko">스테이크를 신선한 시금치, 된장과 함께 볶아 담백합니다.</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-10.jpg" alt="Beef Plate Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Beef Plate Hot Pot Rice</span><span class="dots"></span><span class="price">HK$128</span></div>
@@ -816,7 +784,7 @@
         <span class="lang" data-l="ko">우삼겹을 진한 간장 양념에 구워 향을 냅니다.</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-11.jpg" alt="Yuringi Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Yuringi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$128</span></div>
@@ -827,7 +795,7 @@
         <span class="lang" data-l="ko">바삭한 닭튀김에 파채와 레몬간장 소스를 곁들입니다.</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-12.jpg" alt="Cockle Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Cockle Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
@@ -842,7 +810,7 @@
 
         <h3 class="menu-sub"><span class="lang i" data-l="en">Feast set</span><span class="lang i" data-l="yue">套餐</span><span class="lang i" data-l="zh">套餐</span><span class="lang i" data-l="ko">한상</span><span class="badge"><span class="lang i" data-l="en">Dinner only · 17:00–22:00</span><span class="lang i" data-l="yue">晚市限定 · 17:00–22:00</span><span class="lang i" data-l="zh">晚市限定 · 17:00–22:00</span><span class="lang i" data-l="ko">저녁 한정 · 17:00–22:00</span></span><span class="cnt">2</span></h3>
         <div class="menu-list set-list">
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-13.jpg" alt="Pollock Roe Scallop Hot Pot Rice & Beef Set" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Pollock Roe Scallop Hot Pot Rice &amp; Beef Set</span><span class="dots"></span><span class="price">HK$168</span></div>
@@ -853,7 +821,7 @@
         <span class="lang" data-l="ko">명란 관자 솥밥에 구운 우삼겹을 곁들인 한상.</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-14.jpg" alt="Spicy Baby Octopus Hot Pot Rice & Beef Set" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Spicy Baby Octopus Hot Pot Rice &amp; Beef Set</span><span class="dots"></span><span class="price">HK$188</span></div>
@@ -868,7 +836,7 @@
 
         <h3 class="menu-sub"><span class="lang i" data-l="en">Side dish</span><span class="lang i" data-l="yue">配菜</span><span class="lang i" data-l="zh">配菜</span><span class="lang i" data-l="ko">사이드</span><span class="cnt">4</span></h3>
         <div class="menu-list">
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-15.jpg" alt="Crispy Deep-fried Tteokgalbi" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Crispy Deep-fried Tteokgalbi</span><span class="dots"></span><span class="price">HK$98</span></div>
@@ -879,7 +847,7 @@
         <span class="lang" data-l="ko">손으로 빚은 떡갈비를 튀겨 겉은 바삭하고 속은 촉촉합니다.</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-16.jpg" alt="Cheese Pork Cutlet" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Cheese Pork Cutlet</span><span class="dots"></span><span class="price">HK$108</span></div>
@@ -890,7 +858,7 @@
         <span class="lang" data-l="ko">돈까스에 모차렐라 치즈를 올리고 과일 소스를 곁들입니다.</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-17.jpg" alt="Homemade Fried Shrimp" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Homemade Fried Shrimp</span><span class="dots"></span><span class="price">HK$78</span></div>
@@ -901,7 +869,7 @@
         <span class="lang" data-l="ko">직접 튀긴 새우에 달콤매콤한 소스를 입혔습니다.</span></p>
           </div>
         </div>
-        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="dish">
           <img class="thumb" src="images/menu-18.jpg" alt="Yuringi" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Yuringi</span><span class="dots"></span><span class="price">HK$78</span></div>
@@ -1149,22 +1117,6 @@
   </div>
 </footer>
 
-<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-name" hidden>
-  <div class="lb-backdrop" data-lb-close></div>
-  <button class="lb-close" type="button" aria-label="Close" data-lb-close>&times;</button>
-  <figure class="lb-inner">
-    <img class="lb-img" id="lb-img" src="" alt="">
-    <figcaption class="lb-cap">
-      <div class="lb-row">
-        <h3 class="lb-name" id="lb-name"></h3>
-        <span class="lb-price" id="lb-price"></span>
-      </div>
-      <p class="lb-alt" id="lb-alt"></p>
-      <p class="lb-desc" id="lb-desc"></p>
-    </figcaption>
-  </figure>
-</div>
-
 <script>
   (function () {
     var html = document.documentElement;
@@ -1235,68 +1187,6 @@
     window.addEventListener('hashchange', function () { showView(viewFromHash(), true); });
     window.addEventListener('popstate', function () { showView(viewFromHash(), true); });
     showView(viewFromHash(), false);
-
-    /* ---------- menu photo lightbox ---------- */
-    var lb = document.getElementById('lightbox');
-    if (lb) {
-      var lbImg = document.getElementById('lb-img');
-      var lbName = document.getElementById('lb-name');
-      var lbPrice = document.getElementById('lb-price');
-      var lbAlt = document.getElementById('lb-alt');
-      var lbDesc = document.getElementById('lb-desc');
-      var lbClose = lb.querySelector('.lb-close');
-      var lbReturn = null;
-      function openLb(card) {
-        var img = card.querySelector('.thumb');
-        if (!img) return;
-        lbImg.setAttribute('src', img.getAttribute('src'));
-        lbImg.setAttribute('alt', img.getAttribute('alt') || '');
-        var nm = card.querySelector('.nm');
-        var pr = card.querySelector('.price');
-        var al = card.querySelector('.alt');
-        var de = card.querySelector('.desc');
-        lbName.textContent = nm ? nm.textContent : '';
-        lbPrice.textContent = pr ? pr.textContent : '';
-        lbAlt.innerHTML = al ? al.innerHTML : '';
-        lbDesc.innerHTML = de ? de.innerHTML : '';
-        lbReturn = card;
-        lb.hidden = false;
-        document.body.classList.add('lb-open');
-        lbClose.focus();
-      }
-      function closeLb() {
-        lb.hidden = true;
-        document.body.classList.remove('lb-open');
-        lbImg.removeAttribute('src');
-        if (lbReturn && lbReturn.focus) lbReturn.focus();
-      }
-      document.addEventListener('click', function (e) {
-        var card = e.target.closest ? e.target.closest('.dish') : null;
-        if (card) {
-          var v = card.closest('.view');
-          if (v && !v.classList.contains('is-active')) return;
-          openLb(card);
-          return;
-        }
-        if (lb.hidden) return;
-        if (e.target === lb || (e.target.closest && e.target.closest('[data-lb-close]'))) closeLb();
-      });
-      document.addEventListener('keydown', function (e) {
-        if (!lb.hidden) {
-          if (e.key === 'Escape') { e.preventDefault(); closeLb(); }
-          else if (e.key === 'Tab') {
-            var items = [lbClose];
-            var i = items.indexOf(document.activeElement);
-            e.preventDefault();
-            items[(i + 1) % items.length].focus();
-          }
-        } else if ((e.key === 'Enter' || e.key === ' ') && document.activeElement &&
-                   document.activeElement.classList && document.activeElement.classList.contains('dish')) {
-          e.preventDefault();
-          openLb(document.activeElement);
-        }
-      });
-    }
   })();
 </script>
 

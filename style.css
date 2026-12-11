@@ -12,7 +12,7 @@
     --line-soft:rgba(28,23,19,.08);
     --line-dark:rgba(245,237,224,.16);
     --max:1120px;
-    --serif:"Playfair Display","Noto Serif KR","Noto Serif TC","Noto Serif SC",Georgia,"Apple SD Gothic Neo",serif;
+    --serif:"Playfair Display","Song Myung","Noto Serif KR","Noto Serif TC","Noto Serif SC",Georgia,"Apple SD Gothic Neo",serif;
     --read-serif:"Cormorant Garamond","Noto Serif KR","Noto Serif TC",Georgia,serif;
     --sans:"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang HK","Microsoft JhengHei","Apple SD Gothic Neo",sans-serif;
   }
@@ -27,6 +27,11 @@
   a{color:inherit; text-decoration:none}
   a:hover{text-decoration:underline}
   h1,h2,h3,h4,.serif{font-family:var(--serif); font-weight:500; letter-spacing:.005em; line-height:1.2; margin:0}
+  /* Korean headings carry Song Myung, which comes in a single 400 weight */
+  html[data-lang="ko"] h1, html[data-lang="ko"] h2, html[data-lang="ko"] h3, html[data-lang="ko"] h4,
+  html[data-lang="ko"] .serif, html[data-lang="ko"] .nav a, html[data-lang="ko"] .menu-sub,
+  html[data-lang="ko"] .step h3, html[data-lang="ko"] .notice b, html[data-lang="ko"] .callout b,
+  html[data-lang="ko"] details summary, html[data-lang="ko"] .hero-links a{font-weight:400}
 
   /* ---------- language switching (4 languages) ---------- */
   .lang{display:none}
@@ -131,6 +136,8 @@
     border-bottom:1px solid rgba(245,237,224,.28); padding-bottom:4px}
   .hero-links a:hover{color:#FFFDF7; border-bottom-color:rgba(245,237,224,.72); text-decoration:none}
   .hero-links .ar{font-family:var(--sans); font-size:11px; letter-spacing:.04em; opacity:.62}
+  .hero-links .ig-link{gap:8px}
+  .ig-ico{flex:0 0 auto; opacity:.85; transform:translateY(1px)}
 
   /* key facts, set into the foot of the hero */
   .facts{display:grid; grid-template-columns:repeat(4,1fr); gap:0 24px; margin:46px 0 0;
@@ -213,6 +220,10 @@
     letter-spacing:.02em; color:var(--ink); white-space:nowrap; font-variant-numeric:tabular-nums}
   .dish .alt{font-size:12.5px; color:var(--muted); margin:2px 0 0; letter-spacing:.01em}
   .dish .desc{font-size:13.5px; color:#5A5045; margin:5px 0 0; line-height:1.66}
+  /* signature dishes: a small brass label that wraps with the name */
+  .dish .sig{display:inline-block; vertical-align:2px; margin-left:9px; padding:2px 7px 3px;
+    font-family:var(--sans); font-size:9px; font-weight:500; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--brass); border:1px solid rgba(162,131,79,.42); white-space:nowrap; line-height:1.1}
 
   /* ---------- rules behind the paper doors ---------- */
   .rules-band{background:var(--walnut); color:rgba(240,231,216,.72);
@@ -244,6 +255,17 @@
   .step h3{font-family:var(--serif); font-size:19px; font-weight:500; margin:0 0 8px; color:var(--ink)}
   .step p{margin:0; font-size:14.5px; color:var(--muted); line-height:1.72}
   @media(max-width:859px){ .step{padding:20px 0 0; margin-bottom:28px} .step:last-child{margin-bottom:0} }
+
+  /* ---------- how-to-eat clip (About) ---------- */
+  .how-video-sec{padding-top:0}
+  .hv{margin:0 auto; max-width:940px}
+  .hv-video{display:block; width:100%; aspect-ratio:16 / 9; height:auto; background:#14100D; object-fit:cover}
+  .hv-foot{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:10px 22px;
+    border-top:1px solid var(--line); margin-top:16px; padding-top:12px}
+  .hv-cap{font-size:12px; letter-spacing:.02em; color:var(--muted); margin:0}
+  .hv-link{display:inline-flex; align-items:center; gap:7px; font-family:var(--sans); font-size:11px;
+    letter-spacing:.1em; text-transform:uppercase; color:var(--ink); border-bottom:1px solid rgba(28,23,19,.3); padding-bottom:3px}
+  .hv-link:hover{text-decoration:none; border-bottom-color:var(--ink)}
 
   /* ---------- visit ---------- */
   .visit{display:grid; grid-template-columns:1fr; gap:clamp(32px,5vw,64px)}
@@ -337,6 +359,9 @@
   .rev-btn{display:inline-flex; align-items:center; gap:6px; font-size:11px; letter-spacing:.11em;
     text-transform:uppercase; color:var(--ink); border-bottom:1px solid rgba(28,23,19,.32); padding-bottom:3px}
   .rev-btn:hover{text-decoration:none; border-bottom-color:var(--ink)}
+  .rev-actions{display:flex; flex-direction:column; align-items:flex-end; gap:10px}
+  .rev-btn.ig{gap:7px}
+  .rev-btn.ig .ig-ico{opacity:.8}
   .rev-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px}
   .rev{margin:0; display:flex; flex-direction:column; padding:26px 24px 20px;
     background:linear-gradient(180deg,#FFFDF7 0%,#FBF6EC 100%); border:1px solid rgba(28,23,19,.10)}
@@ -361,6 +386,7 @@
     html[data-lang="en"] .nav a{font-size:13.5px; letter-spacing:.11em}
     .rev-top{grid-template-columns:1fr}
     .rev-score{align-items:flex-start; text-align:left}
+    .rev-actions{align-items:flex-start}
     .rev-grid{grid-template-columns:1fr 1fr}
   }
   @media(max-width:640px){

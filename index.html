@@ -40,7 +40,8 @@
     --line-soft:rgba(28,23,19,.08);
     --line-dark:rgba(245,237,224,.16);
     --max:1120px;
-    --serif:"Playfair Display","Song Myung","Noto Serif KR","Noto Serif TC","Noto Serif SC",Georgia,"Apple SD Gothic Neo",serif;
+    --serif:"Playfair Display","Noto Serif KR","Noto Serif TC","Noto Serif SC",Georgia,"Apple SD Gothic Neo",serif;
+    --serif-ko:"Playfair Display","Song Myung","Noto Serif KR","Noto Serif TC","Noto Serif SC",Georgia,"Apple SD Gothic Neo",serif;
     --read-serif:"Cormorant Garamond","Noto Serif KR","Noto Serif TC",Georgia,serif;
     --sans:"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang HK","Microsoft JhengHei","Apple SD Gothic Neo",sans-serif;
   }
@@ -55,11 +56,13 @@
   a{color:inherit; text-decoration:none}
   a:hover{text-decoration:underline}
   h1,h2,h3,h4,.serif{font-family:var(--serif); font-weight:500; letter-spacing:.005em; line-height:1.2; margin:0}
-  /* Korean headings carry Song Myung, which comes in a single 400 weight */
+  /* Korean headings and navigation carry Song Myung (single 400 weight); Chinese keeps Noto Serif TC/SC */
   html[data-lang="ko"] h1, html[data-lang="ko"] h2, html[data-lang="ko"] h3, html[data-lang="ko"] h4,
   html[data-lang="ko"] .serif, html[data-lang="ko"] .nav a, html[data-lang="ko"] .menu-sub,
   html[data-lang="ko"] .step h3, html[data-lang="ko"] .notice b, html[data-lang="ko"] .callout b,
-  html[data-lang="ko"] details summary, html[data-lang="ko"] .hero-links a{font-weight:400}
+  html[data-lang="ko"] details summary, html[data-lang="ko"] .hero-links a,
+  html[data-lang="ko"] .dish .nm, html[data-lang="ko"] .rev-score .score,
+  html[data-lang="ko"] .hv-link{font-family:var(--serif-ko); font-weight:400}
 
   /* ---------- language switching (4 languages) ---------- */
   .lang{display:none}

@@ -5,13 +5,15 @@ G/F, 10 Pottinger Street, Central, Hong Kong (BMJ SOLSOT LIMITED).
 
 Live: https://kortig123r-collab.github.io/solsot-central/
 
-- `index.html` — the whole site (no external fonts, images or scripts)
-- `robots.txt` — allows search and AI answer-engine crawlers, points to the sitemap
-- `sitemap.xml`
+- `index.html` — the site (menu of 18 dishes, four languages)
+- `img/` — photos and the official Sol-Sot wordmark
+- `images/` — one photo per dish
+- `robots.txt`, `sitemap.xml`
 
-Languages: English / 繁體中文 / 한국어 (switched in the page, stored on the device).
+Languages: English / 廣東話 / 简体中文 / 한국어 (switched in the page, remembered on the device).
 Structured data: `Restaurant` + `FAQPage` (schema.org), readable without JavaScript.
 
-Opening hours: daily 11:00–15:00 (last order 14:20) and 17:00–22:00 (last order 21:20).
-Walk-in only, dine-in only, no reservations, no takeaway, no Octopus.
-Every pot HK$158.
+Hours: daily 11:00–15:00 (last order 14:20) and 17:00–22:00 (last order 21:20).
+Walk-in, in order of arrival. Dine-in only. One menu item per guest.
+Feast sets are dinner only (17:00–22:00). Dining time about 70 minutes.
+Payment: cash, Visa, Mastercard, UnionPay, Alipay, WeChat Pay, Apple Pay, Google Pay.

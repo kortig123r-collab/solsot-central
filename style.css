@@ -288,7 +288,7 @@
   @media(max-width:640px){
     body{font-size:15.5px}
     .wrap{padding:0 20px}
-    .bar{height:auto; padding:10px 0 0}
+    .bar{height:auto; padding-top:12px}
     .brand .sub{display:none}
     .langs{gap:14px}
     .langs button{font-size:12px}
@@ -347,7 +347,7 @@
 
   /* ---------- narrower screens: brand + languages on top, tabs in a row below ---------- */
   @media(max-width:1080px){
-    .bar{display:flex; flex-wrap:wrap; height:auto; gap:0; padding:12px 0 0}
+    .bar{display:flex; flex-wrap:wrap; height:auto; gap:0; padding-top:12px}
     .brand{order:1}
     .langs{order:2; margin-left:auto}
     .nav{order:3; flex:0 0 100%; justify-content:space-between; gap:14px;
@@ -359,7 +359,7 @@
     .rev-grid{grid-template-columns:1fr 1fr}
   }
   @media(max-width:640px){
-    .bar{padding:10px 0 0}
+    .bar{padding-top:10px}
     .brand img.mark{height:25px}
     .langs{gap:14px}
     .langs button{font-size:12px}

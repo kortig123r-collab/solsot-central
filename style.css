@@ -41,6 +41,8 @@
   .zh-s{display:none}
   html[data-lang="zh"] .zh-t{display:none}
   html[data-lang="zh"] .zh-s{display:inline}
+  /* Korean breaks at spaces, not inside a word */
+  html[data-lang="ko"] .lang[data-l="ko"]{word-break:keep-all; overflow-wrap:anywhere}
 
   /* ---------- header ---------- */
   header{

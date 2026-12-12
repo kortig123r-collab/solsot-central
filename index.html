@@ -3,6 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) · GA4 "Sol-Sot Central Website" · G-20X89XK6VB -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-20X89XK6VB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-20X89XK6VB');
+</script>
+<script>
+/* GA4 visitor-action events: maps, Instagram, review sites, language switch, sections */
+(function () {
+  function up(el, sel) {
+    while (el && el.nodeType === 1) {
+      if (el.matches && el.matches(sel)) return el;
+      el = el.parentNode;
+    }
+    return null;
+  }
+  function send(name, params) {
+    if (typeof gtag !== 'function') return;
+    try { gtag('event', name, params); } catch (e) {}
+  }
+  function label(a) {
+    var lang = document.documentElement.getAttribute('data-lang');
+    var act = a.querySelector('.lang[data-l="' + lang + '"]');
+    var t = act ? act.textContent : (a.getAttribute('aria-label') || a.textContent || '');
+    return t.replace(/\s+/g, ' ').trim().slice(0, 100);
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target;
+    if (!el || el.nodeType !== 1) return;
+    var langBtn = up(el, '.langs button[data-set]');
+    if (langBtn) { send('language_switch', { language: langBtn.getAttribute('data-set') }); return; }
+    var nav = up(el, '[data-view]');
+    if (nav) send('section_view', { section: nav.getAttribute('data-view') });
+    var a = up(el, 'a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    if (/\/\/[^\/]*google\.[a-z.]+\/maps/.test(href)) send('maps_click', { map_service: 'google_maps', link_url: href, link_text: label(a) });
+    else if (/\/\/maps\.apple\.com/.test(href)) send('maps_click', { map_service: 'apple_maps', link_url: href, link_text: label(a) });
+    else if (/\/\/[^\/]*instagram\.com/.test(href)) send('instagram_click', { link_url: href, link_text: label(a) });
+    else if (/\/\/[^\/]*(tripadvisor\.|openrice\.)/.test(href)) send('review_site_click', { link_url: href, link_text: label(a) });
+  }, true);
+})();
+</script>
 <title>Sol-Sot Central (솔솥) · Korean pot rice, Central, Hong Kong</title>
 <meta name="description" content="Sol-Sot (솔솥) Central: Korean cast-iron pot rice on Pottinger Street, Central, Hong Kong. Open daily 11:00–15:00 and 17:00–22:00. Walk-in only, dine-in only, one menu item per person.">
 <link rel="canonical" href="https://kortig123r-collab.github.io/solsot-central/">
@@ -1165,6 +1210,7 @@
       </div>
     </div>
     <p class="fine"><span class="lang i" data-l="en">Walk-in only · Dine-in only · No reservations</span><span class="lang i" data-l="yue">只接受現場候位 · 只設堂食 · 不設訂位</span><span class="lang i" data-l="zh">只接受现场候位 · 仅提供堂食 · 不设预订</span><span class="lang i" data-l="ko">워크인 전용 · 매장 식사만 · 예약 없음</span></p>
+    <p class="fine" style="border-top:0; margin:8px 0 0; padding-top:0"><span class="lang i" data-l="en">This site uses Google Analytics cookies to count visits.</span><span class="lang i" data-l="yue">本站使用 Google Analytics cookie 統計瀏覽人次。</span><span class="lang i" data-l="zh">本站使用 Google Analytics cookie 统计浏览量。</span><span class="lang i" data-l="ko">이 사이트는 방문 통계를 위해 Google Analytics를 사용합니다.</span></p>
   </div>
 </footer>
 

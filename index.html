@@ -21,8 +21,13 @@
     }
     return null;
   }
+  var last = { key: '', t: 0 };
   function send(name, params) {
     if (typeof gtag !== 'function') return;
+    var key = name + '|' + JSON.stringify(params || {});
+    var now = new Date().getTime();
+    if (key === last.key && now - last.t < 500) return;
+    last.key = key; last.t = now;
     try { gtag('event', name, params); } catch (e) {}
   }
   function label(a) {

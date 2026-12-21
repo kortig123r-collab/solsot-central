@@ -302,9 +302,63 @@
   .dish .alt{font-size:12.5px; color:var(--muted); margin:2px 0 0; letter-spacing:.01em}
   .dish .desc{font-size:13.5px; color:#5A5045; margin:5px 0 0; line-height:1.66}
   /* signature dishes: a small brass label that wraps with the name */
-  .dish .sig{display:inline-block; vertical-align:2px; margin-left:9px; padding:2px 7px 3px;
+  .dish .sig, .lb-name .sig{display:inline-block; vertical-align:2px; margin-left:9px; padding:2px 7px 3px;
     font-family:var(--sans); font-size:9px; font-weight:500; letter-spacing:.14em; text-transform:uppercase;
     color:var(--brass); border:1px solid rgba(162,131,79,.42); white-space:nowrap; line-height:1.1}
+  /* spicy dishes: the red chili icon from the printed menu */
+  .dish .hot, .lb-name .hot{display:inline-flex; align-items:center; vertical-align:-2px; margin-left:7px; color:#C0392B}
+  .dish .hot svg, .lb-name .hot svg{display:block; width:14px; height:14px}
+  .hot-legend{display:flex; align-items:center; gap:7px; margin-top:4px}
+  .hot-legend .hot{display:inline-flex; margin:0; color:#C0392B}
+  .hot-legend svg{display:block; width:14px; height:14px}
+  .menu-notes{margin-top:26px}
+  .menu-notes + .menu-notes{margin-top:6px}
+  .sr{position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden;
+    clip:rect(0 0 0 0); white-space:nowrap; border:0}
+  /* the card opens the high-res photo in the lightbox */
+  .dish{cursor:pointer}
+  .dish .thumb{transition:transform .35s ease, filter .35s ease}
+  .dish:hover .thumb{transform:scale(1.05); filter:brightness(1.04)}
+  .dish:hover .nm{color:#000}
+  .dish:focus-visible{outline:2px solid var(--brass); outline-offset:3px}
+
+  /* ---------- menu photo lightbox ---------- */
+  .lb{position:fixed; inset:0; z-index:90; display:flex; align-items:center; justify-content:center;
+    padding:clamp(12px,3vw,48px)}
+  .lb[hidden]{display:none}
+  .lb-backdrop{position:absolute; inset:0; background:rgba(13,9,7,.88);
+    -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px)}
+  .lb-inner{position:relative; margin:0; background:var(--paper); width:min(920px,100%); max-height:100%;
+    display:flex; flex-direction:column; overflow:auto; box-shadow:0 30px 80px rgba(0,0,0,.45)}
+  .lb-media{position:relative; background:#F6F1E1; display:flex; align-items:center; justify-content:center}
+  .lb-img{display:block; width:auto; height:auto; max-width:100%; max-height:min(66vh,640px);
+    object-fit:contain; background:#F6F1E1}
+  .lb-count{position:absolute; right:14px; bottom:12px; font-size:11px; letter-spacing:.12em; color:var(--muted);
+    background:rgba(250,247,240,.86); padding:3px 10px; font-variant-numeric:tabular-nums}
+  .lb-cap{padding:clamp(15px,2vw,22px) clamp(20px,2.6vw,30px) clamp(17px,2.2vw,24px);
+    border-top:1px solid var(--line-soft)}
+  .lb-row{display:flex; align-items:baseline; gap:16px}
+  .lb-name{margin:0; font-family:var(--serif); font-size:clamp(19px,2vw,24px); font-weight:500;
+    line-height:1.3; color:var(--ink)}
+  html[data-lang="ko"] .lb-name{font-family:var(--serif-ko); font-weight:400}
+  .lb-price{margin-left:auto; font-family:var(--sans); font-size:15px; font-weight:500; color:var(--ink);
+    white-space:nowrap; font-variant-numeric:tabular-nums}
+  .lb-alt{margin:6px 0 0; font-size:12.5px; letter-spacing:.01em; color:var(--muted)}
+  .lb-desc{margin:12px 0 0; font-size:14.5px; line-height:1.7; color:#5A5045}
+  .lb-close{position:absolute; top:clamp(10px,1.6vw,16px); right:clamp(10px,1.6vw,16px); z-index:4;
+    width:42px; height:42px; border:0; border-radius:50%; cursor:pointer;
+    background:rgba(20,16,13,.55); color:#FCF7ED; font-size:24px; line-height:1;
+    display:flex; align-items:center; justify-content:center; font-family:var(--sans)}
+  .lb-close:hover{background:rgba(20,16,13,.82)}
+  .lb-nav{position:absolute; top:50%; transform:translateY(-50%); z-index:4; width:44px; height:44px;
+    border:0; border-radius:50%; cursor:pointer; background:rgba(20,16,13,.5); color:#FCF7ED;
+    font-size:27px; line-height:1; display:flex; align-items:center; justify-content:center;
+    font-family:var(--sans); transition:background .2s}
+  .lb-nav:hover{background:rgba(20,16,13,.82)}
+  .lb-prev{left:10px}
+  .lb-next{right:10px}
+  .lb-close:focus-visible, .lb-nav:focus-visible{outline:2px solid var(--brass); outline-offset:2px}
+  body.lb-open{overflow:hidden}
 
   /* ---------- rules behind the paper doors ---------- */
   .rules-band{background:var(--walnut); color:rgba(240,231,216,.72);
@@ -417,8 +471,18 @@
     .dish{gap:13px; padding:16px 0}
     .dish .thumb{width:52px; height:52px; flex:0 0 52px}
     .dish .nm{font-size:16px}
+    .lb{padding:10px}
+    .lb-img{max-height:54vh}
+    .lb-cap{padding:14px 16px 16px}
+    .lb-name{font-size:18px}
+    .lb-desc{font-size:13.5px}
+    .lb-nav{width:38px; height:38px; font-size:22px}
+    .lb-prev{left:6px}
+    .lb-next{right:6px}
+    .lb-close{width:38px; height:38px; font-size:21px}
     .sec{padding:56px 0}
   }
+  @media(max-height:520px){ .lb-img{max-height:48vh} }
 
   /* ---------- sticky header: section navigation ---------- */
 
@@ -772,215 +836,216 @@
 
         <h3 class="menu-sub"><span class="lang i" data-l="en">Main</span><span class="lang i" data-l="yue">主菜</span><span class="lang i" data-l="zh">主菜</span><span class="lang i" data-l="ko">메인</span><span class="cnt">12</span></h3>
         <div class="menu-list">
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-01.jpg">
           <img class="thumb" src="images/menu-01.jpg" alt="Steak Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Steak Hot Pot Rice<span class="sig"><span class="lang i" data-l="en">Signature</span><span class="lang i" data-l="yue">招牌</span><span class="lang i" data-l="zh">招牌</span><span class="lang i" data-l="ko">대표</span></span></span><span class="dots"></span><span class="price">HK$158</span></div>
             <p class="alt"><span class="ko-t">스테이크 솥밥</span> · <span class="zh-t">牛扒煲仔飯</span><span class="zh-s">牛扒煲仔饭</span></p>
-            <p class="desc"><span class="lang" data-l="en">Our signature: premium beef cutlet cooked to order, finished with a seasoned egg yolk.</span>
-        <span class="lang" data-l="yue">招牌菜。靚牛扒即叫即煎，面頭加一隻醬油蛋黃。</span>
-        <span class="lang" data-l="zh">招牌菜。精选牛扒现点现煎，上面加一颗酱油蛋黄。</span>
-        <span class="lang" data-l="ko">부드러운 소고기를 주문 즉시 구워 간장 노른자와 함께 올린 시그니처 솥밥</span></p>
+            <p class="desc"><span class="lang" data-l="en">Our signature stone pot rice, crafted with premium beef for a rich, melt-in-your-mouth experience.</span>
+        <span class="lang" data-l="yue">選用優質牛肉，肉香濃郁，精心烹調成入口即化嘅招牌煲仔飯。</span>
+        <span class="lang" data-l="zh">选用优质牛肉，肉香浓郁，精心烹制成入口即化的招牌煲仔饭。</span>
+        <span class="lang" data-l="ko">엄선한 소고기의 진한 육향을 살려 부드럽게 완성한 시그니처 솥밥.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-02.jpg">
           <img class="thumb" src="images/menu-02.jpg" alt="Sea Bream & Scallop Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Sea Bream &amp; Scallop Hot Pot Rice<span class="sig"><span class="lang i" data-l="en">Signature</span><span class="lang i" data-l="yue">招牌</span><span class="lang i" data-l="zh">招牌</span><span class="lang i" data-l="ko">대표</span></span></span><span class="dots"></span><span class="price">HK$158</span></div>
             <p class="alt"><span class="ko-t">도미 관자 솥밥</span> · <span class="zh-t">鯛魚帶子煲仔飯</span><span class="zh-s">鲷鱼带子煲仔饭</span></p>
-            <p class="desc"><span class="lang" data-l="en">Fresh sea bream and plump scallops — savoury, light, a little of the sea.</span>
-        <span class="lang" data-l="yue">鮮鯛魚同厚身帶子，鮮甜清爽，帶少少海水味。</span>
-        <span class="lang" data-l="zh">鲜鲷鱼和厚身带子，鲜甜清爽，带一点海水味。</span>
-        <span class="lang" data-l="ko">도미와 통통한 관자를 올려 담백하고 감칠맛이 나는 솥밥.</span></p>
+            <p class="desc"><span class="lang" data-l="en">A savory and light stone pot rice topped with fresh sea bream and premium scallops, infused with a subtle ocean breeze.</span>
+        <span class="lang" data-l="yue">新鮮真鯛配高級帶子，帶出淡淡海洋風味，鮮美清香嘅煲仔飯。</span>
+        <span class="lang" data-l="zh">新鲜真鲷搭配高级带子，带来淡淡海洋风味，鲜美清香的煲仔饭。</span>
+        <span class="lang" data-l="ko">신선한 도미와 고급 관자를 올려 은은한 바다 향이 감도는 담백한 솥밥.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-03.jpg">
           <img class="thumb" src="images/menu-03.jpg" alt="Abalone Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Abalone Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
             <p class="alt"><span class="ko-t">전복 솥밥</span> · <span class="zh-t">鮑魚煲仔飯</span><span class="zh-s">鲍鱼煲仔饭</span></p>
-            <p class="desc"><span class="lang" data-l="en">Tender abalone with a sauce made from abalone viscera.</span>
-        <span class="lang" data-l="yue">腍滑鮑魚，配用鮑魚內臟熬成嘅醬汁。</span>
-        <span class="lang" data-l="zh">软嫩鲍鱼，配用鲍鱼内脏熬成的酱汁。</span>
-        <span class="lang" data-l="ko">부드러운 전복에 전복 내장으로 만든 소스를 곁들입니다.</span></p>
+            <p class="desc"><span class="lang" data-l="en">A flavorful stone pot rice featuring tender abalone, complemented by a rich sauce made from abalone viscera for an authentic taste.</span>
+        <span class="lang" data-l="yue">鮮嫩鮑魚肉同米飯一齊煮，配以鮑魚內臟製成嘅濃郁醬汁，原汁原味。</span>
+        <span class="lang" data-l="zh">鲜嫩鲍鱼肉与米饭同煮，内脏制成浓郁酱汁，呈现鲍鱼原汁原味的煲仔饭。</span>
+        <span class="lang" data-l="ko">부드러운 전복 살과 전복 내장으로 만든 진한 소스로 전복 본연의 맛을 살린 솥밥.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-04.jpg">
           <img class="thumb" src="images/menu-04.jpg" alt="Freshwater Eel Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Freshwater Eel Hot Pot Rice</span><span class="dots"></span><span class="price">HK$228</span></div>
             <p class="alt"><span class="ko-t">민물 장어 솥밥</span> · <span class="zh-t">淡水鰻魚煲仔飯</span><span class="zh-s">淡水鳗鱼煲仔饭</span></p>
-            <p class="desc"><span class="lang" data-l="en">Eel glazed in our signature sauce and grilled until caramelised.</span>
-        <span class="lang" data-l="yue">鰻魚搽上自家醬汁燒到焦香。</span>
-        <span class="lang" data-l="zh">鳗鱼刷上自家酱汁烤至焦香。</span>
-        <span class="lang" data-l="ko">장어에 매장 소스를 발라 노릇하게 구워 올립니다.</span></p>
+            <p class="desc"><span class="lang" data-l="en">A nutritious stone pot rice featuring hand-sourced freshwater eel, grilled and steamed to perfection for a deep, rich taste.</span>
+        <span class="lang" data-l="yue">精心挑選淡水鰻魚，烤蒸再烤，味道濃郁，營養豐富嘅煲仔飯。</span>
+        <span class="lang" data-l="zh">精心挑选淡水鳗鱼，烤蒸再烤，味道浓郁，营养丰富的煲仔饭。</span>
+        <span class="lang" data-l="ko">엄선한 민물 장어를 구웠다 쪄냈다 다시 구워 깊고 진한 맛을 담은 영양 가득 솥밥.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-05.jpg">
           <img class="thumb" src="images/menu-05.jpg" alt="Salmon Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Salmon Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
             <p class="alt"><span class="ko-t">연어 솥밥</span> · <span class="zh-t">三文魚煲仔飯</span><span class="zh-s">三文鱼煲仔饭</span></p>
-            <p class="desc"><span class="lang" data-l="en">Norwegian salmon and ikura with a special sauce.</span>
-        <span class="lang" data-l="yue">挪威三文魚加三文魚子，配特製醬汁。</span>
-        <span class="lang" data-l="zh">挪威三文鱼加三文鱼籽，配特制酱汁。</span>
-        <span class="lang" data-l="ko">노르웨이산 연어와 연어알에 특제 소스를 더한 솥밥</span></p>
+            <p class="desc"><span class="lang" data-l="en">A light and savory stone pot rice featuring fresh salmon paired with a special sauce for a rich flavor.</span>
+        <span class="lang" data-l="yue">新鮮三文魚配特製醬汁，帶嚟鮮香滋味嘅煲仔飯享受。</span>
+        <span class="lang" data-l="zh">新鲜三文鱼配上特制酱汁，带来鲜香滋味的煲仔饭享受。</span>
+        <span class="lang" data-l="ko">신선한 연어에 특제 소스를 더해 담백하고 감칠맛 나는 솥밥.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-06.jpg">
           <img class="thumb" src="images/menu-06.jpg" alt="Cheese Dak-Galbi Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
-            <div class="row"><span class="nm">Cheese Dak-Galbi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
+            <div class="row"><span class="nm">Cheese Dak-Galbi Hot Pot Rice<span class="hot"><svg class="chili-ico" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="#C0392B" d="M13.6 6.3C17.4 4.6 21.6 6.8 21.2 10.6C20.7 15.6 12.4 21.4 4.6 21.6C3.2 21.6 2.6 20.4 3.4 19.4C6.7 15.4 8.6 11.2 10.2 8.6C11.1 7.4 12.2 6.8 13.6 6.3Z"/><path fill="#5C8A3A" d="M14.5 6C14.8 4.4 15.8 3.1 17.2 2.2C18 1.7 19 2.3 18.6 3.2C17.9 4.5 17.5 5.7 17.4 7C16.4 6.4 15.4 6.1 14.5 6Z"/></svg><span class="sr"><span class="lang i" data-l="en">Spicy</span><span class="lang i" data-l="yue">辣</span><span class="lang i" data-l="zh">辣</span><span class="lang i" data-l="ko">매운맛</span></span></span></span><span class="dots"></span><span class="price">HK$138</span></div>
             <p class="alt"><span class="ko-t">치즈 닭갈비 솥밥</span> · <span class="zh-t">芝士辣雞煲仔飯</span><span class="zh-s">芝士辣鸡煲仔饭</span></p>
-            <p class="desc"><span class="lang" data-l="en">Chicken thigh in a spicy, savoury sauce under melted cheese.</span>
-        <span class="lang" data-l="yue">雞髀肉用辣醬炒香，面頭鋪溶芝士。</span>
-        <span class="lang" data-l="zh">鸡腿肉用辣酱炒香，上面铺融化芝士。</span>
-        <span class="lang" data-l="ko">닭다리살을 매콤한 양념에 볶아 치즈를 듬뿍 올립니다.</span></p>
+            <p class="desc"><span class="lang" data-l="en">Tender chicken thigh coated in a sweet and spicy sauce, finished with a generous layer of melted cheese.</span>
+        <span class="lang" data-l="yue">嫩滑雞腿肉配香辣甜醬，再鋪上濃郁芝士，惹味滿足。</span>
+        <span class="lang" data-l="zh">嫩滑鸡腿肉配香辣甜酱，再铺上浓郁芝士，惹味满足。</span>
+        <span class="lang" data-l="ko">부드러운 닭다리살을 달콤 매콤한 양념에 볶아 진한 치즈를 듬뿍 올렸습니다.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-07.jpg">
           <img class="thumb" src="images/menu-07.jpg" alt="Beef Plate & Kimchi Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
-            <div class="row"><span class="nm">Beef Plate &amp; Kimchi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
+            <div class="row"><span class="nm">Beef Plate &amp; Kimchi Hot Pot Rice<span class="hot"><svg class="chili-ico" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="#C0392B" d="M13.6 6.3C17.4 4.6 21.6 6.8 21.2 10.6C20.7 15.6 12.4 21.4 4.6 21.6C3.2 21.6 2.6 20.4 3.4 19.4C6.7 15.4 8.6 11.2 10.2 8.6C11.1 7.4 12.2 6.8 13.6 6.3Z"/><path fill="#5C8A3A" d="M14.5 6C14.8 4.4 15.8 3.1 17.2 2.2C18 1.7 19 2.3 18.6 3.2C17.9 4.5 17.5 5.7 17.4 7C16.4 6.4 15.4 6.1 14.5 6Z"/></svg><span class="sr"><span class="lang i" data-l="en">Spicy</span><span class="lang i" data-l="yue">辣</span><span class="lang i" data-l="zh">辣</span><span class="lang i" data-l="ko">매운맛</span></span></span></span><span class="dots"></span><span class="price">HK$138</span></div>
             <p class="alt"><span class="ko-t">우삼겹 김치 솥밥</span> · <span class="zh-t">牛五花泡菜煲仔飯</span><span class="zh-s">牛五花泡菜煲仔饭</span></p>
-            <p class="desc"><span class="lang" data-l="en">Thin-sliced beef plate with fermented kimchi and bean sprouts.</span>
-        <span class="lang" data-l="yue">薄切牛五花配發酵泡菜同芽菜。</span>
-        <span class="lang" data-l="zh">薄切牛五花配发酵泡菜和豆芽。</span>
-        <span class="lang" data-l="ko">얇게 썬 우삼겹에 잘 익은 김치와 콩나물을 어우른 솥밥</span></p>
+            <p class="desc"><span class="lang" data-l="en">Spicy Korean kimchi and tender beef plate come together for a bold, appetising flavour.</span>
+        <span class="lang" data-l="yue">香辣韓式泡菜配鮮嫩牛五花，酸香開胃，滋味十足。</span>
+        <span class="lang" data-l="zh">香辣韩式泡菜配鲜嫩牛五花，酸香开胃，滋味十足。</span>
+        <span class="lang" data-l="ko">매콤한 김치와 부드러운 우삼겹이 어우러져 새콤하고 입맛 돋우는 솥밥.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-08.jpg">
           <img class="thumb" src="images/menu-08.jpg" alt="Spicy Baby Octopus Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
-            <div class="row"><span class="nm">Spicy Baby Octopus Hot Pot Rice</span><span class="dots"></span><span class="price">HK$158</span></div>
+            <div class="row"><span class="nm">Spicy Baby Octopus Hot Pot Rice<span class="hot"><svg class="chili-ico" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="#C0392B" d="M13.6 6.3C17.4 4.6 21.6 6.8 21.2 10.6C20.7 15.6 12.4 21.4 4.6 21.6C3.2 21.6 2.6 20.4 3.4 19.4C6.7 15.4 8.6 11.2 10.2 8.6C11.1 7.4 12.2 6.8 13.6 6.3Z"/><path fill="#5C8A3A" d="M14.5 6C14.8 4.4 15.8 3.1 17.2 2.2C18 1.7 19 2.3 18.6 3.2C17.9 4.5 17.5 5.7 17.4 7C16.4 6.4 15.4 6.1 14.5 6Z"/></svg><span class="sr"><span class="lang i" data-l="en">Spicy</span><span class="lang i" data-l="yue">辣</span><span class="lang i" data-l="zh">辣</span><span class="lang i" data-l="ko">매운맛</span></span></span></span><span class="dots"></span><span class="price">HK$158</span></div>
             <p class="alt"><span class="ko-t">쭈꾸미 볶음 솥밥</span> · <span class="zh-t">辣炒小章魚煲仔飯</span><span class="zh-s">辣炒小章鱼煲仔饭</span></p>
-            <p class="desc"><span class="lang" data-l="en">Chewy baby octopus in a rich, spicy sauce.</span>
-        <span class="lang" data-l="yue">小章魚爽口，用濃辣醬炒香。</span>
-        <span class="lang" data-l="zh">小章鱼爽口，用浓辣酱炒香。</span>
-        <span class="lang" data-l="ko">쫄깃한 쭈꾸미를 진한 매운 양념에 볶아 올립니다.</span></p>
+            <p class="desc"><span class="lang" data-l="en">A unique creation featuring tender, chewy baby octopus stir-fried in a rich spicy sauce.</span>
+        <span class="lang" data-l="yue">鮮嫩彈牙嘅小章魚用特製香辣醬炒香，配上熱騰騰嘅煲仔飯，層次豐富，惹味十足。</span>
+        <span class="lang" data-l="zh">鲜嫩弹牙的小章鱼以特制香辣酱炒香，配上热腾腾的煲仔饭，层次丰富，滋味十足。</span>
+        <span class="lang" data-l="ko">쫄깃하고 부드러운 쭈꾸미를 특제 매운 소스에 볶아 뜨거운 솥밥 위에 올렸습니다.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-09.jpg">
           <img class="thumb" src="images/menu-09.jpg" alt="Spinach Steak Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Spinach Steak Hot Pot Rice</span><span class="dots"></span><span class="price">HK$168</span></div>
             <p class="alt"><span class="ko-t">시금치 스테이크 솥밥</span> · <span class="zh-t">菠菜牛扒煲仔飯</span><span class="zh-s">菠菜牛扒煲仔饭</span></p>
-            <p class="desc"><span class="lang" data-l="en">Steak cooked with fresh spinach and soybean paste.</span>
-        <span class="lang" data-l="yue">牛扒配新鮮菠菜同大醬，味道清爽。</span>
-        <span class="lang" data-l="zh">牛扒配新鲜菠菜和大酱，味道清爽。</span>
-        <span class="lang" data-l="ko">스테이크를 신선한 시금치, 된장과 함께 볶아 담백합니다.</span></p>
+            <p class="desc"><span class="lang" data-l="en">Our signature steak rice with fresh spinach, balancing juicy beef with a light, refreshing taste.</span>
+        <span class="lang" data-l="yue">招牌牛扒配清新菠菜，肉汁豐盈，口感清爽。</span>
+        <span class="lang" data-l="zh">招牌牛扒配上清新菠菜，肉汁丰盈，口感清爽。</span>
+        <span class="lang" data-l="ko">시그니처 스테이크에 신선한 시금치를 더해 육즙과 산뜻함이 어우러진 솥밥.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-10.jpg">
           <img class="thumb" src="images/menu-10.jpg" alt="Beef Plate Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Beef Plate Hot Pot Rice</span><span class="dots"></span><span class="price">HK$128</span></div>
             <p class="alt"><span class="ko-t">우삼겹 솥밥</span> · <span class="zh-t">牛五花煲仔飯</span><span class="zh-s">牛五花煲仔饭</span></p>
-            <p class="desc"><span class="lang" data-l="en">Beef plate grilled with a rich soy-based sauce.</span>
-        <span class="lang" data-l="yue">牛五花用濃醬油汁燒香。</span>
-        <span class="lang" data-l="zh">牛五花用浓酱油汁烤香。</span>
-        <span class="lang" data-l="ko">우삼겹을 진한 간장 양념에 구워 향을 냅니다.</span></p>
+            <p class="desc"><span class="lang" data-l="en">Thinly sliced beef plate grilled with garlic teriyaki sauce for a rich, savoury aroma.</span>
+        <span class="lang" data-l="yue">薄切牛五花配蒜香照燒醬，肉香濃郁，滋味十足。</span>
+        <span class="lang" data-l="zh">薄切牛五花配蒜香照烧酱，肉香浓郁，滋味十足。</span>
+        <span class="lang" data-l="ko">얇게 썬 우삼겹을 마늘 데리야키 소스에 구워 진한 고기 향을 살렸습니다.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-11.jpg">
           <img class="thumb" src="images/menu-11.jpg" alt="Yuringi Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
-            <div class="row"><span class="nm">Yuringi Hot Pot Rice</span><span class="dots"></span><span class="price">HK$128</span></div>
+            <div class="row"><span class="nm">Yuringi Hot Pot Rice<span class="hot"><svg class="chili-ico" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="#C0392B" d="M13.6 6.3C17.4 4.6 21.6 6.8 21.2 10.6C20.7 15.6 12.4 21.4 4.6 21.6C3.2 21.6 2.6 20.4 3.4 19.4C6.7 15.4 8.6 11.2 10.2 8.6C11.1 7.4 12.2 6.8 13.6 6.3Z"/><path fill="#5C8A3A" d="M14.5 6C14.8 4.4 15.8 3.1 17.2 2.2C18 1.7 19 2.3 18.6 3.2C17.9 4.5 17.5 5.7 17.4 7C16.4 6.4 15.4 6.1 14.5 6Z"/></svg><span class="sr"><span class="lang i" data-l="en">Spicy</span><span class="lang i" data-l="yue">辣</span><span class="lang i" data-l="zh">辣</span><span class="lang i" data-l="ko">매운맛</span></span></span></span><span class="dots"></span><span class="price">HK$128</span></div>
             <p class="alt"><span class="ko-t">유린기 솥밥</span> · <span class="zh-t">油淋雞煲仔飯</span><span class="zh-s">油淋鸡煲仔饭</span></p>
-            <p class="desc"><span class="lang" data-l="en">Crisp fried chicken, sliced leek and soy-lemon sauce.</span>
-        <span class="lang" data-l="yue">炸雞件配蔥絲同檸檬豉油汁。</span>
-        <span class="lang" data-l="zh">炸鸡块配葱丝和柠檬酱油汁。</span>
-        <span class="lang" data-l="ko">바삭한 닭튀김에 파채와 레몬간장 소스를 곁들입니다.</span></p>
+            <p class="desc"><span class="lang" data-l="en">Our popular Yuringi chicken, fried until crisp and served over warm rice for a satisfying crunch.</span>
+        <span class="lang" data-l="yue">人氣油淋雞炸至金黃香脆，鋪在熱辣辣嘅米飯上，外脆內嫩，惹味十足。</span>
+        <span class="lang" data-l="zh">人气油淋鸡炸至金黄香脆，铺在热腾腾的米饭上，外脆内嫩，惹味十足。</span>
+        <span class="lang" data-l="ko">인기 메뉴 유린기를 바삭하게 튀겨 따끈한 밥 위에 올렸습니다. 겉은 바삭, 속은 촉촉합니다.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-12.jpg">
           <img class="thumb" src="images/menu-12.jpg" alt="Cockle Hot Pot Rice" loading="lazy" width="76" height="76">
           <div class="dish-body">
-            <div class="row"><span class="nm">Cockle Hot Pot Rice</span><span class="dots"></span><span class="price">HK$138</span></div>
+            <div class="row"><span class="nm">Cockle Hot Pot Rice<span class="hot"><svg class="chili-ico" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="#C0392B" d="M13.6 6.3C17.4 4.6 21.6 6.8 21.2 10.6C20.7 15.6 12.4 21.4 4.6 21.6C3.2 21.6 2.6 20.4 3.4 19.4C6.7 15.4 8.6 11.2 10.2 8.6C11.1 7.4 12.2 6.8 13.6 6.3Z"/><path fill="#5C8A3A" d="M14.5 6C14.8 4.4 15.8 3.1 17.2 2.2C18 1.7 19 2.3 18.6 3.2C17.9 4.5 17.5 5.7 17.4 7C16.4 6.4 15.4 6.1 14.5 6Z"/></svg><span class="sr"><span class="lang i" data-l="en">Spicy</span><span class="lang i" data-l="yue">辣</span><span class="lang i" data-l="zh">辣</span><span class="lang i" data-l="ko">매운맛</span></span></span></span><span class="dots"></span><span class="price">HK$138</span></div>
             <p class="alt"><span class="ko-t">꼬막 솥밥</span> · <span class="zh-t">血蛤煲仔飯</span><span class="zh-s">血蛤煲仔饭</span></p>
-            <p class="desc"><span class="lang" data-l="en">Fresh cockles cooked in our house-made sauce.</span>
-        <span class="lang" data-l="yue">新鮮血蛤用自家醬汁煮，鮮甜。</span>
-        <span class="lang" data-l="zh">新鲜血蛤用自家酱汁煮，鲜甜。</span>
-        <span class="lang" data-l="ko">싱싱한 꼬막을 매장 소스에 조려 냅니다.</span></p>
+            <p class="desc"><span class="lang" data-l="en">Fresh cockles from Namdo tossed in our house-made sauce for a naturally sweet, savoury taste.</span>
+        <span class="lang" data-l="yue">南道直送新鮮血蛤，拌上自家製醬汁，鮮甜惹味。</span>
+        <span class="lang" data-l="zh">南道直送新鲜血蛤，拌上自家制酱汁，鲜甜惹味。</span>
+        <span class="lang" data-l="ko">남도에서 직송한 싱싱한 꼬막을 매장 특제 양념에 버무려 감칠맛을 살렸습니다.</span></p>
           </div>
         </div>
         </div>
 
         <h3 class="menu-sub"><span class="lang i" data-l="en">Feast set</span><span class="lang i" data-l="yue">套餐</span><span class="lang i" data-l="zh">套餐</span><span class="lang i" data-l="ko">한상</span><span class="badge"><span class="lang i" data-l="en">Dinner only · 17:00–22:00</span><span class="lang i" data-l="yue">晚市限定 · 17:00–22:00</span><span class="lang i" data-l="zh">晚市限定 · 17:00–22:00</span><span class="lang i" data-l="ko">저녁 한정 · 17:00–22:00</span></span><span class="cnt">2</span></h3>
         <div class="menu-list set-list">
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-13.jpg">
           <img class="thumb" src="images/menu-13.jpg" alt="Pollock Roe Scallop Hot Pot Rice & Beef Set" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Pollock Roe Scallop Hot Pot Rice &amp; Beef Set</span><span class="dots"></span><span class="price">HK$168</span></div>
-            <p class="alt"><span class="ko-t">명란 관자 솥밥 우삼겹 한상</span> · <span class="zh-t">明太子帶子煲仔飯配牛五花套餐</span><span class="zh-s">明太子带子煲仔饭配牛五花套餐</span></p>
-            <p class="desc"><span class="lang" data-l="en">The pollock roe and scallop pot, served with grilled beef plate.</span>
-        <span class="lang" data-l="yue">明太子帶子釜飯，跟燒牛五花一齊上。</span>
-        <span class="lang" data-l="zh">明太子带子釜饭，配烤牛五花一起上。</span>
-        <span class="lang" data-l="ko">명란 관자 솥밥에 구운 우삼겹을 곁들인 한상.</span></p>
+            <p class="alt"><span class="ko-t">명란관자 솥밥 우삼겹 한상</span> · <span class="zh-t">明太子帶子煲仔飯配牛五花套餐</span><span class="zh-s">明太子带子煲仔饭配牛五花套餐</span></p>
+            <p class="desc"><span class="lang" data-l="en">A set meal of pollock roe &amp; scallops hot pot rice, served with grilled beef plate.</span>
+        <span class="lang" data-l="yue">鹹香明太子配鮮甜帶子煲仔飯，另配香煎牛五花，豐盛惹味。</span>
+        <span class="lang" data-l="zh">咸香明太子配鲜甜带子煲仔饭，另配香煎牛五花，丰盛惹味。</span>
+        <span class="lang" data-l="ko">명란과 관자 솥밥에 구운 우삼겹을 곁들여 푸짐하게 즐기는 한상.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-14.jpg">
           <img class="thumb" src="images/menu-14.jpg" alt="Spicy Baby Octopus Hot Pot Rice & Beef Set" loading="lazy" width="76" height="76">
           <div class="dish-body">
-            <div class="row"><span class="nm">Spicy Baby Octopus Hot Pot Rice &amp; Beef Set</span><span class="dots"></span><span class="price">HK$188</span></div>
+            <div class="row"><span class="nm">Spicy Baby Octopus Hot Pot Rice &amp; Beef Set<span class="hot"><svg class="chili-ico" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="#C0392B" d="M13.6 6.3C17.4 4.6 21.6 6.8 21.2 10.6C20.7 15.6 12.4 21.4 4.6 21.6C3.2 21.6 2.6 20.4 3.4 19.4C6.7 15.4 8.6 11.2 10.2 8.6C11.1 7.4 12.2 6.8 13.6 6.3Z"/><path fill="#5C8A3A" d="M14.5 6C14.8 4.4 15.8 3.1 17.2 2.2C18 1.7 19 2.3 18.6 3.2C17.9 4.5 17.5 5.7 17.4 7C16.4 6.4 15.4 6.1 14.5 6Z"/></svg><span class="sr"><span class="lang i" data-l="en">Spicy</span><span class="lang i" data-l="yue">辣</span><span class="lang i" data-l="zh">辣</span><span class="lang i" data-l="ko">매운맛</span></span></span></span><span class="dots"></span><span class="price">HK$188</span></div>
             <p class="alt"><span class="ko-t">쭈꾸미 솥밥 우삼겹 한상</span> · <span class="zh-t">辣炒小章魚煲仔飯配牛五花套餐</span><span class="zh-s">辣炒小章鱼煲仔饭配牛五花套餐</span></p>
-            <p class="desc"><span class="lang" data-l="en">The spicy baby octopus pot, served with grilled beef plate.</span>
-        <span class="lang" data-l="yue">辣炒小章魚釜飯，跟燒牛五花一齊上。</span>
-        <span class="lang" data-l="zh">辣炒小章鱼釜饭，配烤牛五花一起上。</span>
-        <span class="lang" data-l="ko">쭈꾸미 솥밥에 구운 우삼겹을 곁들인 한상.</span></p>
+            <p class="desc"><span class="lang" data-l="en">A set meal of spicy baby octopus hot pot rice, served with grilled beef plate.</span>
+        <span class="lang" data-l="yue">香辣惹味八爪魚配煲仔飯，另配香煎牛五花，滋味豐盛。</span>
+        <span class="lang" data-l="zh">香辣惹味八爪鱼配煲仔饭，另配香煎牛五花，滋味丰盛。</span>
+        <span class="lang" data-l="ko">매콤한 쭈꾸미 솥밥에 구운 우삼겹을 곁들여 맛과 양을 모두 챙긴 한상.</span></p>
           </div>
         </div>
         </div>
 
         <h3 class="menu-sub"><span class="lang i" data-l="en">Side dish</span><span class="lang i" data-l="yue">配菜</span><span class="lang i" data-l="zh">配菜</span><span class="lang i" data-l="ko">사이드</span><span class="cnt">4</span></h3>
         <div class="menu-list">
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-15.jpg">
           <img class="thumb" src="images/menu-15.jpg" alt="Crispy Deep-fried Tteokgalbi" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Crispy Deep-fried Tteokgalbi</span><span class="dots"></span><span class="price">HK$98</span></div>
             <p class="alt"><span class="ko-t">떡갈비 튀김</span> · <span class="zh-t">酥炸韓式手打肉餅</span><span class="zh-s">酥炸韩式手打肉饼</span></p>
-            <p class="desc"><span class="lang" data-l="en">Hand-made Korean meat patty, crisp outside and juicy inside.</span>
-        <span class="lang" data-l="yue">手打韓式肉餅，外脆內嫩。</span>
-        <span class="lang" data-l="zh">手打韩式肉饼，外脆内嫩。</span>
-        <span class="lang" data-l="ko">손으로 빚은 떡갈비를 튀겨 겉은 바삭하고 속은 촉촉합니다.</span></p>
+            <p class="desc"><span class="lang" data-l="en">Delicious Korean minced meat patties fried to golden perfection—crispy on the outside and juicy on the inside.</span>
+        <span class="lang" data-l="yue">外脆內嫩嘅韓式手打肉餅，炸至金黃香脆，鎖住豐富肉汁，鹹甜交織，滋味十足。</span>
+        <span class="lang" data-l="zh">外脆内嫩的韩式手打肉饼，炸至金黄香脆，锁住丰富肉汁，咸甜交织，滋味十足。</span>
+        <span class="lang" data-l="ko">겉은 바삭하고 속은 촉촉한 수제 떡갈비를 노릇하게 튀겨 고기 육즙을 꽉 잡았습니다.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-16.jpg">
           <img class="thumb" src="images/menu-16.jpg" alt="Cheese Pork Cutlet" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Cheese Pork Cutlet</span><span class="dots"></span><span class="price">HK$108</span></div>
             <p class="alt"><span class="ko-t">치즈 돈까스</span> · <span class="zh-t">芝士豬扒</span><span class="zh-s">芝士猪扒</span></p>
-            <p class="desc"><span class="lang" data-l="en">Pork cutlet under mozzarella, with a sweet fruit sauce.</span>
-        <span class="lang" data-l="yue">豬扒上面鋪莫扎瑞拉芝士，跟水果甜醬。</span>
-        <span class="lang" data-l="zh">猪扒上面铺马苏里拉芝士，配水果甜酱。</span>
-        <span class="lang" data-l="ko">돈까스에 모차렐라 치즈를 올리고 과일 소스를 곁들입니다.</span></p>
+            <p class="desc"><span class="lang" data-l="en">A pork cutlet stuffed with plenty of mozzarella cheese and topped with sweet fruit sauce.</span>
+        <span class="lang" data-l="yue">香脆豬扒包住滿滿水牛芝士，配香甜水果醬，外脆內軟，芝味濃郁。</span>
+        <span class="lang" data-l="zh">香脆猪扒包裹满满马苏里拉芝士，配上香甜水果酱，外脆内软，芝味浓郁。</span>
+        <span class="lang" data-l="ko">모차렐라 치즈를 가득 넣은 돈까스에 달콤한 과일 소스를 더했습니다.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-17.jpg">
           <img class="thumb" src="images/menu-17.jpg" alt="Homemade Fried Shrimp" loading="lazy" width="76" height="76">
           <div class="dish-body">
             <div class="row"><span class="nm">Homemade Fried Shrimp</span><span class="dots"></span><span class="price">HK$78</span></div>
             <p class="alt"><span class="ko-t">직접 만든 새우튀김</span> · <span class="zh-t">自家製炸蝦</span><span class="zh-s">自家制炸虾</span></p>
-            <p class="desc"><span class="lang" data-l="en">Shrimp fried in sweet chilli sauce.</span>
-        <span class="lang" data-l="yue">自家製炸蝦，配甜辣醬。</span>
-        <span class="lang" data-l="zh">自家制炸虾，配甜辣酱。</span>
-        <span class="lang" data-l="ko">직접 튀긴 새우에 달콤매콤한 소스를 입혔습니다.</span></p>
+            <p class="desc"><span class="lang" data-l="en">Juicy shrimp encased in Solsot's crispy, savory batter for a delightful crunch in every bite.</span>
+        <span class="lang" data-l="yue">鮮嫩大蝦裹上招牌香脆炸衣，外脆內嫩，越食越滋味。</span>
+        <span class="lang" data-l="zh">鲜嫩大虾裹上招牌香脆炸衣，外脆内嫩，越吃越滋味。</span>
+        <span class="lang" data-l="ko">탱글한 새우를 솔솥만의 바삭한 튀김옷에 감싸 한입마다 경쾌한 식감을 살렸습니다.</span></p>
           </div>
         </div>
-        <div class="dish">
+        <div class="dish" role="button" tabindex="0" aria-haspopup="dialog" data-large="images/large/menu-18.jpg">
           <img class="thumb" src="images/menu-18.jpg" alt="Yuringi" loading="lazy" width="76" height="76">
           <div class="dish-body">
-            <div class="row"><span class="nm">Yuringi</span><span class="dots"></span><span class="price">HK$78</span></div>
+            <div class="row"><span class="nm">Yuringi<span class="hot"><svg class="chili-ico" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="#C0392B" d="M13.6 6.3C17.4 4.6 21.6 6.8 21.2 10.6C20.7 15.6 12.4 21.4 4.6 21.6C3.2 21.6 2.6 20.4 3.4 19.4C6.7 15.4 8.6 11.2 10.2 8.6C11.1 7.4 12.2 6.8 13.6 6.3Z"/><path fill="#5C8A3A" d="M14.5 6C14.8 4.4 15.8 3.1 17.2 2.2C18 1.7 19 2.3 18.6 3.2C17.9 4.5 17.5 5.7 17.4 7C16.4 6.4 15.4 6.1 14.5 6Z"/></svg><span class="sr"><span class="lang i" data-l="en">Spicy</span><span class="lang i" data-l="yue">辣</span><span class="lang i" data-l="zh">辣</span><span class="lang i" data-l="ko">매운맛</span></span></span></span><span class="dots"></span><span class="price">HK$78</span></div>
             <p class="alt"><span class="ko-t">유린기</span> · <span class="zh-t">油淋雞</span><span class="zh-s">油淋鸡</span></p>
-            <p class="desc"><span class="lang" data-l="en">Crisp chicken with leek and house yuringi sauce.</span>
-        <span class="lang" data-l="yue">炸雞配蔥絲同自家油淋汁。</span>
-        <span class="lang" data-l="zh">炸鸡配葱丝和自家油淋汁。</span>
-        <span class="lang" data-l="ko">닭튀김에 파채와 매장 유린기 소스를 곁들입니다.</span></p>
+            <p class="desc"><span class="lang" data-l="en">Crispy fried chicken tossed in our house-made Yuringi sauce, with Korean green chilli for an extra kick.</span>
+        <span class="lang" data-l="yue">香脆炸雞配自家製油淋醬汁，再加入青辣椒提味，惹味十足。</span>
+        <span class="lang" data-l="zh">香脆炸鸡配上自家制油淋酱汁，再加入青辣椒提味，惹味十足。</span>
+        <span class="lang" data-l="ko">바삭하게 튀긴 닭고기에 매장 유린기 소스를 버무리고 청양고추로 알싸한 맛을 더했습니다.</span></p>
           </div>
         </div>
         </div>
 
-        <p class="note" style="margin-top:26px"><span class="lang i" data-l="en">Prices in Hong Kong dollars, as of December 2026.</span><span class="lang i" data-l="yue">價錢以港幣計，2026 年 12 月生效。</span><span class="lang i" data-l="zh">价格以港币计，2026 年 12 月生效。</span><span class="lang i" data-l="ko">가격은 홍콩달러 기준, 2026년 12월 시점입니다.</span></p>
+        <p class="note menu-notes"><span class="lang i" data-l="en">Prices in Hong Kong dollars, as of December 2026.</span><span class="lang i" data-l="yue">價錢以港幣計，2026 年 12 月生效。</span><span class="lang i" data-l="zh">价格以港币计，2026 年 12 月生效。</span><span class="lang i" data-l="ko">가격은 홍콩달러 기준, 2026년 12월 시점입니다.</span></p>
+        <p class="note menu-notes hot-legend"><span class="hot"><svg class="chili-ico" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="#C0392B" d="M13.6 6.3C17.4 4.6 21.6 6.8 21.2 10.6C20.7 15.6 12.4 21.4 4.6 21.6C3.2 21.6 2.6 20.4 3.4 19.4C6.7 15.4 8.6 11.2 10.2 8.6C11.1 7.4 12.2 6.8 13.6 6.3Z"/><path fill="#5C8A3A" d="M14.5 6C14.8 4.4 15.8 3.1 17.2 2.2C18 1.7 19 2.3 18.6 3.2C17.9 4.5 17.5 5.7 17.4 7C16.4 6.4 15.4 6.1 14.5 6Z"/></svg></span><span class="lang i" data-l="en">Chili mark = spicy</span><span class="lang i" data-l="yue">辣椒圖示 = 辣</span><span class="lang i" data-l="zh">辣椒图标 = 辣</span><span class="lang i" data-l="ko">고추 표시 = 매운맛</span></p>
       </div>
     </section>
   </div>
@@ -1218,6 +1283,27 @@
   </div>
 </footer>
 
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-name" hidden>
+  <div class="lb-backdrop" data-lb-close></div>
+  <figure class="lb-inner">
+    <button class="lb-close" type="button" aria-label="Close" data-lb-close>&times;</button>
+    <button class="lb-nav lb-prev" type="button" aria-label="Previous dish"><span aria-hidden="true">&#8249;</span></button>
+    <button class="lb-nav lb-next" type="button" aria-label="Next dish"><span aria-hidden="true">&#8250;</span></button>
+    <div class="lb-media">
+      <img class="lb-img" id="lb-img" src="" alt="">
+      <span class="lb-count" id="lb-count"></span>
+    </div>
+    <figcaption class="lb-cap">
+      <div class="lb-row">
+        <h3 class="lb-name" id="lb-name"></h3>
+        <span class="lb-price" id="lb-price"></span>
+      </div>
+      <p class="lb-alt" id="lb-alt"></p>
+      <p class="lb-desc" id="lb-desc"></p>
+    </figcaption>
+  </figure>
+</div>
+
 <script>
   (function () {
     var html = document.documentElement;
@@ -1236,6 +1322,7 @@
         if (t) alts[j].setAttribute('alt', t);
       }
       try { localStorage.setItem('solsot_lang', lang); } catch (e) {}
+      if (typeof lbLabels === 'function') lbLabels(lang);
     }
     for (var i = 0; i < buttons.length; i++) {
       buttons[i].addEventListener('click', function () { set(this.dataset.set); });
@@ -1288,6 +1375,119 @@
     window.addEventListener('hashchange', function () { showView(viewFromHash(), true); });
     window.addEventListener('popstate', function () { showView(viewFromHash(), true); });
     showView(viewFromHash(), false);
+
+    /* ---------- menu photo lightbox (high-res photo, prev/next) ---------- */
+    var lb = document.getElementById('lightbox');
+    var lbClose = lb ? lb.querySelector('.lb-close') : null;
+    var lbPrev = lb ? lb.querySelector('.lb-prev') : null;
+    var lbNext = lb ? lb.querySelector('.lb-next') : null;
+    var LB_TXT = {
+      en: { close: 'Close', prev: 'Previous dish', next: 'Next dish' },
+      yue: { close: '關閉', prev: '上一道菜', next: '下一道菜' },
+      zh: { close: '关闭', prev: '上一道菜', next: '下一道菜' },
+      ko: { close: '닫기', prev: '이전 메뉴', next: '다음 메뉴' }
+    };
+    function lbLabels(lang) {
+      if (!lbClose) return;
+      var t = LB_TXT[lang] || LB_TXT.en;
+      lbClose.setAttribute('aria-label', t.close);
+      lbPrev.setAttribute('aria-label', t.prev);
+      lbNext.setAttribute('aria-label', t.next);
+    }
+    if (lb) {
+      var lbImg = document.getElementById('lb-img');
+      var lbName = document.getElementById('lb-name');
+      var lbPrice = document.getElementById('lb-price');
+      var lbAlt = document.getElementById('lb-alt');
+      var lbDesc = document.getElementById('lb-desc');
+      var lbCount = document.getElementById('lb-count');
+      var cards = [].slice.call(document.querySelectorAll('#menu .dish'));
+      var cur = -1, lbReturn = null;
+      function showLb(i) {
+        if (!cards.length) return;
+        cur = (i + cards.length) % cards.length;
+        var card = cards[cur];
+        var img = card.querySelector('.thumb');
+        var src = card.getAttribute('data-large') || (img ? img.getAttribute('src') : '');
+        lbImg.setAttribute('src', src);
+        lbImg.setAttribute('alt', img ? (img.getAttribute('alt') || '') : '');
+        var nm = card.querySelector('.nm'), pr = card.querySelector('.price'),
+            al = card.querySelector('.alt'), de = card.querySelector('.desc');
+        lbName.innerHTML = nm ? nm.innerHTML : '';
+        lbPrice.textContent = pr ? pr.textContent : '';
+        lbAlt.innerHTML = al ? al.innerHTML : '';
+        lbDesc.innerHTML = de ? de.innerHTML : '';
+        if (lbCount) lbCount.textContent = (cur < 9 ? '0' : '') + (cur + 1) + ' / ' + cards.length;
+        // warm the neighbouring photos so prev/next is instant
+        var nb = [cur - 1, cur + 1];
+        for (var k = 0; k < nb.length; k++) {
+          var c2 = cards[(nb[k] + cards.length) % cards.length];
+          var s2 = c2 && c2.getAttribute('data-large');
+          if (s2 && s2.indexOf('data:') !== 0) { var pre = new Image(); pre.src = s2; }
+        }
+      }
+      function openLb(card) {
+        var i = cards.indexOf(card);
+        if (i < 0) return;
+        lbReturn = card;
+        showLb(i);
+        lb.hidden = false;
+        document.body.classList.add('lb-open');
+        lbLabels(html.getAttribute('data-lang'));
+        lbClose.focus();
+      }
+      function closeLb() {
+        lb.hidden = true;
+        document.body.classList.remove('lb-open');
+        lbImg.removeAttribute('src');
+        cur = -1;
+        if (lbReturn && lbReturn.focus) lbReturn.focus();
+      }
+      function stepLb(d) { if (cur >= 0) showLb(cur + d); }
+      document.addEventListener('click', function (e) {
+        var card = e.target.closest ? e.target.closest('#menu .dish') : null;
+        if (card) {
+          var v = card.closest('.view');
+          if (v && !v.classList.contains('is-active')) return;
+          openLb(card);
+          return;
+        }
+        if (lb.hidden) return;
+        if (e.target.closest && e.target.closest('.lb-prev')) { stepLb(-1); return; }
+        if (e.target.closest && e.target.closest('.lb-next')) { stepLb(1); return; }
+        if (e.target === lb || (e.target.closest && e.target.closest('[data-lb-close]'))) closeLb();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (!lb.hidden) {
+          if (e.key === 'Escape') { e.preventDefault(); closeLb(); }
+          else if (e.key === 'ArrowLeft') { e.preventDefault(); stepLb(-1); }
+          else if (e.key === 'ArrowRight') { e.preventDefault(); stepLb(1); }
+          else if (e.key === 'Tab') {
+            var items = [lbClose, lbPrev, lbNext];
+            var i = items.indexOf(document.activeElement);
+            e.preventDefault();
+            items[(i + (e.shiftKey ? items.length - 1 : 1)) % items.length].focus();
+          }
+        } else if ((e.key === 'Enter' || e.key === ' ') && document.activeElement &&
+                   document.activeElement.classList && document.activeElement.classList.contains('dish')) {
+          e.preventDefault();
+          openLb(document.activeElement);
+        }
+      });
+      // swipe left/right on touch screens
+      var tX = null, tY = null;
+      lb.addEventListener('touchstart', function (e) {
+        if (e.touches.length !== 1) return;
+        tX = e.touches[0].clientX; tY = e.touches[0].clientY;
+      }, { passive: true });
+      lb.addEventListener('touchend', function (e) {
+        if (tX === null || !e.changedTouches.length) return;
+        var dx = e.changedTouches[0].clientX - tX, dy = e.changedTouches[0].clientY - tY;
+        tX = null; tY = null;
+        if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.4) stepLb(dx < 0 ? 1 : -1);
+      }, { passive: true });
+      lbLabels(html.getAttribute('data-lang'));
+    }
   })();
 </script>
 
@@ -1392,7 +1592,7 @@
               "스테이크 솥밥",
               "牛扒煲仔飯"
             ],
-            "description": "Our signature: premium beef cutlet cooked to order, finished with a seasoned egg yolk.",
+            "description": "Our signature stone pot rice, crafted with premium beef for a rich, melt-in-your-mouth experience.",
             "offers": {
               "@type": "Offer",
               "price": "158",
@@ -1406,7 +1606,7 @@
               "도미 관자 솥밥",
               "鯛魚帶子煲仔飯"
             ],
-            "description": "Fresh sea bream and plump scallops — savoury, light, a little of the sea.",
+            "description": "A savory and light stone pot rice topped with fresh sea bream and premium scallops, infused with a subtle ocean breeze.",
             "offers": {
               "@type": "Offer",
               "price": "158",
@@ -1420,7 +1620,7 @@
               "전복 솥밥",
               "鮑魚煲仔飯"
             ],
-            "description": "Tender abalone with a sauce made from abalone viscera.",
+            "description": "A flavorful stone pot rice featuring tender abalone, complemented by a rich sauce made from abalone viscera for an authentic taste.",
             "offers": {
               "@type": "Offer",
               "price": "158",
@@ -1434,7 +1634,7 @@
               "민물 장어 솥밥",
               "淡水鰻魚煲仔飯"
             ],
-            "description": "Eel glazed in our signature sauce and grilled until caramelised.",
+            "description": "A nutritious stone pot rice featuring hand-sourced freshwater eel, grilled and steamed to perfection for a deep, rich taste.",
             "offers": {
               "@type": "Offer",
               "price": "228",
@@ -1448,7 +1648,7 @@
               "연어 솥밥",
               "三文魚煲仔飯"
             ],
-            "description": "Norwegian salmon and ikura with a special sauce.",
+            "description": "A light and savory stone pot rice featuring fresh salmon paired with a special sauce for a rich flavor.",
             "offers": {
               "@type": "Offer",
               "price": "158",
@@ -1462,7 +1662,7 @@
               "치즈 닭갈비 솥밥",
               "芝士辣雞煲仔飯"
             ],
-            "description": "Chicken thigh in a spicy, savoury sauce under melted cheese.",
+            "description": "Tender chicken thigh coated in a sweet and spicy sauce, finished with a generous layer of melted cheese.",
             "offers": {
               "@type": "Offer",
               "price": "138",
@@ -1476,7 +1676,7 @@
               "우삼겹 김치 솥밥",
               "牛五花泡菜煲仔飯"
             ],
-            "description": "Thin-sliced beef plate with fermented kimchi and bean sprouts.",
+            "description": "Spicy Korean kimchi and tender beef plate come together for a bold, appetising flavour.",
             "offers": {
               "@type": "Offer",
               "price": "138",
@@ -1490,7 +1690,7 @@
               "쭈꾸미 볶음 솥밥",
               "辣炒小章魚煲仔飯"
             ],
-            "description": "Chewy baby octopus in a rich, spicy sauce.",
+            "description": "A unique creation featuring tender, chewy baby octopus stir-fried in a rich spicy sauce.",
             "offers": {
               "@type": "Offer",
               "price": "158",
@@ -1504,7 +1704,7 @@
               "시금치 스테이크 솥밥",
               "菠菜牛扒煲仔飯"
             ],
-            "description": "Steak cooked with fresh spinach and soybean paste.",
+            "description": "Our signature steak rice with fresh spinach, balancing juicy beef with a light, refreshing taste.",
             "offers": {
               "@type": "Offer",
               "price": "168",
@@ -1518,7 +1718,7 @@
               "우삼겹 솥밥",
               "牛五花煲仔飯"
             ],
-            "description": "Beef plate grilled with a rich soy-based sauce.",
+            "description": "Thinly sliced beef plate grilled with garlic teriyaki sauce for a rich, savoury aroma.",
             "offers": {
               "@type": "Offer",
               "price": "128",
@@ -1532,7 +1732,7 @@
               "유린기 솥밥",
               "油淋雞煲仔飯"
             ],
-            "description": "Crisp fried chicken, sliced leek and soy-lemon sauce.",
+            "description": "Our popular Yuringi chicken, fried until crisp and served over warm rice for a satisfying crunch.",
             "offers": {
               "@type": "Offer",
               "price": "128",
@@ -1546,7 +1746,7 @@
               "꼬막 솥밥",
               "血蛤煲仔飯"
             ],
-            "description": "Fresh cockles cooked in our house-made sauce.",
+            "description": "Fresh cockles from Namdo tossed in our house-made sauce for a naturally sweet, savoury taste.",
             "offers": {
               "@type": "Offer",
               "price": "138",
@@ -1564,10 +1764,10 @@
             "@type": "MenuItem",
             "name": "Pollock Roe Scallop Hot Pot Rice & Beef Set",
             "alternateName": [
-              "명란 관자 솥밥 우삼겹 한상",
+              "명란관자 솥밥 우삼겹 한상",
               "明太子帶子煲仔飯配牛五花套餐"
             ],
-            "description": "The pollock roe and scallop pot, served with grilled beef plate.",
+            "description": "A set meal of pollock roe &amp; scallops hot pot rice, served with grilled beef plate.",
             "offers": {
               "@type": "Offer",
               "price": "168",
@@ -1581,7 +1781,7 @@
               "쭈꾸미 솥밥 우삼겹 한상",
               "辣炒小章魚煲仔飯配牛五花套餐"
             ],
-            "description": "The spicy baby octopus pot, served with grilled beef plate.",
+            "description": "A set meal of spicy baby octopus hot pot rice, served with grilled beef plate.",
             "offers": {
               "@type": "Offer",
               "price": "188",
@@ -1601,7 +1801,7 @@
               "떡갈비 튀김",
               "酥炸韓式手打肉餅"
             ],
-            "description": "Hand-made Korean meat patty, crisp outside and juicy inside.",
+            "description": "Delicious Korean minced meat patties fried to golden perfection—crispy on the outside and juicy on the inside.",
             "offers": {
               "@type": "Offer",
               "price": "98",
@@ -1615,7 +1815,7 @@
               "치즈 돈까스",
               "芝士豬扒"
             ],
-            "description": "Pork cutlet under mozzarella, with a sweet fruit sauce.",
+            "description": "A pork cutlet stuffed with plenty of mozzarella cheese and topped with sweet fruit sauce.",
             "offers": {
               "@type": "Offer",
               "price": "108",
@@ -1629,7 +1829,7 @@
               "직접 만든 새우튀김",
               "自家製炸蝦"
             ],
-            "description": "Shrimp fried in sweet chilli sauce.",
+            "description": "Juicy shrimp encased in Solsot's crispy, savory batter for a delightful crunch in every bite.",
             "offers": {
               "@type": "Offer",
               "price": "78",
@@ -1643,7 +1843,7 @@
               "유린기",
               "油淋雞"
             ],
-            "description": "Crisp chicken with leek and house yuringi sauce.",
+            "description": "Crispy fried chicken tossed in our house-made Yuringi sauce, with Korean green chilli for an extra kick.",
             "offers": {
               "@type": "Offer",
               "price": "78",

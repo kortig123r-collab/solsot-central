@@ -2,11 +2,42 @@
 
 ## 라이브 주소
 
-**https://kortig123r-collab.github.io/solsot-central/**
+**https://solsot.hk/** (이전 `https://kortig123r-collab.github.io/solsot-central/`은 301)
 
 - GitHub 계정 `kortig123r-collab` / 공개 저장소 `solsot-central` (main 브랜치, GitHub Pages root)
 - 저장소: https://github.com/kortig123r-collab/solsot-central
-- HTTPS 강제, 커스텀 도메인 없음
+- HTTPS 강제, 커스텀 도메인 `solsot.hk`(`CNAME`)
+
+## 고화질 메뉴 사진 교체 · 라이트박스 (2026-12-21)
+
+점장님 지시(“Solsot.hk에 있는 도메인 사진들도 여기에 있는 고화질로 다 변경하고 메뉴 클릭하면 고화질로 큰 화면으로 볼 수 있게”)에 따라 2026-12-21 메뉴판 리뉴얼 PDF(`attachments/2026-12-21/261030 솔솥 메뉴판 리뉴얼_센트럴-2_261221_104743-13e3f1db7be1486d87cf37e11211469a.pdf`)의 사진으로 사이트 메뉴 사진을 전부 교체했다.
+
+- `images/menu-01.jpg`~`menu-18.jpg`(640×640): PDF에 임베디드된 18종 메뉴 컷아웃(배경 `#F6F1E1`, 그림자 포함)으로 교체. PDF에 같은 사진의 800×800 원본이 있는 8종(스테이크·도미관자·전복·장어·연어·치즈닭갈비·우삼겹·꼬막)은 한국 본사 `pot_*.webp`(800×800, `work/menu-hires/src/`)의 검은 배경을 떼어내 사용했다.
+- `images/large/menu-01.jpg`~`menu-18.jpg`(1200×1200): 라이트박스용 고해상도본. 나머지 10종(세트 2종 포함)은 PDF 컷아웃(178~394px)을 Lanczos 업스케일 + 약한 언샤프로 1200×1200 제작(제작 스크립트 `work/menu-renewal-20261221/build_menu_images.py`).
+- `assets/steak-sotbap.jpg`: 메뉴 섹션 상단 사진을 PDF 4페이지 메인 밴드 사진(917×1375)의 정사각 크롭(1200×1200)으로 교체.
+- 그 밖의 사진(히어로 `hanok-gate.jpg`, `sol-sot-hall.jpg`, `hanok-changho.jpg`, `hanok-gate-wall.jpg`, `storefront.jpg`, OG 이미지, 먹는 법 영상·포스터)은 PDF에 대응 사진이 없어 그대로 유지.
+- 18종 메뉴명·가격·순서를 PDF 4~7페이지와 대조 확인(가격 변동 없음, HK$78~228). 영문·번체중문 설명을 PDF 최신 문구로 교체하고 광둥어·간체·한국어도 같은 뜻으로 다듬었다.
+- PDF에 빨간 고추 아이콘이 붙은 7종(치즈닭갈비·우삼겹김치·쭈꾸미볶음·유린기솥밥·꼬막·쭈꾸미한상·유린기 사이드)에 고추 아이콘(`.hot`, 인라인 SVG)을 추가하고 메뉴 하단에 `고추 표시 = 매운맛` 범례를 넣었다. 대표 배지(Steak, Sea Bream & Scallop)는 기존 지시대로 유지.
+
+### 라이트박스 (`.lb` / `#lightbox`)
+
+- 메뉴 탭의 18개 메뉴 행(`.dish`, `role=button`, `data-large="images/large/menu-XX.jpg"`)을 클릭·Enter·Space로 열면 모달이 뜨고 1200px 고해상도 사진을 크게 보여준다. 메뉴명(대표/매운맛 표시 포함)·가격·한글/중문명·설명이 현재 언어로 표시된다(메뉴 행 안의 `.lang` 스팬을 복제하므로 언어 전환과 자동 연동).
+- 이전/다음 버튼(‹ ›), 키보드 ←/→, 모바일 스와이프로 18종을 순환. 우상단 닫기 버튼·배경 클릭·ESC로 닫는다. 열려 있는 동안 배경 스크롤 잠금, Tab 포커스 트랩, 닫으면 원래 메뉴 행으로 포커스 복귀.
+- 미리보기(`preview.html`, `preview-app.html`)에는 큰 사진도 data URI(720px)로 인라인되어 오프라인·미니앱에서도 라이트박스가 동작한다.
+
+## 매장 전화번호 제거 (2026-12-16)
+
+점장님 지시("모든 곳에 매장 전화번호 빼!!!", "전화 문의·예약 안 받고 문의는 인스타그램으로")에 따라 사이트에서 `+852 9436 1184`를 전부 걷어냈다. `build_site.py` 기준 3곳:
+
+| 위치 | 이전 | 이후 |
+|---|---|---|
+| JSON-LD `Restaurant` | `"telephone": "+852-9436-1184"` | 삭제(키 없음) |
+| 히어로 CTA | `tel:+85294361184` 버튼 | `Instagram DM` / `IG 私訊查詢` / `IG 私信咨询` / `인스타 DM 문의` — `@solsot.hk` DM 링크(`T["cta_dm"]`) |
+| 푸터 연락처 | `tel:` 링크 1줄 | `Instagram DM @solsot.hk` 링크 1줄 |
+
+- 빌드 스크립트의 기준 URL도 `github.io/solsot-central/` → `https://solsot.hk/`로 맞췄다(canonical·`og:url`·`og:image`·JSON-LD `@id`/`url`/`image`/`menu`). 라이브 `index.html`은 12/14에 손으로 고친 상태였고, 이번 빌드 결과가 라이브와 **바이트 단위로 동일**하다.
+- 라이브에 남아 있던 `https://solsot.hk/preview.html`(12/12 커밋본)에 전화번호 3곳이 있어 재빌드본으로 교체·배포했다(`fc46c23`).
+- 검증: `solsot.hk/`·`index.html`·`preview.html`·`robots.txt`·`sitemap.xml` 모두 `9436`·`tel:` 0건, JSON-LD `Restaurant`에 `telephone` 키 없음, 히어로 CTA·푸터 정상 렌더(데스크톱 EN·KO 확인).
 
 ## 디자인 (2026-12-11 저녁, 한옥 다이닝 리뉴얼)
 
@@ -53,7 +84,9 @@ JS가 없으면 모든 뷰가 그대로 보이는 폴백을 둔다(`html.js .vie
 - `index.html`이 `fonts.googleapis.com`에서 6개 패밀리를 한 번에 받는다. 미리보기 미니앱은 외부 요청이 막혀 있으므로 `build_site.py`가 `--serif`/`--read-serif`를 `Hahmlet`, `--sans`를 `Pretendard`로 바꿔 인라인한다.
 - 제목·메뉴명 굵기는 Playfair/Noto Serif의 획 대비를 살리려고 500으로 낮췄다(기존 600). 본문은 읽기 편한 산세리프를 유지한다.
 
-## 메뉴 목록 (2026-12-11 밤, 사진 확대 모달 제거)
+## 메뉴 목록 (2026-12-11 밤, 사진 확대 모달 제거 — 2026-12-21 라이트박스 재도입)
+
+> 2026-12-21: 메뉴 클릭 시 고해상도 사진을 큰 화면으로 보는 라이트박스가 다시 들어갔다. 위의 **고화질 메뉴 사진 교체 · 라이트박스 (2026-12-21)** 참고.
 
 - 대표 메뉴 2종(**Steak Hot Pot Rice**, **Sea Bream & Scallop Hot Pot Rice**)의 메뉴명 옆에 작은 놋쇠 배지 `Signature / 대표 / 招牌`를 붙인다(`build_site.py`의 `SIGNATURE` 집합, `.dish .sig`). 전복 솥밥에는 달지 않는다(사용자 지시 2026-12-11). 배지는 메뉴명 안에 인라인이라 좁은 화면에서 이름과 함께 줄바꿈된다.
 - 메뉴 항목은 **깔끔한 목록 카드**로만 보인다. 항목을 눌러도 아무 창이 열리지 않는다(포인터 커서·호버 확대·포커스 링·`#lightbox` 모달 HTML/CSS/JS 모두 제거, `ac7c5d5` 되돌림 = `58010f0`).
@@ -96,11 +129,11 @@ JS가 없으면 모든 뷰가 그대로 보이는 폴백을 둔다(`html.js .vie
 | `assets/` | 생성한 한옥 건축/공간 사진 + 실제 매장 스테이크 솥밥 사진 (웹 최적화본) |
 | `assets/src/` | 생성 원본(고해상도) — 배포하지 않음 |
 | `img/` | 워드마크 SVG, 실제 매장 사진(storefront 등), 로고 PNG |
-| `images/` | 메뉴판에서 크롭한 메뉴별 사진 18장 (`menu-01.jpg`~`menu-18.jpg`) |
-| `dist/` | 배포용 git 작업 사본 (여기서 commit/push) — `dist/assets/` 포함 |
+| `images/` | 메뉴판에서 크롭한 메뉴별 사진 18장 (`menu-01.jpg`~`menu-18.jpg`, 640×640) + 라이트박스용 고해상도본 `images/large/menu-01.jpg`~`menu-18.jpg`(1200×1200) |
+| `dist/` | 배포용 git 작업 사본 (여기서 commit/push) — `dist/assets/`, `dist/images/`, `dist/images/large/` 포함 |
 | `evidence/` | 검증 스크린샷 |
 
-`dist/`를 갱신하는 순서: `python3 build_site.py` → `cp index.html style.css dist/` → `cp assets/*.jpg dist/assets/` → `cd dist && git add -A && git commit && git push`.
+`dist/`를 갱신하는 순서: `python3 build_site.py` → `cp index.html style.css preview.html dist/` → `cp assets/*.jpg dist/assets/` → `cp images/*.jpg dist/images/ && mkdir -p dist/images/large && cp images/large/*.jpg dist/images/large/` → `cd dist && git add -A && git commit && git push`.
 
 ## 사진 출처
 

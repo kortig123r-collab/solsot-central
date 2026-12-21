@@ -224,9 +224,63 @@
   .dish .alt{font-size:12.5px; color:var(--muted); margin:2px 0 0; letter-spacing:.01em}
   .dish .desc{font-size:13.5px; color:#5A5045; margin:5px 0 0; line-height:1.66}
   /* signature dishes: a small brass label that wraps with the name */
-  .dish .sig{display:inline-block; vertical-align:2px; margin-left:9px; padding:2px 7px 3px;
+  .dish .sig, .lb-name .sig{display:inline-block; vertical-align:2px; margin-left:9px; padding:2px 7px 3px;
     font-family:var(--sans); font-size:9px; font-weight:500; letter-spacing:.14em; text-transform:uppercase;
     color:var(--brass); border:1px solid rgba(162,131,79,.42); white-space:nowrap; line-height:1.1}
+  /* spicy dishes: the red chili icon from the printed menu */
+  .dish .hot, .lb-name .hot{display:inline-flex; align-items:center; vertical-align:-2px; margin-left:7px; color:#C0392B}
+  .dish .hot svg, .lb-name .hot svg{display:block; width:14px; height:14px}
+  .hot-legend{display:flex; align-items:center; gap:7px; margin-top:4px}
+  .hot-legend .hot{display:inline-flex; margin:0; color:#C0392B}
+  .hot-legend svg{display:block; width:14px; height:14px}
+  .menu-notes{margin-top:26px}
+  .menu-notes + .menu-notes{margin-top:6px}
+  .sr{position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden;
+    clip:rect(0 0 0 0); white-space:nowrap; border:0}
+  /* the card opens the high-res photo in the lightbox */
+  .dish{cursor:pointer}
+  .dish .thumb{transition:transform .35s ease, filter .35s ease}
+  .dish:hover .thumb{transform:scale(1.05); filter:brightness(1.04)}
+  .dish:hover .nm{color:#000}
+  .dish:focus-visible{outline:2px solid var(--brass); outline-offset:3px}
+
+  /* ---------- menu photo lightbox ---------- */
+  .lb{position:fixed; inset:0; z-index:90; display:flex; align-items:center; justify-content:center;
+    padding:clamp(12px,3vw,48px)}
+  .lb[hidden]{display:none}
+  .lb-backdrop{position:absolute; inset:0; background:rgba(13,9,7,.88);
+    -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px)}
+  .lb-inner{position:relative; margin:0; background:var(--paper); width:min(920px,100%); max-height:100%;
+    display:flex; flex-direction:column; overflow:auto; box-shadow:0 30px 80px rgba(0,0,0,.45)}
+  .lb-media{position:relative; background:#F6F1E1; display:flex; align-items:center; justify-content:center}
+  .lb-img{display:block; width:auto; height:auto; max-width:100%; max-height:min(66vh,640px);
+    object-fit:contain; background:#F6F1E1}
+  .lb-count{position:absolute; right:14px; bottom:12px; font-size:11px; letter-spacing:.12em; color:var(--muted);
+    background:rgba(250,247,240,.86); padding:3px 10px; font-variant-numeric:tabular-nums}
+  .lb-cap{padding:clamp(15px,2vw,22px) clamp(20px,2.6vw,30px) clamp(17px,2.2vw,24px);
+    border-top:1px solid var(--line-soft)}
+  .lb-row{display:flex; align-items:baseline; gap:16px}
+  .lb-name{margin:0; font-family:var(--serif); font-size:clamp(19px,2vw,24px); font-weight:500;
+    line-height:1.3; color:var(--ink)}
+  html[data-lang="ko"] .lb-name{font-family:var(--serif-ko); font-weight:400}
+  .lb-price{margin-left:auto; font-family:var(--sans); font-size:15px; font-weight:500; color:var(--ink);
+    white-space:nowrap; font-variant-numeric:tabular-nums}
+  .lb-alt{margin:6px 0 0; font-size:12.5px; letter-spacing:.01em; color:var(--muted)}
+  .lb-desc{margin:12px 0 0; font-size:14.5px; line-height:1.7; color:#5A5045}
+  .lb-close{position:absolute; top:clamp(10px,1.6vw,16px); right:clamp(10px,1.6vw,16px); z-index:4;
+    width:42px; height:42px; border:0; border-radius:50%; cursor:pointer;
+    background:rgba(20,16,13,.55); color:#FCF7ED; font-size:24px; line-height:1;
+    display:flex; align-items:center; justify-content:center; font-family:var(--sans)}
+  .lb-close:hover{background:rgba(20,16,13,.82)}
+  .lb-nav{position:absolute; top:50%; transform:translateY(-50%); z-index:4; width:44px; height:44px;
+    border:0; border-radius:50%; cursor:pointer; background:rgba(20,16,13,.5); color:#FCF7ED;
+    font-size:27px; line-height:1; display:flex; align-items:center; justify-content:center;
+    font-family:var(--sans); transition:background .2s}
+  .lb-nav:hover{background:rgba(20,16,13,.82)}
+  .lb-prev{left:10px}
+  .lb-next{right:10px}
+  .lb-close:focus-visible, .lb-nav:focus-visible{outline:2px solid var(--brass); outline-offset:2px}
+  body.lb-open{overflow:hidden}
 
   /* ---------- rules behind the paper doors ---------- */
   .rules-band{background:var(--walnut); color:rgba(240,231,216,.72);
@@ -339,8 +393,18 @@
     .dish{gap:13px; padding:16px 0}
     .dish .thumb{width:52px; height:52px; flex:0 0 52px}
     .dish .nm{font-size:16px}
+    .lb{padding:10px}
+    .lb-img{max-height:54vh}
+    .lb-cap{padding:14px 16px 16px}
+    .lb-name{font-size:18px}
+    .lb-desc{font-size:13.5px}
+    .lb-nav{width:38px; height:38px; font-size:22px}
+    .lb-prev{left:6px}
+    .lb-next{right:6px}
+    .lb-close{width:38px; height:38px; font-size:21px}
     .sec{padding:56px 0}
   }
+  @media(max-height:520px){ .lb-img{max-height:48vh} }
 
   /* ---------- sticky header: section navigation ---------- */
 

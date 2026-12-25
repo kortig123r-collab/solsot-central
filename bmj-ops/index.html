@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>BMJ Ops — 매장 운영 앱</title>
+<style>
+  :root { --ink:#191f28; --sub:#6b7684; --line:#e5e8eb; --bg:#f5f6f8; --card:#fff; --accent:#e0562f; --accent-soft:#fff1ec; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); line-height:1.65; font-size:16px; overflow-wrap:break-word;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans TC","PingFang HK","Malgun Gothic","Segoe UI",Roboto,sans-serif; word-break:keep-all; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header.top { background:var(--card); border-bottom:1px solid var(--line); }
+  .bar { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 0; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:800; }
+  .dot { width:12px; height:12px; border-radius:50%; background:var(--accent); display:inline-block; }
+  .bar nav a { text-decoration:none; color:var(--sub); font-size:13px; font-weight:700; margin-left:12px; }
+  main { padding:36px 0 56px; }
+  .hero { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:36px 28px; margin-bottom:20px; }
+  .pill { display:inline-block; background:var(--accent-soft); color:var(--accent); font-weight:800; font-size:13px; border-radius:999px; padding:4px 12px; }
+  h1 { font-size:34px; line-height:1.25; margin:12px 0 8px; letter-spacing:-0.03em; }
+  h2 { font-size:19px; margin:0 0 10px; }
+  p { margin:8px 0; color:#333d4b; }
+  .grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:14px; }
+  .tile { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; }
+  .tile h2 { font-size:17px; margin-bottom:4px; }
+  .tile p { font-size:14.5px; color:var(--sub); margin:0; }
+  .links { margin-top:20px; display:flex; gap:10px; flex-wrap:wrap; }
+  .links a { text-decoration:none; font-weight:700; font-size:14.5px; padding:12px 18px; border-radius:999px; border:1px solid var(--line); background:#fff; color:var(--ink); }
+  .links a.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  footer { color:var(--sub); font-size:13px; text-align:center; padding:0 20px 40px; }
+  @media (max-width:600px) { .hero { padding:26px 18px; border-radius:18px; } h1 { font-size:28px; } .grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <div class="brand"><span class="dot"></span> BMJ Ops</div>
+    <nav><a href="support.html">Support / 지원</a><a href="privacy.html">Privacy / 개인정보처리방침</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="pill">BMJ Hong Kong · Restaurant Operations</span>
+    <h1>매장 운영을<br>한 앱에서.</h1>
+    <p>BMJ Ops는 BMJ 계열 식당(솔솥 센트럴 중심)의 점장·매니저·주방장·직원이 함께 쓰는 매장 운영 앱입니다. 근무표와 출퇴근부터 거래처 발주, 인보이스 스캔, 일일정산, 채용 면접 보드까지 매장의 하루 흐름을 한 곳에서 관리합니다.</p>
+    <div class="links">
+      <a class="primary" href="support.html">지원 및 문의</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </div>
+  </section>
+
+  <section class="grid" aria-label="Features">
+    <div class="tile"><h2>근무표 · 출퇴근</h2><p>홀·주방·설거지 파트별 근무표와 점심·저녁 인원, 매장 200m 이내 GPS 출근 확인, 연차·대타·휴무 신청과 승인.</p></div>
+    <div class="tile"><h2>거래처 발주</h2><p>거래처별 품목 탭, 거래처별 담은 품목 분리 표시, 품절 경고, WhatsApp 발주 전송과 발주 이력.</p></div>
+    <div class="tile"><h2>인보이스 스캔</h2><p>카메라로 인보이스를 스캔하면 AI OCR이 거래처·금액·품목을 읽어 회계 및 발주 목록에 연결합니다.</p></div>
+    <div class="tile"><h2>일일정산 · 마감 보고</h2><p>현금 권종별 정산, 매출 페이스, 지출 기록, 마감 카톡 보고 문구를 자동으로 정리합니다.</p></div>
+  </section>
+</main>
+
+<footer>© 2026 BMJ SOLSOT LIMITED · Bundle ID com.bmjhongkong.ops</footer>
+</body>
+</html>
